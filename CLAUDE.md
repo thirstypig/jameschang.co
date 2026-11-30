@@ -397,6 +397,8 @@ STATUS.md is read by Jimmy's claude.ai assistant as the source of truth. Wheneve
 
 At the end of every session where anything changed (code, decisions, or plans), update STATUS.md: bump Last updated, rewrite the TL;DR, move finished items to Shipped recently, and refresh In progress / Next up / Needs Jimmy. Commit it with the session's other changes and push. Never put secrets, API keys, env values, passwords, or client/patient personal details in STATUS.md. Assume this file is public.
 
+*In this repo the existing rule takes precedence (Jimmy, 2026-11-30): update STATUS.md every session, but commit and push it only after Jimmy's explicit go, because `main` deploys directly. Never commit without the go, not even for STATUS.md alone.*
+
 ## Vibe Coding Playbook (added 2026-11-30)
 
 The sections below were added from the owner's Vibe Coding Playbook. Everything
