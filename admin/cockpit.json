@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-30T14:24:04.676868+00:00",
+ "generated": "2026-11-30T17:24:09.369624+00:00",
  "window_days": 28,
- "total_hours": 134.0,
- "session_hours": 212.9,
+ "total_hours": 132.9,
+ "session_hours": 211.8,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -172,9 +172,9 @@
    "kind": "A",
    "reason": "A",
    "target": "fantastic-leagues",
-   "title": "The Fantastic Leagues: 30% of your time vs 0% target",
-   "detail": "last 28 days · 134.0h total",
-   "magnitude": 30.434647431911454,
+   "title": "The Fantastic Leagues: 31% of your time vs 0% target",
+   "detail": "last 28 days · 132.9h total",
+   "magnitude": 30.686520376175547,
    "actions": [
     "change_target",
     "accept"
@@ -188,8 +188,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 4% of your time vs 30% target",
-   "detail": "last 28 days · 134.0h total",
-   "magnitude": 25.624507731210876,
+   "detail": "last 28 days · 132.9h total",
+   "magnitude": 25.588296760710552,
    "actions": [
     "change_target",
     "accept"
@@ -283,13 +283,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 54.8
+   "actual": 54.3
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 30.4
+   "actual": 30.7
   },
   {
    "slug": "bahtzang-trader",
@@ -361,7 +361,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 5.1
+   "actual": 5.2
   }
  ],
  "projects": [
@@ -370,11 +370,11 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 54.8,
-   "hours": 73.4,
-   "spend": 3225.99,
+   "actual_share": 54.3,
+   "hours": 72.2,
+   "spend": 3224.85,
    "fixed_monthly": 0,
-   "last_activity": "2026-11-28T02:56:00+00:00",
+   "last_activity": "2026-11-30T17:06:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -445,11 +445,11 @@
     }
    ],
    "alignment": {
-    "total": 259,
+    "total": 260,
     "on_goal": 49,
-    "off_goal": 210,
-    "on_goal_pct": 18.9,
-    "on_goal_major_pct": 18.9,
+    "off_goal": 211,
+    "on_goal_pct": 18.8,
+    "on_goal_major_pct": 18.8,
     "on_goal_minor_pct": 0.0,
     "new_scope": 41,
     "creep": 25,
@@ -485,7 +485,7 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 30.4,
+   "actual_share": 30.7,
    "hours": 40.8,
    "spend": 890.03,
    "fixed_monthly": 0,
@@ -755,7 +755,7 @@
    "hours": 0.2,
    "spend": 10.4,
    "fixed_monthly": 0,
-   "last_activity": "2026-11-30T03:24:01-08:00",
+   "last_activity": "2026-11-30T06:24:05-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -991,10 +991,10 @@
    "status": "active",
    "target_share": 5,
    "actual_share": 2.9,
-   "hours": 3.8,
+   "hours": 3.9,
    "spend": 65.35,
    "fixed_monthly": 0,
-   "last_activity": "2026-11-30T12:02:00+00:00",
+   "last_activity": "2026-11-30T17:13:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1076,12 +1076,12 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 4547.5,
+  "claude_total": 4546.36,
   "fixed_total": 0
  },
  "health": {
   "files": 205,
-  "lines": 201531,
+  "lines": 201699,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 5,
