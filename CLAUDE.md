@@ -392,3 +392,54 @@ When you notice a pattern, preference, decision, or piece of context that should
 ## Status file
 
 STATUS.md is read by Jimmy's claude.ai assistant as the source of truth. Whenever a change affects scope, stack, hosting, URLs, shipped features, open bugs, or next phases, update STATUS.md and its Last updated date in the SAME commit.
+
+## Vibe Coding Playbook (added 2026-11-30)
+
+The sections below were added from the owner's Vibe Coding Playbook. Everything
+above this heading predates it and still applies. Where the two disagree, the
+note under the playbook rule says which wins.
+
+### Project
+- Stack: plain static HTML/CSS/JS on GitHub Pages (no build step, no `package.json`), plus Python 3 sync scripts in `bin/` run by GitHub Actions cron workflows that write feed data into `now/` and JSON files. Details: "Stack" and "Repo layout" above.
+- Run locally: `python3 -m http.server 3090`, then open http://localhost:3090/. Feeds: see "Local preview" above.
+- Tests: `python3 -m pytest tests/ -v` (requires `pytest`). Unit tests for the sync scripts plus `tests/test_site_e2e.py`, a stdlib HTTP-based end-to-end suite. CI: `.github/workflows/ci-tests.yml`. The local pre-commit hook also runs the suite (see "Folder hygiene & maintenance").
+- Playwright is not installed as a test dependency; see `docs/setup-plan.md`.
+
+### Communication rules
+- End every task with a summary of 5 lines or fewer: what changed, what was tested and how, what is NOT tested, risks, and decisions needed from me.
+- Don't dump long logs or full files unless I ask.
+- When you need my input, ALWAYS use the AskUserQuestion tool. Never ask open-ended questions in chat.
+  - This includes the "Memory loop" offer above: make the offer through AskUserQuestion.
+- Before any non-trivial change, state your assumptions in one line. Ask first if a wrong guess would waste real time.
+- Start bigger tasks in plan mode.
+
+### Testing rules
+- Before building a feature, turn each acceptance criterion in the spec into a test, and show me the test list first.
+- Tests must fail before the feature exists and pass after it's built.
+- Never edit a test just to make it pass without telling me why.
+- Every user-facing feature or page change needs a Playwright check of its main flow. (Playwright is not installed yet. Until it is, extend `tests/test_site_e2e.py`, which covers markup but cannot click or run JavaScript; see `docs/setup-plan.md`.)
+- Run the full test suite and show me the results before saying a task is done.
+
+### Architecture rules
+Adapted for a no-build static site where each folder is a public URL (see `docs/decisions.md`):
+- Each page or feature lives in its own folder at the path GitHub Pages serves it from (`/now/`, `/projects/<name>/`, `/admin/`), with its own scripts, data and styles inside that folder. Never move an existing page folder to restructure code; that changes its public URL.
+- Don't reach into another feature's internal files; share through a deliberate shared file instead.
+- Shared code goes in one place per kind: `notebook.css` and `script.js` at the root for the site, `assets/` for media and fonts, `bin/_shared.py` for the sync scripts.
+- Ask me before changing anything outside the current feature, especially `notebook.css`, `script.js`, `bin/_shared.py` and the CSP meta tags, which every page depends on.
+- New features get a new folder or file (for example a new `bin/update-<feed>.py`, a new `admin/<panel>.js`), not more code added to an existing one.
+
+### Workflow rules
+- Commit after every working step with a clear message.
+  - Project rule above takes precedence: "Never commit without the user's 'go'" (Agent-native conventions), and pushes go straight to `main`, which deploys immediately. Treat each working step as ready to commit, and commit when I say go.
+- Before finishing, list the files you touched and what else could be affected.
+- Never put secrets in code. Use .env, and make sure it's in .gitignore.
+  - Project rule above takes precedence: `.whoop-token.enc` and `.trakt-token.enc` are AES-encrypted tokens committed by design, and CI secrets live in GitHub Secrets. Plaintext secrets still never go in the repo.
+- Add logging to new features. (For sync scripts: follow the existing `print` warnings plus `record_heartbeat` in `bin/_shared.py`. For pages: there is no server; see `docs/setup-plan.md`.)
+- Read /docs/decisions.md before changing architecture, and add a line for each new decision.
+
+### Second-opinion review
+- When I ask for a review, review as if you didn't write the code. Report only bugs, security holes, or data-loss risks, each tied to a spec requirement or a failing test. No style nitpicks.
+- External reviewers (like Codex) are read-only. Only Claude Code edits code.
+
+### Lessons learned
+- 2026-11-30: Asked an open-ended question in chat instead of using AskUserQuestion. Every question goes through the tool.
