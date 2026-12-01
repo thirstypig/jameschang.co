@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-01T08:24:35.232675+00:00",
+ "generated": "2026-12-01T11:24:40.719063+00:00",
  "window_days": 28,
- "total_hours": 135.3,
- "session_hours": 223.3,
+ "total_hours": 135.7,
+ "session_hours": 224.1,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -98,8 +98,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 30% of your time vs 0% target",
-   "detail": "last 28 days · 135.3h total",
-   "magnitude": 30.14225889887917,
+   "detail": "last 28 days · 135.7h total",
+   "magnitude": 30.049729862475445,
    "actions": [
     "change_target",
     "accept"
@@ -113,8 +113,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 4% of your time vs 30% target",
-   "detail": "last 28 days · 135.3h total",
-   "magnitude": 25.666543498788847,
+   "detail": "last 28 days · 135.7h total",
+   "magnitude": 25.679846103470858,
    "actions": [
     "change_target",
     "accept"
@@ -128,8 +128,8 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "3.9h · 3 sessions",
-   "magnitude": 3.9,
+   "detail": "3.8h · 3 sessions",
+   "magnitude": 3.8,
    "actions": [
     "promote",
     "dismiss",
@@ -187,6 +187,22 @@
    "severity": "medium"
   },
   {
+   "id": "C:karmart.pasadenaworks.com",
+   "kind": "C",
+   "reason": "C",
+   "target": "karmart.pasadenaworks.com",
+   "title": "Unregistered work: karmart.pasadenaworks.com",
+   "detail": "0.5h · 1 sessions",
+   "magnitude": 0.5,
+   "actions": [
+    "promote",
+    "dismiss",
+    "snooze"
+   ],
+   "suggested_slug": "karmart-pasadenaworks-com",
+   "severity": "medium"
+  },
+  {
    "id": "C:Projects",
    "kind": "C",
    "reason": "C",
@@ -201,22 +217,6 @@
    ],
    "suggested_slug": "projects",
    "severity": "medium"
-  },
-  {
-   "id": "C:karmart.pasadenaworks.com",
-   "kind": "C",
-   "reason": "C",
-   "target": "karmart.pasadenaworks.com",
-   "title": "Unregistered work: karmart.pasadenaworks.com",
-   "detail": "0.1h · 1 sessions",
-   "magnitude": 0.1,
-   "actions": [
-    "promote",
-    "dismiss",
-    "snooze"
-   ],
-   "suggested_slug": "karmart-pasadenaworks-com",
-   "severity": "medium"
   }
  ],
  "allocation": [
@@ -224,13 +224,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 50.5
+   "actual": 50.4
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 30.1
+   "actual": 30.0
   },
   {
    "slug": "bahtzang-trader",
@@ -296,13 +296,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 5.8
+   "actual": 5.9
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 6.8
+   "actual": 7.0
   }
  ],
  "projects": [
@@ -311,7 +311,7 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 50.5,
+   "actual_share": 50.4,
    "hours": 68.4,
    "spend": 3876.99,
    "fixed_monthly": 0,
@@ -426,7 +426,7 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 30.1,
+   "actual_share": 30.0,
    "hours": 40.8,
    "spend": 890.03,
    "fixed_monthly": 0,
@@ -690,7 +690,7 @@
    "hours": 0.2,
    "spend": 10.4,
    "fixed_monthly": 0,
-   "last_activity": "2026-11-30T21:24:31-08:00",
+   "last_activity": "2026-12-01T00:24:36-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -921,11 +921,11 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 5.8,
-   "hours": 7.8,
+   "actual_share": 5.9,
+   "hours": 8.0,
    "spend": 100.89,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-01T08:17:00+00:00",
+   "last_activity": "2026-12-01T09:27:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -986,7 +986,7 @@
   },
   {
    "path": "1234-orthok",
-   "hours": 3.9,
+   "hours": 3.8,
    "sessions": 3
   },
   {
@@ -1001,7 +1001,7 @@
   },
   {
    "path": "karmart.pasadenaworks.com",
-   "hours": 0.1,
+   "hours": 0.5,
    "sessions": 1
   },
   {
@@ -1017,7 +1017,7 @@
  },
  "health": {
   "files": 206,
-  "lines": 212894,
+  "lines": 213376,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 4,
