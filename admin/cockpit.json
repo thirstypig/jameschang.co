@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-01T05:24:30.129971+00:00",
+ "generated": "2026-12-01T08:24:35.232675+00:00",
  "window_days": 28,
- "total_hours": 134.9,
- "session_hours": 222.8,
+ "total_hours": 135.3,
+ "session_hours": 223.3,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -11,7 +11,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: parked review is due",
    "detail": "",
-   "magnitude": 2,
+   "magnitude": 3,
    "actions": [
     "keep",
     "park",
@@ -26,7 +26,7 @@
    "target": "judge-tool",
    "title": "The Judge Tool: parked review is due",
    "detail": "",
-   "magnitude": 2,
+   "magnitude": 3,
    "actions": [
     "keep",
     "park",
@@ -41,7 +41,7 @@
    "target": "tastemakers",
    "title": "Tastemakers: parked review is due",
    "detail": "",
-   "magnitude": 2,
+   "magnitude": 3,
    "actions": [
     "keep",
     "park",
@@ -56,7 +56,7 @@
    "target": "thirsty-pig",
    "title": "The Thirsty Pig: parked review is due",
    "detail": "",
-   "magnitude": 2,
+   "magnitude": 3,
    "actions": [
     "keep",
     "park",
@@ -98,8 +98,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 30% of your time vs 0% target",
-   "detail": "last 28 days · 134.9h total",
-   "magnitude": 30.235359525574502,
+   "detail": "last 28 days · 135.3h total",
+   "magnitude": 30.14225889887917,
    "actions": [
     "change_target",
     "accept"
@@ -113,8 +113,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 4% of your time vs 30% target",
-   "detail": "last 28 days · 134.9h total",
-   "magnitude": 25.653158718392223,
+   "detail": "last 28 days · 135.3h total",
+   "magnitude": 25.666543498788847,
    "actions": [
     "change_target",
     "accept"
@@ -128,8 +128,8 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "3.8h · 3 sessions",
-   "magnitude": 3.8,
+   "detail": "3.9h · 3 sessions",
+   "magnitude": 3.9,
    "actions": [
     "promote",
     "dismiss",
@@ -224,13 +224,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 50.7
+   "actual": 50.5
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 30.2
+   "actual": 30.1
   },
   {
    "slug": "bahtzang-trader",
@@ -296,13 +296,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 5.7
+   "actual": 5.8
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 6.7
+   "actual": 6.8
   }
  ],
  "projects": [
@@ -311,7 +311,7 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 50.7,
+   "actual_share": 50.5,
    "hours": 68.4,
    "spend": 3876.99,
    "fixed_monthly": 0,
@@ -426,7 +426,7 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 30.2,
+   "actual_share": 30.1,
    "hours": 40.8,
    "spend": 890.03,
    "fixed_monthly": 0,
@@ -690,7 +690,7 @@
    "hours": 0.2,
    "spend": 10.4,
    "fixed_monthly": 0,
-   "last_activity": "2026-11-30T18:24:26-08:00",
+   "last_activity": "2026-11-30T21:24:31-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -921,11 +921,11 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 5.7,
-   "hours": 7.6,
+   "actual_share": 5.8,
+   "hours": 7.8,
    "spend": 100.89,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-01T05:15:00+00:00",
+   "last_activity": "2026-12-01T08:17:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -986,7 +986,7 @@
   },
   {
    "path": "1234-orthok",
-   "hours": 3.8,
+   "hours": 3.9,
    "sessions": 3
   },
   {
@@ -1017,10 +1017,10 @@
  },
  "health": {
   "files": 206,
-  "lines": 212486,
+  "lines": 212894,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 5,
+  "changed_files": 4,
   "warning": null
  }
 }
