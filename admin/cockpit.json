@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T20:26:19.984125+00:00",
+ "generated": "2026-12-03T23:26:25.228532+00:00",
  "window_days": 28,
- "total_hours": 135.2,
- "session_hours": 232.8,
+ "total_hours": 135.4,
+ "session_hours": 232.5,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -98,8 +98,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 30% of your time vs 0% target",
-   "detail": "last 28 days · 135.2h total",
-   "magnitude": 30.16455072106496,
+   "detail": "last 28 days · 135.4h total",
+   "magnitude": 30.112587670727205,
    "actions": [
     "change_target",
     "accept"
@@ -113,8 +113,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 4% of your time vs 30% target",
-   "detail": "last 28 days · 135.2h total",
-   "magnitude": 26.28867250092444,
+   "detail": "last 28 days · 135.4h total",
+   "magnitude": 26.325007177720355,
    "actions": [
     "change_target",
     "accept"
@@ -128,8 +128,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 41% of your time vs 60% target",
-   "detail": "last 28 days · 135.2h total",
-   "magnitude": 19.354533875672786,
+   "detail": "last 28 days · 135.4h total",
+   "magnitude": 19.30396620319101,
    "actions": [
     "change_target",
     "accept"
@@ -143,8 +143,8 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "10.6h · 4 sessions",
-   "magnitude": 10.6,
+   "detail": "10.8h · 4 sessions",
+   "magnitude": 10.8,
    "actions": [
     "promote",
     "dismiss",
@@ -159,8 +159,8 @@
    "reason": "C",
    "target": "theresewhite.com",
    "title": "Unregistered work: theresewhite.com",
-   "detail": "8.9h · 10 sessions",
-   "magnitude": 8.9,
+   "detail": "9.0h · 10 sessions",
+   "magnitude": 9.0,
    "actions": [
     "promote",
     "dismiss",
@@ -239,13 +239,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 40.6
+   "actual": 40.7
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 30.2
+   "actual": 30.1
   },
   {
    "slug": "bahtzang-trader",
@@ -275,7 +275,7 @@
    "slug": "thirsty-pig",
    "name": "The Thirsty Pig",
    "target": 0,
-   "actual": 0.3
+   "actual": 0.2
   },
   {
    "slug": "ktv-singer",
@@ -287,7 +287,7 @@
    "slug": "jameschang-co",
    "name": "jameschang.co",
    "target": 5,
-   "actual": 0.2
+   "actual": 0.1
   },
   {
    "slug": "vouch",
@@ -317,7 +317,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 17.2
+   "actual": 17.3
   }
  ],
  "projects": [
@@ -326,11 +326,11 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 40.6,
-   "hours": 55.0,
-   "spend": 2826.6,
+   "actual_share": 40.7,
+   "hours": 55.1,
+   "spend": 2890.19,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-03T20:25:00+00:00",
+   "last_activity": "2026-12-03T21:15:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -442,7 +442,7 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 30.2,
+   "actual_share": 30.1,
    "hours": 40.8,
    "spend": 890.03,
    "fixed_monthly": 0,
@@ -628,9 +628,9 @@
    "name": "The Thirsty Pig",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.3,
-   "hours": 0.4,
-   "spend": 9.41,
+   "actual_share": 0.2,
+   "hours": 0.3,
+   "spend": 9.37,
    "fixed_monthly": 0,
    "last_activity": "2026-11-11T15:14:50-08:00",
    "review_by": "2026-11-28",
@@ -702,11 +702,11 @@
    "name": "jameschang.co",
    "status": "active",
    "target_share": 5,
-   "actual_share": 0.2,
+   "actual_share": 0.1,
    "hours": 0.2,
-   "spend": 10.4,
+   "spend": 10.35,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-03T09:26:15-08:00",
+   "last_activity": "2026-12-03T12:26:21-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1002,7 +1002,7 @@
   },
   {
    "path": "1234-orthok",
-   "hours": 10.6,
+   "hours": 10.8,
    "sessions": 4
   },
   {
@@ -1022,21 +1022,21 @@
   },
   {
    "path": "theresewhite.com",
-   "hours": 8.9,
+   "hours": 9.0,
    "sessions": 10
   }
  ],
  "ideas": [],
  "money": {
-  "claude_total": 4706.86,
+  "claude_total": 4773.74,
   "fixed_total": 0
  },
  "health": {
-  "files": 158,
-  "lines": 229503,
+  "files": 155,
+  "lines": 229748,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 5,
+  "changed_files": 6,
   "warning": null
  }
 }
