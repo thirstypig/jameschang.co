@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T23:26:25.228532+00:00",
+ "generated": "2026-12-04T02:26:30.559316+00:00",
  "window_days": 28,
- "total_hours": 135.4,
- "session_hours": 232.5,
+ "total_hours": 133.8,
+ "session_hours": 229.4,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -98,8 +98,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 30% of your time vs 0% target",
-   "detail": "last 28 days · 135.4h total",
-   "magnitude": 30.112587670727205,
+   "detail": "last 28 days · 133.8h total",
+   "magnitude": 30.472543892416887,
    "actions": [
     "change_target",
     "accept"
@@ -112,9 +112,9 @@
    "kind": "A",
    "reason": "A",
    "target": "pasadenaworks",
-   "title": "Pasadena Works: 4% of your time vs 30% target",
-   "detail": "last 28 days · 135.4h total",
-   "magnitude": 26.325007177720355,
+   "title": "Pasadena Works: 3% of your time vs 30% target",
+   "detail": "last 28 days · 133.8h total",
+   "magnitude": 26.996015440169344,
    "actions": [
     "change_target",
     "accept"
@@ -128,8 +128,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 41% of your time vs 60% target",
-   "detail": "last 28 days · 135.4h total",
-   "magnitude": 19.30396620319101,
+   "detail": "last 28 days · 133.8h total",
+   "magnitude": 19.03436682853941,
    "actions": [
     "change_target",
     "accept"
@@ -239,13 +239,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 40.7
+   "actual": 41.0
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 30.1
+   "actual": 30.5
   },
   {
    "slug": "bahtzang-trader",
@@ -275,7 +275,7 @@
    "slug": "thirsty-pig",
    "name": "The Thirsty Pig",
    "target": 0,
-   "actual": 0.2
+   "actual": 0.0
   },
   {
    "slug": "ktv-singer",
@@ -305,19 +305,19 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 3.7
+   "actual": 3.0
   },
   {
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 6.2
+   "actual": 6.3
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 17.3
+   "actual": 17.5
   }
  ],
  "projects": [
@@ -326,9 +326,9 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 40.7,
-   "hours": 55.1,
-   "spend": 2890.19,
+   "actual_share": 41.0,
+   "hours": 54.8,
+   "spend": 2889.94,
    "fixed_monthly": 0,
    "last_activity": "2026-12-03T21:15:00+00:00",
    "review_by": null,
@@ -432,9 +432,9 @@
    ],
    "prev": {
     "creep_pct": 59.0,
-    "on_goal_pct": 21.1,
-    "share": 57.3,
-    "as_of": "2026-11-26"
+    "on_goal_pct": 20.9,
+    "share": 56.4,
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -442,7 +442,7 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 30.1,
+   "actual_share": 30.5,
    "hours": 40.8,
    "spend": 890.03,
    "fixed_monthly": 0,
@@ -471,8 +471,8 @@
    "prev": {
     "creep_pct": null,
     "on_goal_pct": null,
-    "share": 29.5,
-    "as_of": "2026-11-26"
+    "share": 30.4,
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -508,7 +508,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 1.0,
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -546,7 +546,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -582,7 +582,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -620,7 +620,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.7,
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -628,9 +628,9 @@
    "name": "The Thirsty Pig",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.2,
-   "hours": 0.3,
-   "spend": 9.37,
+   "actual_share": 0.0,
+   "hours": 0.0,
+   "spend": 0.0,
    "fixed_monthly": 0,
    "last_activity": "2026-11-11T15:14:50-08:00",
    "review_by": "2026-11-28",
@@ -639,9 +639,9 @@
    "stop_criteria": "",
    "goals": [],
    "alignment": {
-    "total": 6,
+    "total": 0,
     "on_goal": 0,
-    "off_goal": 6,
+    "off_goal": 0,
     "on_goal_pct": null,
     "on_goal_major_pct": null,
     "on_goal_minor_pct": null,
@@ -658,7 +658,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.6,
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -694,7 +694,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -703,10 +703,10 @@
    "status": "active",
    "target_share": 5,
    "actual_share": 0.1,
-   "hours": 0.2,
-   "spend": 10.35,
+   "hours": 0.1,
+   "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-03T12:26:21-08:00",
+   "last_activity": "2026-12-03T15:26:26-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -747,15 +747,15 @@
     }
    ],
    "alignment": {
-    "total": 10,
-    "on_goal": 2,
-    "off_goal": 8,
+    "total": 5,
+    "on_goal": 1,
+    "off_goal": 4,
     "on_goal_pct": 20.0,
     "on_goal_major_pct": 20.0,
     "on_goal_minor_pct": 0.0,
-    "new_scope": 1,
+    "new_scope": 0,
     "creep": 0,
-    "creep_pct": 0.0,
+    "creep_pct": null,
     "goals": [
      {
       "id": "g1",
@@ -763,7 +763,7 @@
      },
      {
       "id": "g2",
-      "prompts": 1
+      "prompts": 0
      }
     ]
    },
@@ -773,7 +773,7 @@
     "creep_pct": 0.0,
     "on_goal_pct": 20.0,
     "share": 0.2,
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -809,7 +809,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -845,7 +845,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -853,9 +853,9 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 3.7,
-   "hours": 5.0,
-   "spend": 116.68,
+   "actual_share": 3.0,
+   "hours": 4.0,
+   "spend": 116.58,
    "fixed_monthly": 0,
    "last_activity": "2026-12-03T17:31:00+00:00",
    "review_by": null,
@@ -923,13 +923,13 @@
    },
    "rag": "amber",
    "rag_reasons": [
-    "time 4% vs 30% target"
+    "time 3% vs 30% target"
    ],
    "prev": {
-    "creep_pct": 11.1,
-    "on_goal_pct": 21.5,
-    "share": 4.3,
-    "as_of": "2026-11-26"
+    "creep_pct": 12.5,
+    "on_goal_pct": 21.7,
+    "share": 4.4,
+    "as_of": "2026-11-27"
    }
   },
   {
@@ -937,7 +937,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 6.2,
+   "actual_share": 6.3,
    "hours": 8.4,
    "spend": 214.86,
    "fixed_monthly": 0,
@@ -990,7 +990,7 @@
     "creep_pct": 80.0,
     "on_goal_pct": 22.7,
     "share": 1.9,
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-27"
    }
   }
  ],
@@ -1028,7 +1028,7 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 4773.74,
+  "claude_total": 4759.94,
   "fixed_total": 0
  },
  "health": {
@@ -1036,7 +1036,7 @@
   "lines": 229748,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 6,
+  "changed_files": 2,
   "warning": null
  }
 }
