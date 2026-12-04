@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04T05:26:35.161954+00:00",
+ "generated": "2026-12-04T08:26:40.425440+00:00",
  "window_days": 28,
- "total_hours": 133.8,
- "session_hours": 229.4,
+ "total_hours": 134.3,
+ "session_hours": 230.2,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -11,7 +11,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: parked review is due",
    "detail": "",
-   "magnitude": 5,
+   "magnitude": 6,
    "actions": [
     "keep",
     "park",
@@ -26,7 +26,7 @@
    "target": "judge-tool",
    "title": "The Judge Tool: parked review is due",
    "detail": "",
-   "magnitude": 5,
+   "magnitude": 6,
    "actions": [
     "keep",
     "park",
@@ -41,7 +41,7 @@
    "target": "tastemakers",
    "title": "Tastemakers: parked review is due",
    "detail": "",
-   "magnitude": 5,
+   "magnitude": 6,
    "actions": [
     "keep",
     "park",
@@ -56,7 +56,7 @@
    "target": "thirsty-pig",
    "title": "The Thirsty Pig: parked review is due",
    "detail": "",
-   "magnitude": 5,
+   "magnitude": 6,
    "actions": [
     "keep",
     "park",
@@ -69,9 +69,9 @@
    "kind": "G",
    "reason": "G",
    "target": "family-sites",
-   "title": "Family sites: 88% of new-scope asks serve no goal",
-   "detail": "7 of 8 asks for new capability in 28 days matched none of: Keep the five family sites current — content and photo updates only",
-   "magnitude": 87.5,
+   "title": "Family sites: 89% of new-scope asks serve no goal",
+   "detail": "8 of 9 asks for new capability in 28 days matched none of: Keep the five family sites current — content and photo updates only",
+   "magnitude": 88.9,
    "actions": [
     "set_goal",
     "accept"
@@ -98,8 +98,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 30% of your time vs 0% target",
-   "detail": "last 28 days · 133.8h total",
-   "magnitude": 30.472543892416887,
+   "detail": "last 28 days · 134.3h total",
+   "magnitude": 30.374208762566713,
    "actions": [
     "change_target",
     "accept"
@@ -113,8 +113,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 133.8h total",
-   "magnitude": 26.996015440169344,
+   "detail": "last 28 days · 134.3h total",
+   "magnitude": 27.005709321087252,
    "actions": [
     "change_target",
     "accept"
@@ -128,8 +128,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 41% of your time vs 60% target",
-   "detail": "last 28 days · 133.8h total",
-   "magnitude": 19.03436682853941,
+   "detail": "last 28 days · 134.3h total",
+   "magnitude": 18.974183939431555,
    "actions": [
     "change_target",
     "accept"
@@ -143,8 +143,8 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "10.8h · 4 sessions",
-   "magnitude": 10.8,
+   "detail": "10.9h · 4 sessions",
+   "magnitude": 10.9,
    "actions": [
     "promote",
     "dismiss",
@@ -245,7 +245,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 30.5
+   "actual": 30.4
   },
   {
    "slug": "bahtzang-trader",
@@ -317,7 +317,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 17.5
+   "actual": 17.6
   }
  ],
  "projects": [
@@ -327,10 +327,10 @@
    "status": "active",
    "target_share": 60,
    "actual_share": 41.0,
-   "hours": 54.8,
+   "hours": 55.1,
    "spend": 2889.94,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-04T05:26:00+00:00",
+   "last_activity": "2026-12-04T06:43:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -442,7 +442,7 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 30.5,
+   "actual_share": 30.4,
    "hours": 40.8,
    "spend": 890.03,
    "fixed_monthly": 0,
@@ -706,7 +706,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-03T18:26:31-08:00",
+   "last_activity": "2026-12-03T21:26:36-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -941,7 +941,7 @@
    "hours": 8.4,
    "spend": 214.86,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-04T05:26:00+00:00",
+   "last_activity": "2026-12-04T05:37:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -966,15 +966,15 @@
     }
    ],
    "alignment": {
-    "total": 39,
+    "total": 40,
     "on_goal": 5,
-    "off_goal": 34,
-    "on_goal_pct": 12.8,
-    "on_goal_major_pct": 12.8,
+    "off_goal": 35,
+    "on_goal_pct": 12.5,
+    "on_goal_major_pct": 12.5,
     "on_goal_minor_pct": 0.0,
-    "new_scope": 8,
-    "creep": 7,
-    "creep_pct": 87.5,
+    "new_scope": 9,
+    "creep": 8,
+    "creep_pct": 88.9,
     "goals": [
      {
       "id": "g1",
@@ -984,7 +984,7 @@
    },
    "rag": "red",
    "rag_reasons": [
-    "creep 88% ≥ 70%"
+    "creep 89% ≥ 70%"
    ],
    "prev": {
     "creep_pct": 80.0,
@@ -1002,7 +1002,7 @@
   },
   {
    "path": "1234-orthok",
-   "hours": 10.8,
+   "hours": 10.9,
    "sessions": 4
   },
   {
@@ -1032,8 +1032,8 @@
   "fixed_total": 0
  },
  "health": {
-  "files": 156,
-  "lines": 229830,
+  "files": 122,
+  "lines": 224471,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
