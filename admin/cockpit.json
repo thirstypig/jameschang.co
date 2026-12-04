@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04T17:26:54.053155+00:00",
+ "generated": "2026-12-04T20:26:58.764318+00:00",
  "window_days": 28,
- "total_hours": 134.7,
- "session_hours": 230.8,
+ "total_hours": 134.9,
+ "session_hours": 230.9,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -98,8 +98,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 30% of your time vs 0% target",
-   "detail": "last 28 days · 134.7h total",
-   "magnitude": 30.27276100940129,
+   "detail": "last 28 days · 134.9h total",
+   "magnitude": 30.242832427088484,
    "actions": [
     "change_target",
     "accept"
@@ -113,8 +113,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 134.7h total",
-   "magnitude": 27.015710044532412,
+   "detail": "last 28 days · 134.9h total",
+   "magnitude": 27.018660405338608,
    "actions": [
     "change_target",
     "accept"
@@ -128,8 +128,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 41% of your time vs 60% target",
-   "detail": "last 28 days · 134.7h total",
-   "magnitude": 19.111207323107372,
+   "detail": "last 28 days · 134.9h total",
+   "magnitude": 19.15163124073159,
    "actions": [
     "change_target",
     "accept"
@@ -239,13 +239,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 40.9
+   "actual": 40.8
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 30.3
+   "actual": 30.2
   },
   {
    "slug": "bahtzang-trader",
@@ -311,7 +311,7 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 6.6
+   "actual": 6.7
   },
   {
    "slug": "_other",
@@ -326,7 +326,7 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 40.9,
+   "actual_share": 40.8,
    "hours": 55.1,
    "spend": 2889.94,
    "fixed_monthly": 0,
@@ -442,7 +442,7 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 30.3,
+   "actual_share": 30.2,
    "hours": 40.8,
    "spend": 890.03,
    "fixed_monthly": 0,
@@ -706,7 +706,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-04T06:26:50-08:00",
+   "last_activity": "2026-12-04T09:26:54-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -937,11 +937,11 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 6.6,
-   "hours": 8.8,
+   "actual_share": 6.7,
+   "hours": 9.0,
    "spend": 214.86,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-04T16:45:00+00:00",
+   "last_activity": "2026-12-04T19:50:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1033,7 +1033,7 @@
  },
  "health": {
   "files": 122,
-  "lines": 224867,
+  "lines": 224976,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 2,
