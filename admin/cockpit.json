@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:26:30.559316+00:00",
+ "generated": "2026-12-04T05:26:35.161954+00:00",
  "window_days": 28,
  "total_hours": 133.8,
  "session_hours": 229.4,
@@ -330,7 +330,7 @@
    "hours": 54.8,
    "spend": 2889.94,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-03T21:15:00+00:00",
+   "last_activity": "2026-12-04T05:26:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -706,7 +706,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-03T15:26:26-08:00",
+   "last_activity": "2026-12-03T18:26:31-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -941,7 +941,7 @@
    "hours": 8.4,
    "spend": 214.86,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-01T19:37:00+00:00",
+   "last_activity": "2026-12-04T05:26:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1032,11 +1032,11 @@
   "fixed_total": 0
  },
  "health": {
-  "files": 155,
-  "lines": 229748,
+  "files": 156,
+  "lines": 229830,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 2,
+  "changed_files": 3,
   "warning": null
  }
 }
