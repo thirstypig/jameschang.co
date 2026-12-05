@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05T17:27:31.145413+00:00",
+ "generated": "2026-12-05T20:27:37.275605+00:00",
  "window_days": 28,
- "total_hours": 131.4,
- "session_hours": 226.8,
+ "total_hours": 130.8,
+ "session_hours": 225.3,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 31% of your time vs 0% target",
-   "detail": "last 28 days · 131.4h total",
-   "magnitude": 31.036778693722255,
+   "detail": "last 28 days · 130.8h total",
+   "magnitude": 31.187077864151906,
    "actions": [
     "change_target",
     "accept"
@@ -98,9 +98,9 @@
    "kind": "A",
    "reason": "A",
    "target": "pasadenaworks",
-   "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 131.4h total",
-   "magnitude": 27.49841471147749,
+   "title": "Pasadena Works: 2% of your time vs 30% target",
+   "detail": "last 28 days · 130.8h total",
+   "magnitude": 27.877108024298032,
    "actions": [
     "change_target",
     "accept"
@@ -113,9 +113,9 @@
    "kind": "A",
    "reason": "A",
    "target": "aleph",
-   "title": "Aleph: 39% of your time vs 60% target",
-   "detail": "last 28 days · 131.4h total",
-   "magnitude": 20.507926442612558,
+   "title": "Aleph: 40% of your time vs 60% target",
+   "detail": "last 28 days · 130.8h total",
+   "magnitude": 20.499341574274666,
    "actions": [
     "change_target",
     "accept"
@@ -231,7 +231,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 31.0
+   "actual": 31.2
   },
   {
    "slug": "bahtzang-trader",
@@ -291,19 +291,19 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 2.5
+   "actual": 2.1
   },
   {
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 7.2
+   "actual": 7.3
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 18.0
+   "actual": 18.1
   }
  ],
  "projects": [
@@ -313,10 +313,10 @@
    "status": "active",
    "target_share": 60,
    "actual_share": 39.5,
-   "hours": 51.9,
+   "hours": 51.7,
    "spend": 2519.11,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-05T17:25:00+00:00",
+   "last_activity": "2026-12-05T18:17:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -427,7 +427,7 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 31.0,
+   "actual_share": 31.2,
    "hours": 40.8,
    "spend": 890.03,
    "fixed_monthly": 0,
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-05T06:27:27-08:00",
+   "last_activity": "2026-12-05T09:27:33-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -838,8 +838,8 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 2.5,
-   "hours": 3.3,
+   "actual_share": 2.1,
+   "hours": 2.8,
    "spend": 86.94,
    "fixed_monthly": 0,
    "last_activity": "2026-12-03T17:31:00+00:00",
@@ -922,11 +922,11 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 7.2,
-   "hours": 9.5,
+   "actual_share": 7.3,
+   "hours": 9.6,
    "spend": 228.06,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-05T17:26:00+00:00",
+   "last_activity": "2026-12-05T17:33:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1018,7 +1018,7 @@
  },
  "health": {
   "files": 123,
-  "lines": 226713,
+  "lines": 226799,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
