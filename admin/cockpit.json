@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T14:28:06.481724+00:00",
+ "generated": "2026-12-06T17:28:11.509712+00:00",
  "window_days": 28,
- "total_hours": 130.5,
- "session_hours": 224.6,
+ "total_hours": 130.4,
+ "session_hours": 224.4,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 32% of your time vs 0% target",
-   "detail": "last 28 days · 130.5h total",
-   "magnitude": 31.722662238119568,
+   "detail": "last 28 days · 130.4h total",
+   "magnitude": 31.742937492010736,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 2% of your time vs 30% target",
-   "detail": "last 28 days · 130.5h total",
-   "magnitude": 28.05292965423267,
+   "detail": "last 28 days · 130.4h total",
+   "magnitude": 28.051685201755507,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 39% of your time vs 60% target",
-   "detail": "last 28 days · 130.5h total",
-   "magnitude": 20.784576733094873,
+   "detail": "last 28 days · 130.4h total",
+   "magnitude": 20.785078188248328,
    "actions": [
     "change_target",
     "accept"
@@ -297,13 +297,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 7.4
+   "actual": 7.3
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 17.9
+   "actual": 18.0
   }
  ],
  "projects": [
@@ -313,7 +313,7 @@
    "status": "active",
    "target_share": 60,
    "actual_share": 39.2,
-   "hours": 51.2,
+   "hours": 51.1,
    "spend": 2519.11,
    "fixed_monthly": 0,
    "last_activity": "2026-12-05T18:17:00+00:00",
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-06T03:28:02-08:00",
+   "last_activity": "2026-12-06T06:28:07-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -922,8 +922,8 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 7.4,
-   "hours": 9.6,
+   "actual_share": 7.3,
+   "hours": 9.5,
    "spend": 245.59,
    "fixed_monthly": 0,
    "last_activity": "2026-12-05T21:48:00+00:00",
