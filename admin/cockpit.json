@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T20:28:16.287600+00:00",
+ "generated": "2026-12-06T23:28:21.144775+00:00",
  "window_days": 28,
- "total_hours": 129.6,
- "session_hours": 223.4,
+ "total_hours": 129.8,
+ "session_hours": 223.6,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 32% of your time vs 0% target",
-   "detail": "last 28 days · 129.6h total",
-   "magnitude": 31.93479938271605,
+   "detail": "last 28 days · 129.8h total",
+   "magnitude": 32.022219368096586,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 2% of your time vs 30% target",
-   "detail": "last 28 days · 129.6h total",
-   "magnitude": 28.03990912208505,
+   "detail": "last 28 days · 129.8h total",
+   "magnitude": 28.042426577617945,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 39% of your time vs 60% target",
-   "detail": "last 28 days · 129.6h total",
-   "magnitude": 20.66379458161866,
+   "detail": "last 28 days · 129.8h total",
+   "magnitude": 20.71431629420327,
    "actions": [
     "change_target",
     "accept"
@@ -231,7 +231,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 31.9
+   "actual": 32.0
   },
   {
    "slug": "bahtzang-trader",
@@ -303,7 +303,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 18.1
+   "actual": 18.0
   }
  ],
  "projects": [
@@ -427,11 +427,11 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 31.9,
-   "hours": 41.4,
+   "actual_share": 32.0,
+   "hours": 41.6,
    "spend": 890.03,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-06T10:38:00+00:00",
+   "last_activity": "2026-12-06T21:12:00+00:00",
    "review_by": "2026-11-28",
    "cadence_days": 14,
    "next_decision": "",
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-06T09:28:12-08:00",
+   "last_activity": "2026-12-06T12:28:17-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1018,7 +1018,7 @@
  },
  "health": {
   "files": 96,
-  "lines": 212196,
+  "lines": 212213,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 2,
