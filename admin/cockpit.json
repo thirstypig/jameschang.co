@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T23:27:42.678546+00:00",
+ "generated": "2026-12-06T02:27:47.452360+00:00",
  "window_days": 28,
  "total_hours": 131.0,
  "session_hours": 225.6,
@@ -419,7 +419,7 @@
     "creep_pct": 59.0,
     "on_goal_pct": 20.9,
     "share": 56.0,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -457,7 +457,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 30.6,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -493,7 +493,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 1.0,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -531,7 +531,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -567,7 +567,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -605,7 +605,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.7,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -643,7 +643,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.6,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -679,7 +679,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-05T12:27:38-08:00",
+   "last_activity": "2026-12-05T15:27:43-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -758,7 +758,7 @@
     "creep_pct": 0.0,
     "on_goal_pct": 20.0,
     "share": 0.2,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -794,7 +794,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -830,7 +830,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -914,7 +914,7 @@
     "creep_pct": 12.5,
     "on_goal_pct": 21.7,
     "share": 4.4,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   },
   {
@@ -975,7 +975,7 @@
     "creep_pct": 80.0,
     "on_goal_pct": 22.7,
     "share": 1.9,
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-29"
    }
   }
  ],
@@ -1021,7 +1021,7 @@
   "lines": 211989,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 4,
+  "changed_files": 2,
   "warning": null
  }
 }
