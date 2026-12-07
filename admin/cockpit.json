@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T20:29:18.379511+00:00",
+ "generated": "2026-12-07T23:29:23.461606+00:00",
  "window_days": 28,
- "total_hours": 126.2,
- "session_hours": 214.0,
+ "total_hours": 125.7,
+ "session_hours": 213.2,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 31% of your time vs 0% target",
-   "detail": "last 28 days · 126.2h total",
-   "magnitude": 31.30309432633479,
+   "detail": "last 28 days · 125.7h total",
+   "magnitude": 30.596800565645854,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 2% of your time vs 30% target",
-   "detail": "last 28 days · 126.2h total",
-   "magnitude": 27.987367401734232,
+   "detail": "last 28 days · 125.7h total",
+   "magnitude": 27.979362764594104,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 38% of your time vs 60% target",
-   "detail": "last 28 days · 126.2h total",
-   "magnitude": 21.717725251991716,
+   "detail": "last 28 days · 125.7h total",
+   "magnitude": 21.680365902160936,
    "actions": [
     "change_target",
     "accept"
@@ -231,13 +231,13 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 31.3
+   "actual": 30.6
   },
   {
    "slug": "bahtzang-trader",
    "name": "Bahtzang Trader",
    "target": 0,
-   "actual": 0.2
+   "actual": 0.1
   },
   {
    "slug": "judge-tool",
@@ -297,7 +297,7 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 8.8
+   "actual": 9.5
   },
   {
    "slug": "_other",
@@ -313,10 +313,10 @@
    "status": "active",
    "target_share": 60,
    "actual_share": 38.3,
-   "hours": 48.3,
-   "spend": 2519.11,
+   "hours": 48.2,
+   "spend": 2536.41,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-07T18:30:00+00:00",
+   "last_activity": "2026-12-07T22:39:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -387,11 +387,11 @@
     }
    ],
    "alignment": {
-    "total": 161,
+    "total": 163,
     "on_goal": 23,
-    "off_goal": 138,
-    "on_goal_pct": 14.3,
-    "on_goal_major_pct": 14.3,
+    "off_goal": 140,
+    "on_goal_pct": 14.1,
+    "on_goal_major_pct": 14.1,
     "on_goal_minor_pct": 0.0,
     "new_scope": 15,
     "creep": 7,
@@ -427,8 +427,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 31.3,
-   "hours": 39.5,
+   "actual_share": 30.6,
+   "hours": 38.5,
    "spend": 896.18,
    "fixed_monthly": 0,
    "last_activity": "2026-12-07T17:39:00+00:00",
@@ -465,7 +465,7 @@
    "name": "Bahtzang Trader",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.2,
+   "actual_share": 0.1,
    "hours": 0.2,
    "spend": 42.46,
    "fixed_monthly": 0,
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-07T09:29:12-08:00",
+   "last_activity": "2026-12-07T12:29:19-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -922,11 +922,11 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 8.8,
-   "hours": 11.2,
+   "actual_share": 9.5,
+   "hours": 11.9,
    "spend": 231.32,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-07T20:13:00+00:00",
+   "last_activity": "2026-12-07T22:14:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -951,11 +951,11 @@
     }
    ],
    "alignment": {
-    "total": 38,
+    "total": 44,
     "on_goal": 3,
-    "off_goal": 35,
-    "on_goal_pct": 7.9,
-    "on_goal_major_pct": 7.9,
+    "off_goal": 41,
+    "on_goal_pct": 6.8,
+    "on_goal_major_pct": 6.8,
     "on_goal_minor_pct": 0.0,
     "new_scope": 9,
     "creep": 8,
@@ -1013,15 +1013,15 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 4376.61,
+  "claude_total": 4393.92,
   "fixed_total": 0
  },
  "health": {
   "files": 72,
-  "lines": 203184,
+  "lines": 204014,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 3,
+  "changed_files": 2,
   "warning": null
  }
 }
