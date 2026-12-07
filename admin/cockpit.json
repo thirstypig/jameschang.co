@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T14:28:47.654437+00:00",
+ "generated": "2026-12-07T17:28:57.584231+00:00",
  "window_days": 28,
- "total_hours": 127.8,
- "session_hours": 218.6,
+ "total_hours": 126.4,
+ "session_hours": 214.4,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 32% of your time vs 0% target",
-   "detail": "last 28 days · 127.8h total",
-   "magnitude": 31.997347595443088,
+   "detail": "last 28 days · 126.4h total",
+   "magnitude": 32.01129719987692,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 2% of your time vs 30% target",
-   "detail": "last 28 days · 127.8h total",
-   "magnitude": 28.01178363335942,
+   "detail": "last 28 days · 126.4h total",
+   "magnitude": 27.990021539408325,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 39% of your time vs 60% target",
-   "detail": "last 28 days · 127.8h total",
-   "magnitude": 21.316853639446904,
+   "detail": "last 28 days · 126.4h total",
+   "magnitude": 21.414347883423446,
    "actions": [
     "change_target",
     "accept"
@@ -225,7 +225,7 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 38.7
+   "actual": 38.6
   },
   {
    "slug": "fantastic-leagues",
@@ -237,7 +237,7 @@
    "slug": "bahtzang-trader",
    "name": "Bahtzang Trader",
    "target": 0,
-   "actual": 0.7
+   "actual": 0.2
   },
   {
    "slug": "judge-tool",
@@ -297,13 +297,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 7.5
+   "actual": 7.8
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 18.3
+   "actual": 18.5
   }
  ],
  "projects": [
@@ -312,11 +312,11 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 38.7,
-   "hours": 49.4,
+   "actual_share": 38.6,
+   "hours": 48.8,
    "spend": 2519.11,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-05T18:17:00+00:00",
+   "last_activity": "2026-12-07T17:23:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -387,11 +387,11 @@
     }
    ],
    "alignment": {
-    "total": 159,
+    "total": 160,
     "on_goal": 23,
-    "off_goal": 136,
-    "on_goal_pct": 14.5,
-    "on_goal_major_pct": 14.5,
+    "off_goal": 137,
+    "on_goal_pct": 14.4,
+    "on_goal_major_pct": 14.4,
     "on_goal_minor_pct": 0.0,
     "new_scope": 15,
     "creep": 7,
@@ -428,19 +428,19 @@
    "status": "parked",
    "target_share": 0,
    "actual_share": 32.0,
-   "hours": 40.9,
+   "hours": 40.5,
    "spend": 890.03,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-06T21:12:00+00:00",
+   "last_activity": "2026-12-07T17:21:00+00:00",
    "review_by": "2026-11-28",
    "cadence_days": 14,
    "next_decision": "",
    "stop_criteria": "",
    "goals": [],
    "alignment": {
-    "total": 161,
+    "total": 162,
     "on_goal": 0,
-    "off_goal": 161,
+    "off_goal": 162,
     "on_goal_pct": null,
     "on_goal_major_pct": null,
     "on_goal_minor_pct": null,
@@ -465,8 +465,8 @@
    "name": "Bahtzang Trader",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.7,
-   "hours": 0.8,
+   "actual_share": 0.2,
+   "hours": 0.3,
    "spend": 42.46,
    "fixed_monthly": 0,
    "last_activity": "2026-11-11T15:14:15-08:00",
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-07T03:28:43-08:00",
+   "last_activity": "2026-12-07T06:28:48-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -922,11 +922,11 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 7.5,
-   "hours": 9.6,
-   "spend": 232.15,
+   "actual_share": 7.8,
+   "hours": 9.9,
+   "spend": 231.32,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-07T09:05:00+00:00",
+   "last_activity": "2026-12-07T17:26:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -951,11 +951,11 @@
     }
    ],
    "alignment": {
-    "total": 34,
+    "total": 35,
     "on_goal": 3,
-    "off_goal": 31,
-    "on_goal_pct": 8.8,
-    "on_goal_major_pct": 8.8,
+    "off_goal": 32,
+    "on_goal_pct": 8.6,
+    "on_goal_major_pct": 8.6,
     "on_goal_minor_pct": 0.0,
     "new_scope": 9,
     "creep": 8,
@@ -1013,12 +1013,12 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 4371.3,
+  "claude_total": 4370.47,
   "fixed_total": 0
  },
  "health": {
   "files": 72,
-  "lines": 200857,
+  "lines": 201635,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
