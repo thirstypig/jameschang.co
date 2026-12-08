@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T02:29:28.324305+00:00",
+ "generated": "2026-12-08T05:29:33.478508+00:00",
  "window_days": 28,
- "total_hours": 127.7,
- "session_hours": 219.6,
+ "total_hours": 125.8,
+ "session_hours": 216.4,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -83,9 +83,9 @@
    "kind": "A",
    "reason": "A",
    "target": "fantastic-leagues",
-   "title": "The Fantastic Leagues: 30% of your time vs 0% target",
-   "detail": "last 28 days · 127.7h total",
-   "magnitude": 29.751337945437932,
+   "title": "The Fantastic Leagues: 29% of your time vs 0% target",
+   "detail": "last 28 days · 125.8h total",
+   "magnitude": 29.227389153859747,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 2% of your time vs 30% target",
-   "detail": "last 28 days · 127.7h total",
-   "magnitude": 27.66240264543358,
+   "detail": "last 28 days · 125.8h total",
+   "magnitude": 27.58986928104575,
    "actions": [
     "change_target",
     "accept"
@@ -113,9 +113,9 @@
    "kind": "A",
    "reason": "A",
    "target": "aleph",
-   "title": "Aleph: 38% of your time vs 60% target",
-   "detail": "last 28 days · 127.7h total",
-   "magnitude": 22.488143410346773,
+   "title": "Aleph: 37% of your time vs 60% target",
+   "detail": "last 28 days · 125.8h total",
+   "magnitude": 22.584569863981628,
    "actions": [
     "change_target",
     "accept"
@@ -161,8 +161,8 @@
    "reason": "C",
    "target": "bbq-judge",
    "title": "Unregistered work: bbq-judge",
-   "detail": "1.7h · 2 sessions",
-   "magnitude": 1.7,
+   "detail": "1.8h · 2 sessions",
+   "magnitude": 1.8,
    "actions": [
     "promote",
     "dismiss",
@@ -225,19 +225,19 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 37.5
+   "actual": 37.4
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 29.8
+   "actual": 29.2
   },
   {
    "slug": "bahtzang-trader",
    "name": "Bahtzang Trader",
    "target": 0,
-   "actual": 0.1
+   "actual": 0.0
   },
   {
    "slug": "judge-tool",
@@ -291,19 +291,19 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 2.3
+   "actual": 2.4
   },
   {
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 10.7
+   "actual": 10.9
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 18.8
+   "actual": 19.2
   }
  ],
  "projects": [
@@ -312,8 +312,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 37.5,
-   "hours": 47.9,
+   "actual_share": 37.4,
+   "hours": 47.1,
    "spend": 2536.41,
    "fixed_monthly": 0,
    "last_activity": "2026-12-07T22:39:00+00:00",
@@ -413,7 +413,7 @@
    },
    "rag": "amber",
    "rag_reasons": [
-    "time 38% vs 60% target"
+    "time 37% vs 60% target"
    ],
    "prev": {
     "creep_pct": 61.1,
@@ -427,8 +427,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 29.8,
-   "hours": 38.0,
+   "actual_share": 29.2,
+   "hours": 36.8,
    "spend": 896.18,
    "fixed_monthly": 0,
    "last_activity": "2026-12-07T17:39:00+00:00",
@@ -465,9 +465,9 @@
    "name": "Bahtzang Trader",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.1,
-   "hours": 0.1,
-   "spend": 42.46,
+   "actual_share": 0.0,
+   "hours": 0.0,
+   "spend": 0.0,
    "fixed_monthly": 0,
    "last_activity": "2026-11-11T15:14:15-08:00",
    "review_by": "2027-01-29",
@@ -476,14 +476,14 @@
    "stop_criteria": "",
    "goals": [],
    "alignment": {
-    "total": 18,
+    "total": 0,
     "on_goal": 0,
-    "off_goal": 18,
+    "off_goal": 0,
     "on_goal_pct": null,
     "on_goal_major_pct": null,
     "on_goal_minor_pct": null,
-    "new_scope": 1,
-    "creep": 1,
+    "new_scope": 0,
+    "creep": 0,
     "creep_pct": null,
     "goals": []
    },
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-07T15:29:24-08:00",
+   "last_activity": "2026-12-07T18:29:29-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -838,11 +838,11 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 2.3,
+   "actual_share": 2.4,
    "hours": 3.0,
    "spend": 67.85,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-08T02:29:00+00:00",
+   "last_activity": "2026-12-08T03:34:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -886,11 +886,11 @@
     }
    ],
    "alignment": {
-    "total": 38,
+    "total": 39,
     "on_goal": 5,
-    "off_goal": 33,
-    "on_goal_pct": 13.2,
-    "on_goal_major_pct": 13.2,
+    "off_goal": 34,
+    "on_goal_pct": 12.8,
+    "on_goal_major_pct": 12.8,
     "on_goal_minor_pct": 0.0,
     "new_scope": 3,
     "creep": 1,
@@ -922,11 +922,11 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 10.7,
-   "hours": 13.6,
+   "actual_share": 10.9,
+   "hours": 13.7,
    "spend": 266.88,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-08T02:25:00+00:00",
+   "last_activity": "2026-12-08T02:42:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -951,11 +951,11 @@
     }
    ],
    "alignment": {
-    "total": 52,
+    "total": 53,
     "on_goal": 5,
-    "off_goal": 47,
-    "on_goal_pct": 9.6,
-    "on_goal_major_pct": 9.6,
+    "off_goal": 48,
+    "on_goal_pct": 9.4,
+    "on_goal_major_pct": 9.4,
     "on_goal_minor_pct": 0.0,
     "new_scope": 10,
     "creep": 9,
@@ -997,7 +997,7 @@
   },
   {
    "path": "bbq-judge",
-   "hours": 1.7,
+   "hours": 1.8,
    "sessions": 2
   },
   {
@@ -1013,15 +1013,15 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 4429.48,
+  "claude_total": 4387.02,
   "fixed_total": 0
  },
  "health": {
   "files": 77,
-  "lines": 213083,
+  "lines": 214679,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 7,
+  "changed_files": 5,
   "warning": null
  }
 }
