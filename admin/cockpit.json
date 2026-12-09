@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-09T09:03:56.876387+00:00",
+ "generated": "2026-12-09T10:24:45.626052+00:00",
  "window_days": 28,
- "total_hours": 119.3,
- "session_hours": 207.7,
+ "total_hours": 119.0,
+ "session_hours": 207.4,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 119.3h total",
-   "magnitude": 27.180704940168553,
+   "detail": "last 28 days · 119.0h total",
+   "magnitude": 27.173598468935257,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 34% of your time vs 60% target",
-   "detail": "last 28 days · 119.3h total",
-   "magnitude": 26.180798063044186,
+   "detail": "last 28 days · 119.0h total",
+   "magnitude": 26.09555151005928,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 26% of your time vs 0% target",
-   "detail": "last 28 days · 119.3h total",
-   "magnitude": 25.82879359314616,
+   "detail": "last 28 days · 119.0h total",
+   "magnitude": 25.64183354338795,
    "actions": [
     "change_target",
     "accept"
@@ -225,13 +225,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 33.8
+   "actual": 33.9
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 25.8
+   "actual": 25.6
   },
   {
    "slug": "bahtzang-trader",
@@ -312,9 +312,9 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 33.8,
+   "actual_share": 33.9,
    "hours": 40.4,
-   "spend": 2536.41,
+   "spend": 2539.9,
    "fixed_monthly": 0,
    "last_activity": "2026-12-07T22:39:00+00:00",
    "review_by": null,
@@ -427,8 +427,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 25.8,
-   "hours": 30.8,
+   "actual_share": 25.6,
+   "hours": 30.5,
    "spend": 896.18,
    "fixed_monthly": 0,
    "last_activity": "2026-12-07T17:39:00+00:00",
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-08T22:03:53-08:00",
+   "last_activity": "2026-12-09T01:03:57-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1013,15 +1013,15 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 4569.61,
+  "claude_total": 4592.16,
   "fixed_total": 0
  },
  "health": {
   "files": 76,
-  "lines": 219535,
+  "lines": 219549,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 3,
+  "changed_files": 0,
   "warning": null
  }
 }
