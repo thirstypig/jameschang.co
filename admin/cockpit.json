@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-09T03:03:47.218624+00:00",
+ "generated": "2026-12-09T06:03:51.999352+00:00",
  "window_days": 28,
- "total_hours": 121.6,
- "session_hours": 210.2,
+ "total_hours": 119.4,
+ "session_hours": 207.6,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 121.6h total",
-   "magnitude": 27.233264793237378,
+   "detail": "last 28 days · 119.4h total",
+   "magnitude": 27.182279305691285,
    "actions": [
     "change_target",
     "accept"
@@ -98,9 +98,9 @@
    "kind": "A",
    "reason": "A",
    "target": "fantastic-leagues",
-   "title": "The Fantastic Leagues: 27% of your time vs 0% target",
-   "detail": "last 28 days · 121.6h total",
-   "magnitude": 26.848297920950426,
+   "title": "The Fantastic Leagues: 26% of your time vs 0% target",
+   "detail": "last 28 days · 119.4h total",
+   "magnitude": 26.400716645725726,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 34% of your time vs 60% target",
-   "detail": "last 28 days · 121.6h total",
-   "magnitude": 25.62554260909298,
+   "detail": "last 28 days · 119.4h total",
+   "magnitude": 26.157801665968634,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "13.0h · 5 sessions",
-   "magnitude": 13.0,
+   "detail": "13.4h · 5 sessions",
+   "magnitude": 13.4,
    "actions": [
     "promote",
     "dismiss",
@@ -225,13 +225,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 34.4
+   "actual": 33.8
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 26.8
+   "actual": 26.4
   },
   {
    "slug": "bahtzang-trader",
@@ -255,7 +255,7 @@
    "slug": "tastemakers",
    "name": "Tastemakers",
    "target": 0,
-   "actual": 0.7
+   "actual": 0.8
   },
   {
    "slug": "thirsty-pig",
@@ -297,13 +297,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 12.9
+   "actual": 13.1
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 22.3
+   "actual": 23.0
   }
  ],
  "projects": [
@@ -312,8 +312,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 34.4,
-   "hours": 41.8,
+   "actual_share": 33.8,
+   "hours": 40.4,
    "spend": 2536.41,
    "fixed_monthly": 0,
    "last_activity": "2026-12-07T22:39:00+00:00",
@@ -427,8 +427,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 26.8,
-   "hours": 32.6,
+   "actual_share": 26.4,
+   "hours": 31.5,
    "spend": 896.18,
    "fixed_monthly": 0,
    "last_activity": "2026-12-07T17:39:00+00:00",
@@ -575,7 +575,7 @@
    "name": "Tastemakers",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.7,
+   "actual_share": 0.8,
    "hours": 0.9,
    "spend": 17.37,
    "fixed_monthly": 0,
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-08T16:03:43-08:00",
+   "last_activity": "2026-12-08T19:03:48-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -922,7 +922,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 12.9,
+   "actual_share": 13.1,
    "hours": 15.6,
    "spend": 315.09,
    "fixed_monthly": 0,
@@ -987,7 +987,7 @@
   },
   {
    "path": "1234-orthok",
-   "hours": 13.0,
+   "hours": 13.4,
    "sessions": 5
   },
   {
@@ -1013,15 +1013,15 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 4555.21,
+  "claude_total": 4569.61,
   "fixed_total": 0
  },
  "health": {
-  "files": 75,
-  "lines": 218657,
+  "files": 76,
+  "lines": 219000,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 2,
+  "changed_files": 3,
   "warning": null
  }
 }
