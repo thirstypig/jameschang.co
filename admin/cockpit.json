@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T20:29:59.833164+00:00",
+ "generated": "2026-12-09T00:03:42.135737+00:00",
  "window_days": 28,
- "total_hours": 123.8,
- "session_hours": 215.6,
+ "total_hours": 121.7,
+ "session_hours": 210.7,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 28% of your time vs 0% target",
-   "detail": "last 28 days · 123.8h total",
-   "magnitude": 28.471567703424444,
+   "detail": "last 28 days · 121.7h total",
+   "magnitude": 27.530923364827242,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 123.8h total",
-   "magnitude": 27.282437951617972,
+   "detail": "last 28 days · 121.7h total",
+   "magnitude": 27.23629558628874,
    "actions": [
     "change_target",
     "accept"
@@ -113,9 +113,9 @@
    "kind": "A",
    "reason": "A",
    "target": "aleph",
-   "title": "Aleph: 35% of your time vs 60% target",
-   "detail": "last 28 days · 123.8h total",
-   "magnitude": 24.620753108029263,
+   "title": "Aleph: 34% of your time vs 60% target",
+   "detail": "last 28 days · 121.7h total",
+   "magnitude": 25.52626774384956,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "11.0h · 4 sessions",
-   "magnitude": 11.0,
+   "detail": "12.1h · 5 sessions",
+   "magnitude": 12.1,
    "actions": [
     "promote",
     "dismiss",
@@ -225,13 +225,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 35.4
+   "actual": 34.5
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 28.5
+   "actual": 27.5
   },
   {
    "slug": "bahtzang-trader",
@@ -291,19 +291,19 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 2.7
+   "actual": 2.8
   },
   {
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 12.4
+   "actual": 12.8
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 20.2
+   "actual": 21.5
   }
  ],
  "projects": [
@@ -312,8 +312,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 35.4,
-   "hours": 43.8,
+   "actual_share": 34.5,
+   "hours": 42.0,
    "spend": 2536.41,
    "fixed_monthly": 0,
    "last_activity": "2026-12-07T22:39:00+00:00",
@@ -413,13 +413,13 @@
    },
    "rag": "amber",
    "rag_reasons": [
-    "time 35% vs 60% target"
+    "time 34% vs 60% target"
    ],
    "prev": {
-    "creep_pct": 61.1,
-    "on_goal_pct": 17.3,
-    "share": 48.5,
-    "as_of": "2026-12-01"
+    "creep_pct": 54.5,
+    "on_goal_pct": 16.5,
+    "share": 41.0,
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -427,8 +427,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 28.5,
-   "hours": 35.2,
+   "actual_share": 27.5,
+   "hours": 33.5,
    "spend": 896.18,
    "fixed_monthly": 0,
    "last_activity": "2026-12-07T17:39:00+00:00",
@@ -456,8 +456,8 @@
    "prev": {
     "creep_pct": null,
     "on_goal_pct": null,
-    "share": 30.0,
-    "as_of": "2026-12-01"
+    "share": 30.9,
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -493,7 +493,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 1.0,
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -531,7 +531,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -567,7 +567,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -605,7 +605,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.7,
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -643,7 +643,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.6,
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -679,7 +679,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-08T09:29:55-08:00",
+   "last_activity": "2026-12-08T12:30:01-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -758,7 +758,7 @@
     "creep_pct": 0.0,
     "on_goal_pct": 20.0,
     "share": 0.2,
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -794,7 +794,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -830,7 +830,7 @@
     "creep_pct": null,
     "on_goal_pct": null,
     "share": 0.0,
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -838,7 +838,7 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 2.7,
+   "actual_share": 2.8,
    "hours": 3.4,
    "spend": 136.61,
    "fixed_monthly": 0,
@@ -912,9 +912,9 @@
    ],
    "prev": {
     "creep_pct": 12.5,
-    "on_goal_pct": 23.4,
-    "share": 4.2,
-    "as_of": "2026-12-01"
+    "on_goal_pct": 23.6,
+    "share": 3.5,
+    "as_of": "2026-12-02"
    }
   },
   {
@@ -922,11 +922,11 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 12.4,
-   "hours": 15.3,
-   "spend": 266.88,
+   "actual_share": 12.8,
+   "hours": 15.6,
+   "spend": 315.09,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-08T20:29:00+00:00",
+   "last_activity": "2026-12-08T20:49:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -974,8 +974,8 @@
    "prev": {
     "creep_pct": 87.5,
     "on_goal_pct": 12.8,
-    "share": 6.2,
-    "as_of": "2026-12-01"
+    "share": 6.3,
+    "as_of": "2026-12-02"
    }
   }
  ],
@@ -987,8 +987,8 @@
   },
   {
    "path": "1234-orthok",
-   "hours": 11.0,
-   "sessions": 4
+   "hours": 12.1,
+   "sessions": 5
   },
   {
    "path": "DKM",
@@ -1013,12 +1013,12 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 4507.0,
+  "claude_total": 4555.21,
   "fixed_total": 0
  },
  "health": {
-  "files": 77,
-  "lines": 219106,
+  "files": 75,
+  "lines": 217855,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
