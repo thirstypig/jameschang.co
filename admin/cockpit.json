@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T16:33:39.083371+00:00",
+ "generated": "2026-12-10T23:23:50.934279+00:00",
  "window_days": 28,
- "total_hours": 111.8,
- "session_hours": 196.1,
+ "total_hours": 110.3,
+ "session_hours": 194.3,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 111.8h total",
-   "magnitude": 26.992499875825757,
+   "detail": "last 28 days · 110.3h total",
+   "magnitude": 26.950236728115243,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 34% of your time vs 60% target",
-   "detail": "last 28 days · 111.8h total",
-   "magnitude": 26.262603685491477,
+   "detail": "last 28 days · 110.3h total",
+   "magnitude": 26.408028608844567,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 23% of your time vs 0% target",
-   "detail": "last 28 days · 111.8h total",
-   "magnitude": 23.27646153082005,
+   "detail": "last 28 days · 110.3h total",
+   "magnitude": 23.210688022564725,
    "actions": [
     "change_target",
     "accept"
@@ -177,8 +177,8 @@
    "reason": "C",
    "target": "DKM",
    "title": "Unregistered work: DKM",
-   "detail": "1.5h · 1 sessions",
-   "magnitude": 1.5,
+   "detail": "1.1h · 1 sessions",
+   "magnitude": 1.1,
    "actions": [
     "promote",
     "dismiss",
@@ -225,13 +225,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 33.7
+   "actual": 33.6
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 23.3
+   "actual": 23.2
   },
   {
    "slug": "bahtzang-trader",
@@ -297,13 +297,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 14.0
+   "actual": 14.2
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 25.1
+   "actual": 25.0
   }
  ],
  "projects": [
@@ -312,8 +312,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 33.7,
-   "hours": 37.7,
+   "actual_share": 33.6,
+   "hours": 37.1,
    "spend": 2193.01,
    "fixed_monthly": 0,
    "last_activity": "2026-12-10T06:02:00+00:00",
@@ -427,8 +427,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 23.3,
-   "hours": 26.0,
+   "actual_share": 23.2,
+   "hours": 25.6,
    "spend": 558.86,
    "fixed_monthly": 0,
    "last_activity": "2026-12-07T17:39:00+00:00",
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-09T21:04:59-08:00",
+   "last_activity": "2026-12-10T08:33:40-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -922,7 +922,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 14.0,
+   "actual_share": 14.2,
    "hours": 15.6,
    "spend": 315.09,
    "fixed_monthly": 0,
@@ -992,7 +992,7 @@
   },
   {
    "path": "DKM",
-   "hours": 1.5,
+   "hours": 1.1,
    "sessions": 1
   },
   {
