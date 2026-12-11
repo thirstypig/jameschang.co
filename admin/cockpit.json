@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11T02:34:16.055227+00:00",
+ "generated": "2026-12-11T07:39:49.665425+00:00",
  "window_days": 28,
- "total_hours": 108.2,
- "session_hours": 190.5,
+ "total_hours": 106.4,
+ "session_hours": 186.6,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 108.2h total",
-   "magnitude": 26.89104538919696,
+   "detail": "last 28 days · 106.4h total",
+   "magnitude": 26.837459521571084,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 34% of your time vs 60% target",
-   "detail": "last 28 days · 108.2h total",
-   "magnitude": 26.476175806120352,
+   "detail": "last 28 days · 106.4h total",
+   "magnitude": 26.43371983704168,
    "actions": [
     "change_target",
     "accept"
@@ -113,9 +113,9 @@
    "kind": "A",
    "reason": "A",
    "target": "fantastic-leagues",
-   "title": "The Fantastic Leagues: 23% of your time vs 0% target",
-   "detail": "last 28 days · 108.2h total",
-   "magnitude": 22.667642226329846,
+   "title": "The Fantastic Leagues: 22% of your time vs 0% target",
+   "detail": "last 28 days · 106.4h total",
+   "magnitude": 22.303614331975343,
    "actions": [
     "change_target",
     "accept"
@@ -188,22 +188,6 @@
    "severity": "medium"
   },
   {
-   "id": "C:DKM",
-   "kind": "C",
-   "reason": "C",
-   "target": "DKM",
-   "title": "Unregistered work: DKM",
-   "detail": "0.7h · 1 sessions",
-   "magnitude": 0.7,
-   "actions": [
-    "promote",
-    "dismiss",
-    "snooze"
-   ],
-   "suggested_slug": "dkm",
-   "severity": "medium"
-  },
-  {
    "id": "C:Projects",
    "kind": "C",
    "reason": "C",
@@ -225,19 +209,19 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 33.5
+   "actual": 33.6
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 22.7
+   "actual": 22.3
   },
   {
    "slug": "bahtzang-trader",
    "name": "Bahtzang Trader",
    "target": 0,
-   "actual": 0.0
+   "actual": 0.1
   },
   {
    "slug": "judge-tool",
@@ -255,7 +239,7 @@
    "slug": "tastemakers",
    "name": "Tastemakers",
    "target": 0,
-   "actual": 0.9
+   "actual": 1.0
   },
   {
    "slug": "thirsty-pig",
@@ -267,7 +251,7 @@
    "slug": "ktv-singer",
    "name": "KTV Singer",
    "target": 0,
-   "actual": 0.0
+   "actual": 0.1
   },
   {
    "slug": "jameschang-co",
@@ -291,19 +275,19 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 3.1
+   "actual": 3.2
   },
   {
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 14.4
+   "actual": 14.7
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 25.2
+   "actual": 25.0
   }
  ],
  "projects": [
@@ -312,8 +296,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 33.5,
-   "hours": 36.3,
+   "actual_share": 33.6,
+   "hours": 35.7,
    "spend": 2193.01,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:22:00+00:00",
@@ -427,8 +411,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 22.7,
-   "hours": 24.5,
+   "actual_share": 22.3,
+   "hours": 23.7,
    "spend": 559.6,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:08:00+00:00",
@@ -465,11 +449,11 @@
    "name": "Bahtzang Trader",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.0,
-   "hours": 0.0,
+   "actual_share": 0.1,
+   "hours": 0.1,
    "spend": 0.0,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-11T01:15:00+00:00",
+   "last_activity": "2026-12-11T03:09:00+00:00",
    "review_by": "2027-01-29",
    "cadence_days": 14,
    "next_decision": "",
@@ -575,11 +559,11 @@
    "name": "Tastemakers",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.9,
-   "hours": 0.9,
+   "actual_share": 1.0,
+   "hours": 1.0,
    "spend": 17.37,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-11T01:13:00+00:00",
+   "last_activity": "2026-12-11T05:16:00+00:00",
    "review_by": "2026-11-28",
    "cadence_days": 14,
    "next_decision": "",
@@ -651,11 +635,11 @@
    "name": "KTV Singer",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.0,
-   "hours": 0.0,
+   "actual_share": 0.1,
+   "hours": 0.1,
    "spend": 0.0,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-11T01:15:00+00:00",
+   "last_activity": "2026-12-11T03:04:00+00:00",
    "review_by": "2027-01-29",
    "cadence_days": 14,
    "next_decision": "",
@@ -691,7 +675,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-10T15:23:51-08:00",
+   "last_activity": "2026-12-10T18:34:17-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -838,7 +822,7 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 3.1,
+   "actual_share": 3.2,
    "hours": 3.4,
    "spend": 136.61,
    "fixed_monthly": 0,
@@ -922,7 +906,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 14.4,
+   "actual_share": 14.7,
    "hours": 15.6,
    "spend": 315.09,
    "fixed_monthly": 0,
@@ -991,11 +975,6 @@
    "sessions": 6
   },
   {
-   "path": "DKM",
-   "hours": 0.7,
-   "sessions": 1
-  },
-  {
    "path": "bbq-judge",
    "hours": 2.0,
    "sessions": 2
@@ -1013,12 +992,12 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 3900.11,
+  "claude_total": 3877.32,
   "fixed_total": 0
  },
  "health": {
   "files": 78,
-  "lines": 215242,
+  "lines": 216224,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 4,
