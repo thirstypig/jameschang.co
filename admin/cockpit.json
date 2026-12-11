@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11T07:39:49.665425+00:00",
+ "generated": "2026-12-11T11:21:55.691811+00:00",
  "window_days": 28,
- "total_hours": 106.4,
- "session_hours": 186.6,
+ "total_hours": 105.8,
+ "session_hours": 185.6,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -11,7 +11,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: parked review is due",
    "detail": "",
-   "magnitude": 12,
+   "magnitude": 13,
    "actions": [
     "keep",
     "park",
@@ -26,7 +26,7 @@
    "target": "judge-tool",
    "title": "The Judge Tool: parked review is due",
    "detail": "",
-   "magnitude": 12,
+   "magnitude": 13,
    "actions": [
     "keep",
     "park",
@@ -41,7 +41,7 @@
    "target": "tastemakers",
    "title": "Tastemakers: parked review is due",
    "detail": "",
-   "magnitude": 12,
+   "magnitude": 13,
    "actions": [
     "keep",
     "park",
@@ -56,7 +56,7 @@
    "target": "thirsty-pig",
    "title": "The Thirsty Pig: parked review is due",
    "detail": "",
-   "magnitude": 12,
+   "magnitude": 13,
    "actions": [
     "keep",
     "park",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 106.4h total",
-   "magnitude": 26.837459521571084,
+   "detail": "last 28 days · 105.8h total",
+   "magnitude": 26.822022778565056,
    "actions": [
     "change_target",
     "accept"
@@ -98,9 +98,9 @@
    "kind": "A",
    "reason": "A",
    "target": "aleph",
-   "title": "Aleph: 34% of your time vs 60% target",
-   "detail": "last 28 days · 106.4h total",
-   "magnitude": 26.43371983704168,
+   "title": "Aleph: 33% of your time vs 60% target",
+   "detail": "last 28 days · 105.8h total",
+   "magnitude": 26.582165538235444,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 22% of your time vs 0% target",
-   "detail": "last 28 days · 106.4h total",
-   "magnitude": 22.303614331975343,
+   "detail": "last 28 days · 105.8h total",
+   "magnitude": 22.29701359365979,
    "actions": [
     "change_target",
     "accept"
@@ -209,7 +209,7 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 33.6
+   "actual": 33.4
   },
   {
    "slug": "fantastic-leagues",
@@ -287,7 +287,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 25.0
+   "actual": 25.1
   }
  ],
  "projects": [
@@ -296,8 +296,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 33.6,
-   "hours": 35.7,
+   "actual_share": 33.4,
+   "hours": 35.4,
    "spend": 2193.01,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:22:00+00:00",
@@ -397,7 +397,7 @@
    },
    "rag": "amber",
    "rag_reasons": [
-    "time 34% vs 60% target"
+    "time 33% vs 60% target"
    ],
    "prev": {
     "creep_pct": 54.5,
@@ -412,7 +412,7 @@
    "status": "parked",
    "target_share": 0,
    "actual_share": 22.3,
-   "hours": 23.7,
+   "hours": 23.6,
    "spend": 559.6,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:08:00+00:00",
@@ -675,7 +675,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-10T18:34:17-08:00",
+   "last_activity": "2026-12-10T23:39:50-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
