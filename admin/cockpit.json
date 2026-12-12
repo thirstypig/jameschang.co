@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-12T00:24:36.556509+00:00",
+ "generated": "2026-12-12T04:43:35.072728+00:00",
  "window_days": 28,
- "total_hours": 106.6,
- "session_hours": 186.3,
+ "total_hours": 107.2,
+ "session_hours": 187.1,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 32% of your time vs 60% target",
-   "detail": "last 28 days · 106.6h total",
-   "magnitude": 27.651136126745882,
+   "detail": "last 28 days · 107.2h total",
+   "magnitude": 27.90436224225469,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 106.6h total",
-   "magnitude": 27.06066291432145,
+   "detail": "last 28 days · 107.2h total",
+   "magnitude": 27.078023002797636,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 21% of your time vs 0% target",
-   "detail": "last 28 days · 106.6h total",
-   "magnitude": 21.196841776110066,
+   "detail": "last 28 days · 107.2h total",
+   "magnitude": 21.0716506061548,
    "actions": [
     "change_target",
     "accept"
@@ -145,14 +145,30 @@
    "reason": "C",
    "target": "theresewhite.com",
    "title": "Unregistered work: theresewhite.com",
-   "detail": "10.4h · 12 sessions",
-   "magnitude": 10.4,
+   "detail": "10.5h · 12 sessions",
+   "magnitude": 10.5,
    "actions": [
     "promote",
     "dismiss",
     "snooze"
    ],
    "suggested_slug": "theresewhite-com",
+   "severity": "medium"
+  },
+  {
+   "id": "C:DKM",
+   "kind": "C",
+   "reason": "C",
+   "target": "DKM",
+   "title": "Unregistered work: DKM",
+   "detail": "2.4h · 1 sessions",
+   "magnitude": 2.4,
+   "actions": [
+    "promote",
+    "dismiss",
+    "snooze"
+   ],
+   "suggested_slug": "dkm",
    "severity": "medium"
   },
   {
@@ -169,22 +185,6 @@
     "snooze"
    ],
    "suggested_slug": "bbq-judge",
-   "severity": "medium"
-  },
-  {
-   "id": "C:DKM",
-   "kind": "C",
-   "reason": "C",
-   "target": "DKM",
-   "title": "Unregistered work: DKM",
-   "detail": "1.8h · 1 sessions",
-   "magnitude": 1.8,
-   "actions": [
-    "promote",
-    "dismiss",
-    "snooze"
-   ],
-   "suggested_slug": "dkm",
    "severity": "medium"
   },
   {
@@ -225,13 +225,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 32.3
+   "actual": 32.1
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 21.2
+   "actual": 21.1
   },
   {
    "slug": "bahtzang-trader",
@@ -297,13 +297,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 14.6
+   "actual": 14.5
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 27.5
+   "actual": 28.0
   }
  ],
  "projects": [
@@ -312,8 +312,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 32.3,
-   "hours": 34.5,
+   "actual_share": 32.1,
+   "hours": 34.4,
    "spend": 2193.01,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:22:00+00:00",
@@ -427,7 +427,7 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 21.2,
+   "actual_share": 21.1,
    "hours": 22.6,
    "spend": 559.6,
    "fixed_monthly": 0,
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-11T13:24:32-08:00",
+   "last_activity": "2026-12-11T16:24:37-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -922,7 +922,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 14.6,
+   "actual_share": 14.5,
    "hours": 15.5,
    "spend": 311.79,
    "fixed_monthly": 0,
@@ -992,7 +992,7 @@
   },
   {
    "path": "DKM",
-   "hours": 1.8,
+   "hours": 2.4,
    "sessions": 1
   },
   {
@@ -1007,7 +1007,7 @@
   },
   {
    "path": "theresewhite.com",
-   "hours": 10.4,
+   "hours": 10.5,
    "sessions": 12
   }
  ],
@@ -1018,7 +1018,7 @@
  },
  "health": {
   "files": 82,
-  "lines": 221527,
+  "lines": 222835,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
