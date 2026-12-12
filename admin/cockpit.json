@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-12T07:43:40.753683+00:00",
+ "generated": "2026-12-12T11:09:27.583605+00:00",
  "window_days": 28,
- "total_hours": 107.5,
- "session_hours": 187.4,
+ "total_hours": 107.7,
+ "session_hours": 187.5,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -11,7 +11,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: parked review is due",
    "detail": "",
-   "magnitude": 13,
+   "magnitude": 14,
    "actions": [
     "keep",
     "park",
@@ -26,7 +26,7 @@
    "target": "judge-tool",
    "title": "The Judge Tool: parked review is due",
    "detail": "",
-   "magnitude": 13,
+   "magnitude": 14,
    "actions": [
     "keep",
     "park",
@@ -41,7 +41,7 @@
    "target": "tastemakers",
    "title": "Tastemakers: parked review is due",
    "detail": "",
-   "magnitude": 13,
+   "magnitude": 14,
    "actions": [
     "keep",
     "park",
@@ -56,7 +56,7 @@
    "target": "thirsty-pig",
    "title": "The Thirsty Pig: parked review is due",
    "detail": "",
-   "magnitude": 13,
+   "magnitude": 14,
    "actions": [
     "keep",
     "park",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 32% of your time vs 60% target",
-   "detail": "last 28 days · 107.5h total",
-   "magnitude": 27.993903699111385,
+   "detail": "last 28 days · 107.7h total",
+   "magnitude": 28.028590597099655,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 107.5h total",
-   "magnitude": 27.086174829510227,
+   "detail": "last 28 days · 107.7h total",
+   "magnitude": 27.08933271404242,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 21% of your time vs 0% target",
-   "detail": "last 28 days · 107.5h total",
-   "magnitude": 21.01286422814631,
+   "detail": "last 28 days · 107.7h total",
+   "magnitude": 20.990091345409507,
    "actions": [
     "change_target",
     "accept"
@@ -161,8 +161,8 @@
    "reason": "C",
    "target": "DKM",
    "title": "Unregistered work: DKM",
-   "detail": "2.7h · 1 sessions",
-   "magnitude": 2.7,
+   "detail": "2.8h · 1 sessions",
+   "magnitude": 2.8,
    "actions": [
     "promote",
     "dismiss",
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-11T20:43:36-08:00",
+   "last_activity": "2026-12-11T23:43:42-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -992,7 +992,7 @@
   },
   {
    "path": "DKM",
-   "hours": 2.7,
+   "hours": 2.8,
    "sessions": 1
   },
   {
@@ -1018,7 +1018,7 @@
  },
  "health": {
   "files": 82,
-  "lines": 223294,
+  "lines": 223346,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
