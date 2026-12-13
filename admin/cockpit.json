@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:23:23.718424+00:00",
+ "generated": "2026-12-13T18:50:48.504991+00:00",
  "window_days": 28,
  "total_hours": 108.1,
  "session_hours": 187.8,
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-13T04:23:19-08:00",
+   "last_activity": "2026-12-13T07:23:25-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1018,7 +1018,7 @@
  },
  "health": {
   "files": 82,
-  "lines": 225510,
+  "lines": 225512,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
