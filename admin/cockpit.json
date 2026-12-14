@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T14:47:05.588376+00:00",
+ "generated": "2026-12-14T17:56:48.890140+00:00",
  "window_days": 28,
- "total_hours": 103.6,
- "session_hours": 178.4,
+ "total_hours": 103.0,
+ "session_hours": 176.5,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 31% of your time vs 60% target",
-   "detail": "last 28 days · 103.6h total",
-   "magnitude": 28.729022572516218,
+   "detail": "last 28 days · 103.0h total",
+   "magnitude": 28.730248611335814,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 103.6h total",
-   "magnitude": 27.151627258592033,
+   "detail": "last 28 days · 103.0h total",
+   "magnitude": 27.135037480450844,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,23 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 19% of your time vs 0% target",
-   "detail": "last 28 days · 103.6h total",
-   "magnitude": 19.21076617875717,
+   "detail": "last 28 days · 103.0h total",
+   "magnitude": 19.123119236369522,
+   "actions": [
+    "change_target",
+    "accept"
+   ],
+   "value_hint": 1,
+   "severity": "medium"
+  },
+  {
+   "id": "A:family-sites",
+   "kind": "A",
+   "reason": "A",
+   "target": "family-sites",
+   "title": "Family sites: 15% of your time vs 5% target",
+   "detail": "last 28 days · 103.0h total",
+   "magnitude": 10.083050207625517,
    "actions": [
     "change_target",
     "accept"
@@ -231,7 +246,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 19.2
+   "actual": 19.1
   },
   {
    "slug": "bahtzang-trader",
@@ -255,7 +270,7 @@
    "slug": "tastemakers",
    "name": "Tastemakers",
    "target": 0,
-   "actual": 0.4
+   "actual": 0.2
   },
   {
    "slug": "thirsty-pig",
@@ -291,19 +306,19 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 2.8
+   "actual": 2.9
   },
   {
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 15.0
+   "actual": 15.1
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 30.9
+   "actual": 31.1
   }
  ],
  "projects": [
@@ -313,7 +328,7 @@
    "status": "active",
    "target_share": 60,
    "actual_share": 31.3,
-   "hours": 32.4,
+   "hours": 32.2,
    "spend": 2193.01,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:22:00+00:00",
@@ -427,8 +442,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 19.2,
-   "hours": 19.9,
+   "actual_share": 19.1,
+   "hours": 19.7,
    "spend": 559.6,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:08:00+00:00",
@@ -575,9 +590,9 @@
    "name": "Tastemakers",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.4,
-   "hours": 0.4,
-   "spend": 26.04,
+   "actual_share": 0.2,
+   "hours": 0.2,
+   "spend": 8.67,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T16:45:00+00:00",
    "review_by": "2026-11-28",
@@ -586,9 +601,9 @@
    "stop_criteria": "",
    "goals": [],
    "alignment": {
-    "total": 4,
+    "total": 0,
     "on_goal": 0,
-    "off_goal": 4,
+    "off_goal": 0,
     "on_goal_pct": null,
     "on_goal_major_pct": null,
     "on_goal_minor_pct": null,
@@ -691,7 +706,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-14T03:47:02-08:00",
+   "last_activity": "2026-12-14T06:47:06-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -838,7 +853,7 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 2.8,
+   "actual_share": 2.9,
    "hours": 3.0,
    "spend": 126.02,
    "fixed_monthly": 0,
@@ -922,7 +937,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 15.0,
+   "actual_share": 15.1,
    "hours": 15.5,
    "spend": 311.79,
    "fixed_monthly": 0,
@@ -1014,12 +1029,12 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 3882.57,
+  "claude_total": 3865.19,
   "fixed_total": 0
  },
  "health": {
   "files": 82,
-  "lines": 226194,
+  "lines": 226196,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
