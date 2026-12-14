@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T04:44:44.677958+00:00",
+ "generated": "2026-12-14T07:44:49.365911+00:00",
  "window_days": 28,
- "total_hours": 105.1,
- "session_hours": 182.0,
+ "total_hours": 103.6,
+ "session_hours": 178.4,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 31% of your time vs 60% target",
-   "detail": "last 28 days · 105.1h total",
-   "magnitude": 28.72073357644945,
+   "detail": "last 28 days · 103.6h total",
+   "magnitude": 28.729022572516218,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 105.1h total",
-   "magnitude": 27.192273135669364,
+   "detail": "last 28 days · 103.6h total",
+   "magnitude": 27.151627258592033,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 19% of your time vs 0% target",
-   "detail": "last 28 days · 105.1h total",
-   "magnitude": 19.470429681306484,
+   "detail": "last 28 days · 103.6h total",
+   "magnitude": 19.21076617875717,
    "actions": [
     "change_target",
     "accept"
@@ -231,7 +231,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 19.5
+   "actual": 19.2
   },
   {
    "slug": "bahtzang-trader",
@@ -255,7 +255,7 @@
    "slug": "tastemakers",
    "name": "Tastemakers",
    "target": 0,
-   "actual": 0.8
+   "actual": 0.4
   },
   {
    "slug": "thirsty-pig",
@@ -297,13 +297,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 14.8
+   "actual": 15.0
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 30.4
+   "actual": 30.9
   }
  ],
  "projects": [
@@ -313,7 +313,7 @@
    "status": "active",
    "target_share": 60,
    "actual_share": 31.3,
-   "hours": 32.9,
+   "hours": 32.4,
    "spend": 2193.01,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:22:00+00:00",
@@ -427,8 +427,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 19.5,
-   "hours": 20.5,
+   "actual_share": 19.2,
+   "hours": 19.9,
    "spend": 559.6,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:08:00+00:00",
@@ -575,8 +575,8 @@
    "name": "Tastemakers",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.8,
-   "hours": 0.8,
+   "actual_share": 0.4,
+   "hours": 0.4,
    "spend": 26.04,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T16:45:00+00:00",
@@ -691,7 +691,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-13T14:27:33-08:00",
+   "last_activity": "2026-12-13T20:44:45-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -922,7 +922,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 14.8,
+   "actual_share": 15.0,
    "hours": 15.5,
    "spend": 311.79,
    "fixed_monthly": 0,
@@ -969,7 +969,8 @@
    },
    "rag": "red",
    "rag_reasons": [
-    "creep 90% ≥ 70%"
+    "creep 90% ≥ 70%",
+    "time 15% vs 5% target"
    ],
    "prev": {
     "creep_pct": 88.9,
@@ -1018,7 +1019,7 @@
  },
  "health": {
   "files": 82,
-  "lines": 226190,
+  "lines": 226191,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
