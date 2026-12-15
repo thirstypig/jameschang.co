@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-15T17:57:29.216357+00:00",
+ "generated": "2026-12-15T20:57:33.596712+00:00",
  "window_days": 28,
- "total_hours": 102.7,
- "session_hours": 175.6,
+ "total_hours": 99.7,
+ "session_hours": 170.9,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -79,13 +79,28 @@
    "severity": "high"
   },
   {
+   "id": "B3:jameschang-co",
+   "kind": "B",
+   "reason": "B3",
+   "target": "jameschang-co",
+   "title": "jameschang.co: active, but no time in 28 days",
+   "detail": "",
+   "magnitude": 0,
+   "actions": [
+    "keep",
+    "park",
+    "kill"
+   ],
+   "severity": "medium"
+  },
+  {
    "id": "A:aleph",
    "kind": "A",
    "reason": "A",
    "target": "aleph",
-   "title": "Aleph: 31% of your time vs 60% target",
-   "detail": "last 28 days · 102.7h total",
-   "magnitude": 28.810683552524765,
+   "title": "Aleph: 30% of your time vs 60% target",
+   "detail": "last 28 days · 99.7h total",
+   "magnitude": 29.671962095875138,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +114,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 102.7h total",
-   "magnitude": 27.12480381014234,
+   "detail": "last 28 days · 99.7h total",
+   "magnitude": 27.038740245261984,
    "actions": [
     "change_target",
     "accept"
@@ -113,9 +128,9 @@
    "kind": "A",
    "reason": "A",
    "target": "fantastic-leagues",
-   "title": "The Fantastic Leagues: 19% of your time vs 0% target",
-   "detail": "last 28 days · 102.7h total",
-   "magnitude": 19.03176922660605,
+   "title": "The Fantastic Leagues: 18% of your time vs 0% target",
+   "detail": "last 28 days · 99.7h total",
+   "magnitude": 18.475473801560756,
    "actions": [
     "change_target",
     "accept"
@@ -128,9 +143,9 @@
    "kind": "A",
    "reason": "A",
    "target": "family-sites",
-   "title": "Family sites: 15% of your time vs 5% target",
-   "detail": "last 28 days · 102.7h total",
-   "magnitude": 10.13692699031228,
+   "title": "Family sites: 16% of your time vs 5% target",
+   "detail": "last 28 days · 99.7h total",
+   "magnitude": 10.590022296544035,
    "actions": [
     "change_target",
     "accept"
@@ -240,13 +255,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 31.2
+   "actual": 30.3
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 19.0
+   "actual": 18.5
   },
   {
    "slug": "bahtzang-trader",
@@ -288,7 +303,7 @@
    "slug": "jameschang-co",
    "name": "jameschang.co",
    "target": 5,
-   "actual": 0.1
+   "actual": 0.0
   },
   {
    "slug": "vouch",
@@ -306,19 +321,19 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 2.9
+   "actual": 3.0
   },
   {
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 15.1
+   "actual": 15.6
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 31.2
+   "actual": 32.1
   }
  ],
  "projects": [
@@ -327,8 +342,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 31.2,
-   "hours": 32.0,
+   "actual_share": 30.3,
+   "hours": 30.2,
    "spend": 2193.01,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:22:00+00:00",
@@ -428,7 +443,7 @@
    },
    "rag": "amber",
    "rag_reasons": [
-    "time 31% vs 60% target"
+    "time 30% vs 60% target"
    ],
    "prev": {
     "creep_pct": 46.7,
@@ -442,9 +457,9 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 19.0,
-   "hours": 19.5,
-   "spend": 559.6,
+   "actual_share": 18.5,
+   "hours": 18.4,
+   "spend": 345.53,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:08:00+00:00",
    "review_by": "2026-11-28",
@@ -453,14 +468,14 @@
    "stop_criteria": "",
    "goals": [],
    "alignment": {
-    "total": 78,
+    "total": 53,
     "on_goal": 0,
-    "off_goal": 78,
+    "off_goal": 53,
     "on_goal_pct": null,
     "on_goal_major_pct": null,
     "on_goal_minor_pct": null,
-    "new_scope": 7,
-    "creep": 7,
+    "new_scope": 4,
+    "creep": 4,
     "creep_pct": null,
     "goals": []
    },
@@ -702,11 +717,11 @@
    "name": "jameschang.co",
    "status": "active",
    "target_share": 5,
-   "actual_share": 0.1,
-   "hours": 0.1,
-   "spend": 6.27,
+   "actual_share": 0.0,
+   "hours": 0.0,
+   "spend": 0.0,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-15T06:57:25-08:00",
+   "last_activity": "2026-12-15T09:57:30-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -747,19 +762,19 @@
     }
    ],
    "alignment": {
-    "total": 5,
-    "on_goal": 1,
-    "off_goal": 4,
-    "on_goal_pct": 20.0,
-    "on_goal_major_pct": 20.0,
-    "on_goal_minor_pct": 0.0,
+    "total": 0,
+    "on_goal": 0,
+    "off_goal": 0,
+    "on_goal_pct": null,
+    "on_goal_major_pct": null,
+    "on_goal_minor_pct": null,
     "new_scope": 0,
     "creep": 0,
     "creep_pct": null,
     "goals": [
      {
       "id": "g1",
-      "prompts": 1
+      "prompts": 0
      },
      {
       "id": "g2",
@@ -853,7 +868,7 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 2.9,
+   "actual_share": 3.0,
    "hours": 3.0,
    "spend": 126.02,
    "fixed_monthly": 0,
@@ -937,7 +952,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 15.1,
+   "actual_share": 15.6,
    "hours": 15.5,
    "spend": 311.79,
    "fixed_monthly": 0,
@@ -985,7 +1000,7 @@
    "rag": "red",
    "rag_reasons": [
     "creep 90% ≥ 70%",
-    "time 15% vs 5% target"
+    "time 16% vs 5% target"
    ],
    "prev": {
     "creep_pct": 90.0,
@@ -1029,12 +1044,12 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 3865.19,
+  "claude_total": 3644.85,
   "fixed_total": 0
  },
  "health": {
   "files": 82,
-  "lines": 226209,
+  "lines": 226212,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
