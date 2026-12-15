@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:57:09.012944+00:00",
+ "generated": "2026-12-15T08:57:13.801540+00:00",
  "window_days": 28,
  "total_hours": 103.0,
  "session_hours": 176.5,
@@ -11,7 +11,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: parked review is due",
    "detail": "",
-   "magnitude": 16,
+   "magnitude": 17,
    "actions": [
     "keep",
     "park",
@@ -26,7 +26,7 @@
    "target": "judge-tool",
    "title": "The Judge Tool: parked review is due",
    "detail": "",
-   "magnitude": 16,
+   "magnitude": 17,
    "actions": [
     "keep",
     "park",
@@ -41,7 +41,7 @@
    "target": "tastemakers",
    "title": "Tastemakers: parked review is due",
    "detail": "",
-   "magnitude": 16,
+   "magnitude": 17,
    "actions": [
     "keep",
     "park",
@@ -56,7 +56,7 @@
    "target": "thirsty-pig",
    "title": "The Thirsty Pig: parked review is due",
    "detail": "",
-   "magnitude": 16,
+   "magnitude": 17,
    "actions": [
     "keep",
     "park",
@@ -706,7 +706,7 @@
    "hours": 0.1,
    "spend": 6.27,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-14T18:57:05-08:00",
+   "last_activity": "2026-12-14T21:57:10-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1034,7 +1034,7 @@
  },
  "health": {
   "files": 82,
-  "lines": 226204,
+  "lines": 226205,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
