@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T17:58:05.402609+00:00",
+ "generated": "2026-12-16T21:25:01.123365+00:00",
  "window_days": 28,
- "total_hours": 95.5,
- "session_hours": 164.1,
+ "total_hours": 94.1,
+ "session_hours": 161.9,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 29% of your time vs 60% target",
-   "detail": "last 28 days · 95.5h total",
-   "magnitude": 30.619039311467784,
+   "detail": "last 28 days · 94.1h total",
+   "magnitude": 30.96710370895346,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 95.5h total",
-   "magnitude": 26.910618748546174,
+   "detail": "last 28 days · 94.1h total",
+   "magnitude": 26.86244979919679,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 17% of your time vs 0% target",
-   "detail": "last 28 days · 95.5h total",
-   "magnitude": 17.172598278669458,
+   "detail": "last 28 days · 94.1h total",
+   "magnitude": 16.687337585636666,
    "actions": [
     "change_target",
     "accept"
@@ -143,9 +143,9 @@
    "kind": "A",
    "reason": "A",
    "target": "family-sites",
-   "title": "Family sites: 16% of your time vs 5% target",
-   "detail": "last 28 days · 95.5h total",
-   "magnitude": 11.264538264712726,
+   "title": "Family sites: 17% of your time vs 5% target",
+   "detail": "last 28 days · 94.1h total",
+   "magnitude": 11.51813134892511,
    "actions": [
     "change_target",
     "accept"
@@ -255,13 +255,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 29.4
+   "actual": 29.0
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 17.2
+   "actual": 16.7
   },
   {
    "slug": "bahtzang-trader",
@@ -327,13 +327,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 16.3
+   "actual": 16.5
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 33.5
+   "actual": 34.1
   }
  ],
  "projects": [
@@ -342,8 +342,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 29.4,
-   "hours": 28.1,
+   "actual_share": 29.0,
+   "hours": 27.3,
    "spend": 2193.01,
    "fixed_monthly": 0,
    "last_activity": "2026-12-16T09:17:00+00:00",
@@ -457,8 +457,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 17.2,
-   "hours": 16.4,
+   "actual_share": 16.7,
+   "hours": 15.7,
    "spend": 345.53,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:08:00+00:00",
@@ -721,7 +721,7 @@
    "hours": 0.0,
    "spend": 0.0,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-16T06:58:01-08:00",
+   "last_activity": "2026-12-16T09:58:06-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -952,7 +952,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 16.3,
+   "actual_share": 16.5,
    "hours": 15.5,
    "spend": 311.79,
    "fixed_monthly": 0,
@@ -1049,7 +1049,7 @@
  },
  "health": {
   "files": 82,
-  "lines": 226580,
+  "lines": 226583,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 2,
