@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T08:57:51.637798+00:00",
+ "generated": "2026-12-16T11:57:56.426051+00:00",
  "window_days": 28,
- "total_hours": 96.5,
- "session_hours": 166.1,
+ "total_hours": 96.6,
+ "session_hours": 166.2,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 30% of your time vs 60% target",
-   "detail": "last 28 days · 96.5h total",
-   "magnitude": 30.421128382268282,
+   "detail": "last 28 days · 96.6h total",
+   "magnitude": 30.382735219691746,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 96.5h total",
-   "magnitude": 26.941565918249857,
+   "detail": "last 28 days · 96.6h total",
+   "magnitude": 26.944731999079824,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 18% of your time vs 0% target",
-   "detail": "last 28 days · 96.5h total",
-   "magnitude": 17.544617156016116,
+   "detail": "last 28 days · 96.6h total",
+   "magnitude": 17.526455026455025,
    "actions": [
     "change_target",
     "accept"
@@ -144,8 +144,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 16% of your time vs 5% target",
-   "detail": "last 28 days · 96.5h total",
-   "magnitude": 11.10161197466897,
+   "detail": "last 28 days · 96.6h total",
+   "magnitude": 11.084943639291467,
    "actions": [
     "change_target",
     "accept"
@@ -191,8 +191,8 @@
    "reason": "C",
    "target": "DKM",
    "title": "Unregistered work: DKM",
-   "detail": "4.1h · 1 sessions",
-   "magnitude": 4.1,
+   "detail": "4.2h · 1 sessions",
+   "magnitude": 4.2,
    "actions": [
     "promote",
     "dismiss",
@@ -343,10 +343,10 @@
    "status": "active",
    "target_share": 60,
    "actual_share": 29.6,
-   "hours": 28.5,
+   "hours": 28.6,
    "spend": 2193.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-11T01:22:00+00:00",
+   "last_activity": "2026-12-16T09:17:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -721,7 +721,7 @@
    "hours": 0.0,
    "spend": 0.0,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-15T21:57:48-08:00",
+   "last_activity": "2026-12-16T00:57:52-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1023,7 +1023,7 @@
   },
   {
    "path": "DKM",
-   "hours": 4.1,
+   "hours": 4.2,
    "sessions": 1
   },
   {
@@ -1044,12 +1044,12 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 3644.85,
+  "claude_total": 3667.8,
   "fixed_total": 0
  },
  "health": {
   "files": 82,
-  "lines": 226217,
+  "lines": 226576,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
