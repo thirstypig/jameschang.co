@@ -9,7 +9,7 @@ import json
 import os
 import subprocess
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -256,6 +256,91 @@ def build_html(recovery, sleep, cycle):
     return "\n".join(parts)
 
 
+# --- Private health dashboard feed -------------------------------------------
+# Sends the last few nights to health.jameschang.co, which files them in Notion.
+# Lives in this script on purpose: WHOOP rotates the refresh token on every use,
+# so a second app with its own copy of the token would break this feed.
+# This repo's Action logs are PUBLIC: never print health values here.
+
+def _whoop_records(token, path, start_iso):
+    """All records since start_iso. Raises on any error so the caller can skip."""
+    records, next_token = [], None
+    while True:
+        params = {"limit": "25", "start": start_iso}
+        if next_token:
+            params["nextToken"] = next_token
+        req = Request(f"{API_BASE}{path}?{urlencode(params)}", headers={
+            "Authorization": f"Bearer {token}", "User-Agent": USER_AGENT, "Accept": "application/json",
+        })
+        with urlopen(req, timeout=15) as resp:
+            body = json.loads(resp.read())
+        records += body.get("records", [])
+        next_token = body.get("next_token")
+        if not next_token:
+            return records
+
+
+def _local_date(iso_utc, offset):
+    """WHOOP gives UTC times plus an offset like '-08:00'. Return the local date."""
+    sign = -1 if offset.startswith("-") else 1
+    digits = offset.lstrip("+-").split(":") if offset not in ("", "Z") else ["0", "0"]
+    delta = timedelta(hours=int(digits[0]), minutes=int(digits[1])) * sign
+    return (datetime.fromisoformat(iso_utc.replace("Z", "+00:00")) + delta).date().isoformat()
+
+
+def build_dashboard_days(sleeps, recoveries, cycles):
+    """One dict per day, dated by the morning you woke up."""
+    main = {}
+    for s in sleeps:
+        if s.get("nap") or s.get("score_state") != "SCORED" or not s.get("end"):
+            continue
+        day = _local_date(s["end"], s.get("timezone_offset", ""))
+        stages = s["score"]["stage_summary"]
+        ms = max(stages["total_in_bed_time_milli"] - stages["total_awake_time_milli"], 0)
+        if day not in main or ms > main[day][1]:
+            main[day] = (s, ms)
+    by_sleep = {r.get("sleep_id"): r["score"] for r in recoveries if r.get("score_state") == "SCORED"}
+    cycle_by_id = {r.get("sleep_id"): r.get("cycle_id") for r in recoveries}
+    # An open cycle's strain is still climbing, so only finished days are sent.
+    strain = {c["id"]: c["score"]["strain"] for c in cycles if c.get("end") and c.get("score_state") == "SCORED"}
+    days = []
+    for day, (s, ms) in sorted(main.items()):
+        rec = by_sleep.get(s["id"], {})
+        row = {
+            "date": day, "sleep_hours": round(ms / 3_600_000, 2),
+            "sleep_efficiency": s["score"].get("sleep_efficiency_percentage"),
+            "recovery": rec.get("recovery_score"), "hrv_ms": rec.get("hrv_rmssd_milli"),
+            "resting_hr": rec.get("resting_heart_rate"), "strain": strain.get(cycle_by_id.get(s["id"])),
+        }
+        days.append({k: v for k, v in row.items() if v is not None})
+    return days
+
+
+def push_private_dashboard(token):
+    """Best effort: a problem here must never break the public /now feed."""
+    url, key = os.environ.get("HEALTH_INGEST_URL"), os.environ.get("HEALTH_INGEST_TOKEN")
+    if not url or not key:
+        return
+    try:
+        back = int(os.environ.get("HEALTH_BACKFILL_DAYS") or 7)
+        start = (datetime.now(timezone.utc) - timedelta(days=back)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        days = build_dashboard_days(
+            _whoop_records(token, "/activity/sleep", start),
+            _whoop_records(token, "/recovery", start),
+            _whoop_records(token, "/cycle", start),
+        )
+        for i in range(0, len(days), 20):
+            req = Request(url, method="POST",
+                          data=json.dumps({"source": "WHOOP", "days": days[i:i + 20]}).encode(),
+                          headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
+                                   "User-Agent": USER_AGENT})
+            with urlopen(req, timeout=120) as resp:  # a sleeping free server needs about a minute
+                resp.read()
+        print(f"Private dashboard: sent {len(days)} day(s).")
+    except Exception as e:  # noqa: BLE001
+        print(f"Private dashboard: skipped ({type(e).__name__}).", file=sys.stderr)
+
+
 def main():
     require_env("WHOOP_TOKEN_KEY", "WHOOP_CLIENT_ID", "WHOOP_CLIENT_SECRET")
 
@@ -270,6 +355,8 @@ def main():
     if new_refresh:
         encrypt_refresh_token(new_refresh)
         print("Refresh token rotated and re-encrypted.")
+
+    push_private_dashboard(access_token)
 
     recovery = fetch_latest_recovery(access_token)
     sleep = fetch_latest_sleep(access_token)

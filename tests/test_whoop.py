@@ -248,3 +248,45 @@ class TestWhoopApiErrorSkipsHeartbeat:
 
         assert calls["heartbeat"] == 0, "heartbeat must not be recorded on API error"
         assert calls["write"] == 0, "page must not be rewritten on API error"
+
+
+# --- private dashboard feed ---------------------------------------------------
+
+def _load_whoop_module():
+    import importlib.util
+    import pathlib
+    import sys
+    bin_dir = pathlib.Path(__file__).resolve().parent.parent / "bin"
+    sys.path.insert(0, str(bin_dir))
+    spec = importlib.util.spec_from_file_location("update_whoop_dash", bin_dir / "update-whoop.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def _sleep(sid, end, in_bed, nap=False):
+    return {"id": sid, "end": end, "nap": nap, "timezone_offset": "-08:00", "score_state": "SCORED",
+            "score": {"sleep_efficiency_percentage": 90.0, "stage_summary": {
+                "total_in_bed_time_milli": in_bed * 3_600_000, "total_awake_time_milli": 3_600_000}}}
+
+
+def test_dashboard_days_use_wake_date_skip_naps_and_unfinished_strain():
+    m = _load_whoop_module()
+    sleeps = [_sleep("a", "2026-01-06T07:30:00.000Z", 8), _sleep("n", "2026-01-06T06:00:00.000Z", 12, nap=True),
+              _sleep("b", "2026-01-07T14:00:00.000Z", 7)]
+    recs = [{"sleep_id": "a", "cycle_id": 1, "score_state": "SCORED", "score": {"recovery_score": 60, "hrv_rmssd_milli": 40, "resting_heart_rate": 60}},
+            {"sleep_id": "b", "cycle_id": 2, "score_state": "PENDING_SCORE"}]
+    cycles = [{"id": 1, "end": "x", "score_state": "SCORED", "score": {"strain": 9.5}}, {"id": 2, "end": None, "score_state": "SCORED", "score": {"strain": 1}}]
+    days = m.build_dashboard_days(sleeps, recs, cycles)
+    assert days[0] == {"date": "2026-01-05", "sleep_hours": 7.0, "sleep_efficiency": 90.0, "recovery": 60, "hrv_ms": 40, "resting_hr": 60, "strain": 9.5}
+    assert days[1] == {"date": "2026-01-07", "sleep_hours": 6.0, "sleep_efficiency": 90.0}
+
+
+def test_dashboard_push_failure_never_raises_or_prints_values(monkeypatch, capsys):
+    m = _load_whoop_module()
+    monkeypatch.setenv("HEALTH_INGEST_URL", "https://example.invalid/api/ingest")
+    monkeypatch.setenv("HEALTH_INGEST_TOKEN", "secret-token")
+    monkeypatch.setattr(m, "urlopen", lambda *a, **k: (_ for _ in ()).throw(OSError("boom 60")))
+    m.push_private_dashboard("t")
+    out = capsys.readouterr()
+    assert "skipped (OSError)" in out.err and "60" not in out.err + out.out and "secret" not in out.err

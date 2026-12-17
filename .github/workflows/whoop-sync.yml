@@ -3,7 +3,12 @@ name: Sync WHOOP data to /now
 on:
   schedule:
     - cron: '0 10 * * *'  # 10:00 UTC = 3:00 AM PT (PDT; 2:00 AM PST in winter). Cron must be UTC — GitHub requires it.
+    - cron: '0 18 * * *'  # 18:00 UTC = 10 AM PST / 11 AM PDT, so last night's sleep shows the same day.
   workflow_dispatch:
+    inputs:
+      backfill_days:
+        description: 'Days of WHOOP history to send to the private dashboard'
+        default: '7'
 
 concurrency:
   group: now-html-writer
@@ -32,6 +37,9 @@ jobs:
           WHOOP_CLIENT_ID: ${{ secrets.WHOOP_CLIENT_ID }}
           WHOOP_CLIENT_SECRET: ${{ secrets.WHOOP_CLIENT_SECRET }}
           WHOOP_TOKEN_KEY: ${{ secrets.WHOOP_TOKEN_KEY }}
+          HEALTH_INGEST_URL: ${{ secrets.HEALTH_INGEST_URL }}
+          HEALTH_INGEST_TOKEN: ${{ secrets.HEALTH_INGEST_TOKEN }}
+          HEALTH_BACKFILL_DAYS: ${{ inputs.backfill_days }}
         run: python3 bin/update-whoop.py
 
       - name: Commit and push (updated /now + rotated token)
