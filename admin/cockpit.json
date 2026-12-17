@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T07:17:55.520985+00:00",
+ "generated": "2026-12-17T13:18:10.290878+00:00",
  "window_days": 28,
- "total_hours": 88.3,
- "session_hours": 151.5,
+ "total_hours": 89.7,
+ "session_hours": 154.0,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -11,7 +11,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: parked review is due",
    "detail": "",
-   "magnitude": 18,
+   "magnitude": 19,
    "actions": [
     "keep",
     "park",
@@ -26,7 +26,7 @@
    "target": "judge-tool",
    "title": "The Judge Tool: parked review is due",
    "detail": "",
-   "magnitude": 18,
+   "magnitude": 19,
    "actions": [
     "keep",
     "park",
@@ -41,7 +41,7 @@
    "target": "tastemakers",
    "title": "Tastemakers: parked review is due",
    "detail": "",
-   "magnitude": 18,
+   "magnitude": 19,
    "actions": [
     "keep",
     "park",
@@ -56,7 +56,7 @@
    "target": "thirsty-pig",
    "title": "The Thirsty Pig: parked review is due",
    "detail": "",
-   "magnitude": 18,
+   "magnitude": 19,
    "actions": [
     "keep",
     "park",
@@ -98,9 +98,9 @@
    "kind": "A",
    "reason": "A",
    "target": "aleph",
-   "title": "Aleph: 27% of your time vs 60% target",
-   "detail": "last 28 days · 88.3h total",
-   "magnitude": 32.91289308176101,
+   "title": "Aleph: 26% of your time vs 60% target",
+   "detail": "last 28 days · 89.7h total",
+   "magnitude": 33.76974540048319,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 88.3h total",
-   "magnitude": 26.65880503144654,
+   "detail": "last 28 days · 89.7h total",
+   "magnitude": 26.70909991946974,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 16% of your time vs 0% target",
-   "detail": "last 28 days · 88.3h total",
-   "magnitude": 16.128930817610062,
+   "detail": "last 28 days · 89.7h total",
+   "magnitude": 15.691011583968283,
    "actions": [
     "change_target",
     "accept"
@@ -143,9 +143,9 @@
    "kind": "A",
    "reason": "A",
    "target": "family-sites",
-   "title": "Family sites: 18% of your time vs 5% target",
-   "detail": "last 28 days · 88.3h total",
-   "magnitude": 12.590251572327041,
+   "title": "Family sites: 17% of your time vs 5% target",
+   "detail": "last 28 days · 89.7h total",
+   "magnitude": 12.32546614631729,
    "actions": [
     "change_target",
     "accept"
@@ -218,6 +218,22 @@
    "severity": "medium"
   },
   {
+   "id": "C:jchealth",
+   "kind": "C",
+   "reason": "C",
+   "target": "jchealth",
+   "title": "Unregistered work: jchealth",
+   "detail": "1.4h · 1 sessions",
+   "magnitude": 1.4,
+   "actions": [
+    "promote",
+    "dismiss",
+    "snooze"
+   ],
+   "suggested_slug": "jchealth",
+   "severity": "medium"
+  },
+  {
    "id": "C:karmart.pasadenaworks.com",
    "kind": "C",
    "reason": "C",
@@ -231,6 +247,22 @@
     "snooze"
    ],
    "suggested_slug": "karmart-pasadenaworks-com",
+   "severity": "medium"
+  },
+  {
+   "id": "C:kcbs-marketing",
+   "kind": "C",
+   "reason": "C",
+   "target": "kcbs-marketing",
+   "title": "Unregistered work: kcbs-marketing",
+   "detail": "0.5h · 1 sessions",
+   "magnitude": 0.5,
+   "actions": [
+    "promote",
+    "dismiss",
+    "snooze"
+   ],
+   "suggested_slug": "kcbs-marketing",
    "severity": "medium"
   },
   {
@@ -255,13 +287,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 27.1
+   "actual": 26.2
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 16.1
+   "actual": 15.7
   },
   {
    "slug": "bahtzang-trader",
@@ -327,13 +359,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 17.6
+   "actual": 17.3
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 35.2
+   "actual": 36.9
   }
  ],
  "projects": [
@@ -342,11 +374,11 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 27.1,
-   "hours": 23.9,
-   "spend": 1903.39,
+   "actual_share": 26.2,
+   "hours": 23.5,
+   "spend": 1908.92,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-16T09:17:00+00:00",
+   "last_activity": "2026-12-17T09:39:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -417,11 +449,11 @@
     }
    ],
    "alignment": {
-    "total": 74,
+    "total": 75,
     "on_goal": 4,
-    "off_goal": 70,
-    "on_goal_pct": 5.4,
-    "on_goal_major_pct": 5.4,
+    "off_goal": 71,
+    "on_goal_pct": 5.3,
+    "on_goal_major_pct": 5.3,
     "on_goal_minor_pct": 0.0,
     "new_scope": 3,
     "creep": 2,
@@ -443,7 +475,7 @@
    },
    "rag": "amber",
    "rag_reasons": [
-    "time 27% vs 60% target"
+    "time 26% vs 60% target"
    ],
    "prev": {
     "creep_pct": 42.9,
@@ -457,8 +489,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 16.1,
-   "hours": 14.2,
+   "actual_share": 15.7,
+   "hours": 14.1,
    "spend": 281.69,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:08:00+00:00",
@@ -721,7 +753,7 @@
    "hours": 0.0,
    "spend": 0.0,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-16T20:17:52-08:00",
+   "last_activity": "2026-12-17T01:33:15-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -952,7 +984,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 17.6,
+   "actual_share": 17.3,
    "hours": 15.5,
    "spend": 311.79,
    "fixed_monthly": 0,
@@ -1000,7 +1032,7 @@
    "rag": "red",
    "rag_reasons": [
     "creep 90% ≥ 70%",
-    "time 18% vs 5% target"
+    "time 17% vs 5% target"
    ],
    "prev": {
     "creep_pct": 90.0,
@@ -1032,8 +1064,18 @@
    "sessions": 2
   },
   {
+   "path": "jchealth",
+   "hours": 1.4,
+   "sessions": 1
+  },
+  {
    "path": "karmart.pasadenaworks.com",
    "hours": 0.9,
+   "sessions": 1
+  },
+  {
+   "path": "kcbs-marketing",
+   "hours": 0.5,
    "sessions": 1
   },
   {
@@ -1044,15 +1086,15 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 3357.61,
+  "claude_total": 3363.14,
   "fixed_total": 0
  },
  "health": {
-  "files": 82,
-  "lines": 226600,
+  "files": 62,
+  "lines": 181224,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 2,
+  "changed_files": 3,
   "warning": null
  }
 }
