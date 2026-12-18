@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T13:40:15.535199+00:00",
+ "generated": "2026-12-18T20:45:13.080333+00:00",
  "window_days": 28,
- "total_hours": 89.9,
- "session_hours": 152.6,
+ "total_hours": 88.1,
+ "session_hours": 149.0,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 25% of your time vs 60% target",
-   "detail": "last 28 days · 89.9h total",
-   "magnitude": 35.274328081556995,
+   "detail": "last 28 days · 88.1h total",
+   "magnitude": 35.21219573716736,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 89.9h total",
-   "magnitude": 26.717639789928946,
+   "detail": "last 28 days · 88.1h total",
+   "magnitude": 26.649955858241896,
    "actions": [
     "change_target",
     "accept"
@@ -128,9 +128,9 @@
    "kind": "A",
    "reason": "A",
    "target": "fantastic-leagues",
-   "title": "The Fantastic Leagues: 14% of your time vs 0% target",
-   "detail": "last 28 days · 89.9h total",
-   "magnitude": 13.839975285758419,
+   "title": "The Fantastic Leagues: 13% of your time vs 0% target",
+   "detail": "last 28 days · 88.1h total",
+   "magnitude": 12.873628452516082,
    "actions": [
     "change_target",
     "accept"
@@ -143,9 +143,9 @@
    "kind": "A",
    "reason": "A",
    "target": "family-sites",
-   "title": "Family sites: 17% of your time vs 5% target",
-   "detail": "last 28 days · 89.9h total",
-   "magnitude": 12.280506641952424,
+   "title": "Family sites: 18% of your time vs 5% target",
+   "detail": "last 28 days · 88.1h total",
+   "magnitude": 12.636839450119812,
    "actions": [
     "change_target",
     "accept"
@@ -175,8 +175,8 @@
    "reason": "C",
    "target": "theresewhite.com",
    "title": "Unregistered work: theresewhite.com",
-   "detail": "10.0h · 10 sessions",
-   "magnitude": 10.0,
+   "detail": "9.3h · 10 sessions",
+   "magnitude": 9.3,
    "actions": [
     "promote",
     "dismiss",
@@ -207,8 +207,8 @@
    "reason": "C",
    "target": "kcbs-marketing",
    "title": "Unregistered work: kcbs-marketing",
-   "detail": "3.0h · 1 sessions",
-   "magnitude": 3.0,
+   "detail": "3.4h · 1 sessions",
+   "magnitude": 3.4,
    "actions": [
     "promote",
     "dismiss",
@@ -287,13 +287,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 24.7
+   "actual": 24.8
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 13.8
+   "actual": 12.9
   },
   {
    "slug": "bahtzang-trader",
@@ -353,19 +353,19 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 3.3
+   "actual": 3.4
   },
   {
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 17.3
+   "actual": 17.6
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 40.3
+   "actual": 40.7
   }
  ],
  "projects": [
@@ -374,8 +374,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 24.7,
-   "hours": 22.2,
+   "actual_share": 24.8,
+   "hours": 21.8,
    "spend": 1912.24,
    "fixed_monthly": 0,
    "last_activity": "2026-12-17T16:51:00+00:00",
@@ -489,8 +489,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 13.8,
-   "hours": 12.4,
+   "actual_share": 12.9,
+   "hours": 11.3,
    "spend": 228.33,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:08:00+00:00",
@@ -753,7 +753,7 @@
    "hours": 0.0,
    "spend": 0.0,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-18T02:40:11-08:00",
+   "last_activity": "2026-12-18T05:40:16-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -900,7 +900,7 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 3.3,
+   "actual_share": 3.4,
    "hours": 3.0,
    "spend": 126.02,
    "fixed_monthly": 0,
@@ -984,7 +984,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 17.3,
+   "actual_share": 17.6,
    "hours": 15.5,
    "spend": 311.79,
    "fixed_monthly": 0,
@@ -1032,7 +1032,7 @@
    "rag": "red",
    "rag_reasons": [
     "creep 90% ≥ 70%",
-    "time 17% vs 5% target"
+    "time 18% vs 5% target"
    ],
    "prev": {
     "creep_pct": 90.0,
@@ -1075,12 +1075,12 @@
   },
   {
    "path": "kcbs-marketing",
-   "hours": 3.0,
+   "hours": 3.4,
    "sessions": 1
   },
   {
    "path": "theresewhite.com",
-   "hours": 10.0,
+   "hours": 9.3,
    "sessions": 10
   }
  ],
@@ -1091,7 +1091,7 @@
  },
  "health": {
   "files": 62,
-  "lines": 185083,
+  "lines": 185979,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 1,
