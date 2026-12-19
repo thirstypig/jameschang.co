@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T06:38:54.096083+00:00",
+ "generated": "2026-12-19T09:38:58.663516+00:00",
  "window_days": 28,
- "total_hours": 91.0,
- "session_hours": 152.7,
+ "total_hours": 90.8,
+ "session_hours": 151.4,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -11,7 +11,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: parked review is due",
    "detail": "",
-   "magnitude": 20,
+   "magnitude": 21,
    "actions": [
     "keep",
     "park",
@@ -26,7 +26,7 @@
    "target": "judge-tool",
    "title": "The Judge Tool: parked review is due",
    "detail": "",
-   "magnitude": 20,
+   "magnitude": 21,
    "actions": [
     "keep",
     "park",
@@ -41,7 +41,7 @@
    "target": "tastemakers",
    "title": "Tastemakers: parked review is due",
    "detail": "",
-   "magnitude": 20,
+   "magnitude": 21,
    "actions": [
     "keep",
     "park",
@@ -56,7 +56,7 @@
    "target": "thirsty-pig",
    "title": "The Thirsty Pig: parked review is due",
    "detail": "",
-   "magnitude": 20,
+   "magnitude": 21,
    "actions": [
     "keep",
     "park",
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 22% of your time vs 60% target",
-   "detail": "last 28 days · 91.0h total",
-   "magnitude": 38.28846153846155,
+   "detail": "last 28 days · 90.8h total",
+   "magnitude": 38.46523442281797,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 91.0h total",
-   "magnitude": 26.75671550671551,
+   "detail": "last 28 days · 90.8h total",
+   "magnitude": 26.748378014444853,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 17% of your time vs 5% target",
-   "detail": "last 28 days · 91.0h total",
-   "magnitude": 12.074786324786324,
+   "detail": "last 28 days · 90.8h total",
+   "magnitude": 12.11868037703513,
    "actions": [
     "change_target",
     "accept"
@@ -144,8 +144,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 12% of your time vs 0% target",
-   "detail": "last 28 days · 91.0h total",
-   "magnitude": 11.834554334554335,
+   "detail": "last 28 days · 90.8h total",
+   "magnitude": 11.522218141755417,
    "actions": [
     "change_target",
     "accept"
@@ -175,8 +175,8 @@
    "reason": "C",
    "target": "theresewhite.com",
    "title": "Unregistered work: theresewhite.com",
-   "detail": "9.0h · 10 sessions",
-   "magnitude": 9.0,
+   "detail": "8.8h · 10 sessions",
+   "magnitude": 8.8,
    "actions": [
     "promote",
     "dismiss",
@@ -207,8 +207,8 @@
    "reason": "C",
    "target": "jchealth",
    "title": "Unregistered work: jchealth",
-   "detail": "5.4h · 2 sessions",
-   "magnitude": 5.4,
+   "detail": "5.9h · 2 sessions",
+   "magnitude": 5.9,
    "actions": [
     "promote",
     "dismiss",
@@ -287,13 +287,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 21.7
+   "actual": 21.5
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 11.8
+   "actual": 11.5
   },
   {
    "slug": "bahtzang-trader",
@@ -353,7 +353,7 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 3.2
+   "actual": 3.3
   },
   {
    "slug": "family-sites",
@@ -365,7 +365,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 45.5
+   "actual": 46.0
   }
  ],
  "projects": [
@@ -374,8 +374,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 21.7,
-   "hours": 19.8,
+   "actual_share": 21.5,
+   "hours": 19.5,
    "spend": 1912.24,
    "fixed_monthly": 0,
    "last_activity": "2026-12-17T16:51:00+00:00",
@@ -489,8 +489,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 11.8,
-   "hours": 10.8,
+   "actual_share": 11.5,
+   "hours": 10.5,
    "spend": 228.33,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T01:08:00+00:00",
@@ -753,7 +753,7 @@
    "hours": 0.0,
    "spend": 0.0,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-18T19:38:50-08:00",
+   "last_activity": "2026-12-18T22:38:55-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -900,7 +900,7 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 3.2,
+   "actual_share": 3.3,
    "hours": 3.0,
    "spend": 126.02,
    "fixed_monthly": 0,
@@ -1065,7 +1065,7 @@
   },
   {
    "path": "jchealth",
-   "hours": 5.4,
+   "hours": 5.9,
    "sessions": 2
   },
   {
@@ -1080,7 +1080,7 @@
   },
   {
    "path": "theresewhite.com",
-   "hours": 9.0,
+   "hours": 8.8,
    "sessions": 10
   }
  ],
@@ -1091,7 +1091,7 @@
  },
  "health": {
   "files": 62,
-  "lines": 182299,
+  "lines": 183203,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 1,
