@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T00:55:16.836922+00:00",
+ "generated": "2026-12-20T03:55:21.364208+00:00",
  "window_days": 28,
- "total_hours": 89.6,
- "session_hours": 148.4,
+ "total_hours": 89.8,
+ "session_hours": 149.4,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -83,9 +83,9 @@
    "kind": "A",
    "reason": "A",
    "target": "aleph",
-   "title": "Aleph: 20% of your time vs 60% target",
-   "detail": "last 28 days · 89.6h total",
-   "magnitude": 40.4862015503876,
+   "title": "Aleph: 19% of your time vs 60% target",
+   "detail": "last 28 days · 89.8h total",
+   "magnitude": 40.526055204852085,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 4% of your time vs 30% target",
-   "detail": "last 28 days · 89.6h total",
-   "magnitude": 26.240310077519382,
+   "detail": "last 28 days · 89.8h total",
+   "magnitude": 26.02518876098527,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 17% of your time vs 5% target",
-   "detail": "last 28 days · 89.6h total",
-   "magnitude": 12.344806201550387,
+   "detail": "last 28 days · 89.8h total",
+   "magnitude": 12.309382349300655,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 11% of your time vs 0% target",
-   "detail": "last 28 days · 89.6h total",
-   "magnitude": 11.179844961240311,
+   "detail": "last 28 days · 89.8h total",
+   "magnitude": 11.15701200643644,
    "actions": [
     "change_target",
     "accept"
@@ -208,8 +208,8 @@
    "reason": "C",
    "target": "DKM",
    "title": "Unregistered work: DKM",
-   "detail": "4.9h · 2 sessions",
-   "magnitude": 4.9,
+   "detail": "4.8h · 2 sessions",
+   "magnitude": 4.8,
    "actions": [
     "promote",
     "dismiss",
@@ -338,7 +338,7 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 3.8
+   "actual": 4.0
   },
   {
    "slug": "family-sites",
@@ -350,7 +350,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 47.6
+   "actual": 47.5
   }
  ],
  "projects": [
@@ -738,7 +738,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-19T13:55:13-08:00",
+   "last_activity": "2026-12-19T16:55:17-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -885,11 +885,11 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 3.8,
-   "hours": 3.4,
-   "spend": 126.02,
+   "actual_share": 4.0,
+   "hours": 3.6,
+   "spend": 132.43,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-19T22:09:00+00:00",
+   "last_activity": "2026-12-20T03:55:00+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -933,11 +933,11 @@
     }
    ],
    "alignment": {
-    "total": 42,
+    "total": 52,
     "on_goal": 1,
-    "off_goal": 41,
-    "on_goal_pct": 2.4,
-    "on_goal_major_pct": 2.4,
+    "off_goal": 51,
+    "on_goal_pct": 1.9,
+    "on_goal_major_pct": 1.9,
     "on_goal_minor_pct": 0.0,
     "new_scope": 1,
     "creep": 1,
@@ -1040,7 +1040,7 @@
   },
   {
    "path": "DKM",
-   "hours": 4.9,
+   "hours": 4.8,
    "sessions": 2
   },
   {
@@ -1071,12 +1071,12 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 3415.93,
+  "claude_total": 3422.33,
   "fixed_total": 0
  },
  "health": {
-  "files": 61,
-  "lines": 166397,
+  "files": 62,
+  "lines": 166962,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 4,
