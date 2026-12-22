@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T03:56:36.592363+00:00",
+ "generated": "2026-12-22T06:56:42.436157+00:00",
  "window_days": 28,
- "total_hours": 92.2,
- "session_hours": 155.9,
+ "total_hours": 92.3,
+ "session_hours": 156.1,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 14% of your time vs 60% target",
-   "detail": "last 28 days · 92.2h total",
-   "magnitude": 46.29438717067583,
+   "detail": "last 28 days · 92.3h total",
+   "magnitude": 46.31913101041103,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 4% of your time vs 30% target",
-   "detail": "last 28 days · 92.2h total",
-   "magnitude": 25.82353650449147,
+   "detail": "last 28 days · 92.3h total",
+   "magnitude": 25.83107660829271,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 12% of your time vs 0% target",
-   "detail": "last 28 days · 92.2h total",
-   "magnitude": 12.081750768674263,
+   "detail": "last 28 days · 92.3h total",
+   "magnitude": 12.204369019678643,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 15% of your time vs 5% target",
-   "detail": "last 28 days · 92.2h total",
-   "magnitude": 10.22939651534334,
+   "detail": "last 28 days · 92.3h total",
+   "magnitude": 10.201901666967563,
    "actions": [
     "change_target",
     "accept"
@@ -278,7 +278,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 12.1
+   "actual": 12.2
   },
   {
    "slug": "bahtzang-trader",
@@ -474,11 +474,11 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 12.1,
-   "hours": 11.1,
+   "actual_share": 12.2,
+   "hours": 11.3,
    "spend": 228.33,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-22T02:28:00+00:00",
+   "last_activity": "2026-12-22T05:40:00+00:00",
    "review_by": "2026-11-28",
    "cadence_days": 14,
    "next_decision": "",
@@ -738,7 +738,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-21T16:56:33-08:00",
+   "last_activity": "2026-12-21T19:56:38-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1076,7 +1076,7 @@
  },
  "health": {
   "files": 62,
-  "lines": 188665,
+  "lines": 188816,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 6,
