@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T06:56:42.436157+00:00",
+ "generated": "2026-12-22T10:20:02.268179+00:00",
  "window_days": 28,
- "total_hours": 92.3,
- "session_hours": 156.1,
+ "total_hours": 92.0,
+ "session_hours": 155.8,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -11,7 +11,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: parked review is due",
    "detail": "",
-   "magnitude": 23,
+   "magnitude": 24,
    "actions": [
     "keep",
     "park",
@@ -26,7 +26,7 @@
    "target": "judge-tool",
    "title": "The Judge Tool: parked review is due",
    "detail": "",
-   "magnitude": 23,
+   "magnitude": 24,
    "actions": [
     "keep",
     "park",
@@ -41,7 +41,7 @@
    "target": "tastemakers",
    "title": "Tastemakers: parked review is due",
    "detail": "",
-   "magnitude": 23,
+   "magnitude": 24,
    "actions": [
     "keep",
     "park",
@@ -56,7 +56,7 @@
    "target": "thirsty-pig",
    "title": "The Thirsty Pig: parked review is due",
    "detail": "",
-   "magnitude": 23,
+   "magnitude": 24,
    "actions": [
     "keep",
     "park",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 14% of your time vs 60% target",
-   "detail": "last 28 days · 92.3h total",
-   "magnitude": 46.31913101041103,
+   "detail": "last 28 days · 92.0h total",
+   "magnitude": 46.277013159483275,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 4% of your time vs 30% target",
-   "detail": "last 28 days · 92.3h total",
-   "magnitude": 25.83107660829271,
+   "detail": "last 28 days · 92.0h total",
+   "magnitude": 25.818242182784015,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 12% of your time vs 0% target",
-   "detail": "last 28 days · 92.3h total",
-   "magnitude": 12.204369019678643,
+   "detail": "last 28 days · 92.0h total",
+   "magnitude": 11.93408185440058,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 15% of your time vs 5% target",
-   "detail": "last 28 days · 92.3h total",
-   "magnitude": 10.201901666967563,
+   "detail": "last 28 days · 92.0h total",
+   "magnitude": 10.248702161052757,
    "actions": [
     "change_target",
     "accept"
@@ -278,7 +278,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 12.2
+   "actual": 11.9
   },
   {
    "slug": "bahtzang-trader",
@@ -350,7 +350,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 54.2
+   "actual": 54.3
   }
  ],
  "projects": [
@@ -474,8 +474,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 12.2,
-   "hours": 11.3,
+   "actual_share": 11.9,
+   "hours": 11.0,
    "spend": 228.33,
    "fixed_monthly": 0,
    "last_activity": "2026-12-22T05:40:00+00:00",
@@ -738,7 +738,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-21T19:56:38-08:00",
+   "last_activity": "2026-12-21T22:56:44-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1076,7 +1076,7 @@
  },
  "health": {
   "files": 62,
-  "lines": 188816,
+  "lines": 188817,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 6,
