@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T18:17:34.787394+00:00",
+ "generated": "2026-12-23T21:45:21.218524+00:00",
  "window_days": 28,
- "total_hours": 87.9,
- "session_hours": 151.0,
+ "total_hours": 90.2,
+ "session_hours": 154.4,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -65,6 +65,21 @@
    "severity": "medium"
   },
   {
+   "id": "B1:family-sites",
+   "kind": "B",
+   "reason": "B1",
+   "target": "family-sites",
+   "title": "Family sites: untouched 15 days (cadence 14)",
+   "detail": "",
+   "magnitude": 1,
+   "actions": [
+    "keep",
+    "park",
+    "kill"
+   ],
+   "severity": "medium"
+  },
+  {
    "id": "G:family-sites",
    "kind": "G",
    "reason": "G",
@@ -83,9 +98,9 @@
    "kind": "A",
    "reason": "A",
    "target": "aleph",
-   "title": "Aleph: 14% of your time vs 60% target",
-   "detail": "last 28 days · 87.9h total",
-   "magnitude": 46.23269486061066,
+   "title": "Aleph: 13% of your time vs 60% target",
+   "detail": "last 28 days · 90.2h total",
+   "magnitude": 46.59124492057629,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +114,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 87.9h total",
-   "magnitude": 26.55635628042228,
+   "detail": "last 28 days · 90.2h total",
+   "magnitude": 26.64604112793991,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +129,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 16% of your time vs 5% target",
-   "detail": "last 28 days · 87.9h total",
-   "magnitude": 10.968771730197862,
+   "detail": "last 28 days · 90.2h total",
+   "magnitude": 10.552887575421744,
    "actions": [
     "change_target",
     "accept"
@@ -172,6 +187,22 @@
    "severity": "medium"
   },
   {
+   "id": "C:nodding",
+   "kind": "C",
+   "reason": "C",
+   "target": "nodding",
+   "title": "Unregistered work: nodding",
+   "detail": "7.4h · 1 sessions",
+   "magnitude": 7.4,
+   "actions": [
+    "promote",
+    "dismiss",
+    "snooze"
+   ],
+   "suggested_slug": "nodding",
+   "severity": "medium"
+  },
+  {
    "id": "C:jchealth",
    "kind": "C",
    "reason": "C",
@@ -185,22 +216,6 @@
     "snooze"
    ],
    "suggested_slug": "jchealth",
-   "severity": "medium"
-  },
-  {
-   "id": "C:nodding",
-   "kind": "C",
-   "reason": "C",
-   "target": "nodding",
-   "title": "Unregistered work: nodding",
-   "detail": "6.5h · 1 sessions",
-   "magnitude": 6.5,
-   "actions": [
-    "promote",
-    "dismiss",
-    "snooze"
-   ],
-   "suggested_slug": "nodding",
    "severity": "medium"
   },
   {
@@ -225,8 +240,8 @@
    "reason": "C",
    "target": "bbq-judge",
    "title": "Unregistered work: bbq-judge",
-   "detail": "1.1h · 2 sessions",
-   "magnitude": 1.1,
+   "detail": "1.3h · 3 sessions",
+   "magnitude": 1.3,
    "actions": [
     "promote",
     "dismiss",
@@ -257,13 +272,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 13.8
+   "actual": 13.4
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 7.8
+   "actual": 9.0
   },
   {
    "slug": "bahtzang-trader",
@@ -329,13 +344,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 16.0
+   "actual": 15.6
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 58.4
+   "actual": 58.1
   }
  ],
  "projects": [
@@ -344,7 +359,7 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 13.8,
+   "actual_share": 13.4,
    "hours": 12.1,
    "spend": 1366.96,
    "fixed_monthly": 0,
@@ -445,7 +460,7 @@
    },
    "rag": "amber",
    "rag_reasons": [
-    "time 14% vs 60% target"
+    "time 13% vs 60% target"
    ],
    "prev": {
     "creep_pct": 42.9,
@@ -459,20 +474,20 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 7.8,
-   "hours": 6.8,
+   "actual_share": 9.0,
+   "hours": 8.1,
    "spend": 318.12,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-23T18:15:00+00:00",
+   "last_activity": "2026-12-23T21:17:00+00:00",
    "review_by": "2026-11-28",
    "cadence_days": 14,
    "next_decision": "",
    "stop_criteria": "",
    "goals": [],
    "alignment": {
-    "total": 52,
+    "total": 53,
     "on_goal": 0,
-    "off_goal": 52,
+    "off_goal": 53,
     "on_goal_pct": null,
     "on_goal_major_pct": null,
     "on_goal_minor_pct": null,
@@ -537,7 +552,7 @@
    "hours": 0.0,
    "spend": 0.0,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-23T10:09:14-08:00",
+   "last_activity": "2026-12-23T11:54:40-08:00",
    "review_by": "2026-11-28",
    "cadence_days": 14,
    "next_decision": "",
@@ -723,7 +738,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-23T07:17:31-08:00",
+   "last_activity": "2026-12-23T10:17:36-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -954,7 +969,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 16.0,
+   "actual_share": 15.6,
    "hours": 14.0,
    "spend": 264.02,
    "fixed_monthly": 0,
@@ -1025,8 +1040,8 @@
   },
   {
    "path": "bbq-judge",
-   "hours": 1.1,
-   "sessions": 2
+   "hours": 1.3,
+   "sessions": 3
   },
   {
    "path": "jchealth",
@@ -1045,7 +1060,7 @@
   },
   {
    "path": "nodding",
-   "hours": 6.5,
+   "hours": 7.4,
    "sessions": 1
   },
   {
@@ -1056,15 +1071,15 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 2857.52,
+  "claude_total": 2857.67,
   "fixed_total": 0
  },
  "health": {
-  "files": 63,
-  "lines": 191018,
+  "files": 62,
+  "lines": 190784,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 8,
+  "changed_files": 9,
   "warning": null
  }
 }
