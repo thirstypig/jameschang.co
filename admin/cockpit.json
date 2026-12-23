@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T05:45:14.934299+00:00",
+ "generated": "2026-12-23T08:48:11.617424+00:00",
  "window_days": 28,
- "total_hours": 88.5,
- "session_hours": 150.4,
+ "total_hours": 88.3,
+ "session_hours": 150.3,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -11,7 +11,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: parked review is due",
    "detail": "",
-   "magnitude": 24,
+   "magnitude": 25,
    "actions": [
     "keep",
     "park",
@@ -26,7 +26,7 @@
    "target": "judge-tool",
    "title": "The Judge Tool: parked review is due",
    "detail": "",
-   "magnitude": 24,
+   "magnitude": 25,
    "actions": [
     "keep",
     "park",
@@ -41,7 +41,7 @@
    "target": "tastemakers",
    "title": "Tastemakers: parked review is due",
    "detail": "",
-   "magnitude": 24,
+   "magnitude": 25,
    "actions": [
     "keep",
     "park",
@@ -56,7 +56,7 @@
    "target": "thirsty-pig",
    "title": "The Thirsty Pig: parked review is due",
    "detail": "",
-   "magnitude": 24,
+   "magnitude": 25,
    "actions": [
     "keep",
     "park",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 14% of your time vs 60% target",
-   "detail": "last 28 days · 88.5h total",
-   "magnitude": 46.33119939747694,
+   "detail": "last 28 days · 88.3h total",
+   "magnitude": 46.295072682650556,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 88.5h total",
-   "magnitude": 26.580995418314192,
+   "detail": "last 28 days · 88.3h total",
+   "magnitude": 26.57195897048644,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 16% of your time vs 5% target",
-   "detail": "last 28 days · 88.5h total",
-   "magnitude": 10.854515784849054,
+   "detail": "last 28 days · 88.3h total",
+   "magnitude": 10.896419356868668,
    "actions": [
     "change_target",
     "accept"
@@ -193,8 +193,8 @@
    "reason": "C",
    "target": "nodding",
    "title": "Unregistered work: nodding",
-   "detail": "6.3h · 1 sessions",
-   "magnitude": 6.3,
+   "detail": "6.5h · 1 sessions",
+   "magnitude": 6.5,
    "actions": [
     "promote",
     "dismiss",
@@ -225,8 +225,8 @@
    "reason": "C",
    "target": "bbq-judge",
    "title": "Unregistered work: bbq-judge",
-   "detail": "0.9h · 2 sessions",
-   "magnitude": 0.9,
+   "detail": "1.0h · 2 sessions",
+   "magnitude": 1.0,
    "actions": [
     "promote",
     "dismiss",
@@ -263,7 +263,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 8.9
+   "actual": 8.3
   },
   {
    "slug": "bahtzang-trader",
@@ -335,7 +335,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 57.6
+   "actual": 58.0
   }
  ],
  "projects": [
@@ -459,11 +459,11 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 8.9,
-   "hours": 7.8,
+   "actual_share": 8.3,
+   "hours": 7.3,
    "spend": 228.33,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-23T05:02:00+00:00",
+   "last_activity": "2026-12-23T06:41:00+00:00",
    "review_by": "2026-11-28",
    "cadence_days": 14,
    "next_decision": "",
@@ -537,7 +537,7 @@
    "hours": 0.0,
    "spend": 0.0,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-07T18:24:29-08:00",
+   "last_activity": "2026-12-22T23:10:18-08:00",
    "review_by": "2026-11-28",
    "cadence_days": 14,
    "next_decision": "",
@@ -723,7 +723,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-22T18:44:57-08:00",
+   "last_activity": "2026-12-22T21:45:16-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1025,7 +1025,7 @@
   },
   {
    "path": "bbq-judge",
-   "hours": 0.9,
+   "hours": 1.0,
    "sessions": 2
   },
   {
@@ -1045,7 +1045,7 @@
   },
   {
    "path": "nodding",
-   "hours": 6.3,
+   "hours": 6.5,
    "sessions": 1
   },
   {
@@ -1061,7 +1061,7 @@
  },
  "health": {
   "files": 62,
-  "lines": 188462,
+  "lines": 189256,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 7,
