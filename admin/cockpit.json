@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:48:11.617424+00:00",
+ "generated": "2026-12-23T12:17:24.820800+00:00",
  "window_days": 28,
  "total_hours": 88.3,
  "session_hours": 150.3,
@@ -461,9 +461,9 @@
    "target_share": 0,
    "actual_share": 8.3,
    "hours": 7.3,
-   "spend": 228.33,
+   "spend": 318.12,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-23T06:41:00+00:00",
+   "last_activity": "2026-12-23T09:06:00+00:00",
    "review_by": "2026-11-28",
    "cadence_days": 14,
    "next_decision": "",
@@ -723,7 +723,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-22T21:45:16-08:00",
+   "last_activity": "2026-12-23T00:48:13-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1056,12 +1056,12 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 2760.19,
+  "claude_total": 2849.98,
   "fixed_total": 0
  },
  "health": {
   "files": 62,
-  "lines": 189256,
+  "lines": 189261,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 7,
