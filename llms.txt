@@ -34,7 +34,7 @@ The /now page also lists active projects, back-burner work, and what James is cu
 
 ## Analytics
 
-Google Analytics 4 (measurement ID G-B3HW5VBDB3) is installed on all pages. IP addresses are anonymized. No PII is collected.
+Google Analytics 4 (measurement ID G-JJPG1YTMWD) is installed on all pages. GA4 stores no IP addresses; Google signals is on (aggregate demographics only).
 
 ## Previous roles
 

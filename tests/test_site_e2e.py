@@ -396,20 +396,33 @@ class TestDarkModeParity:
 
 # ── Tests: GA4 ───────────────────────────────────────────────────
 
+# The OAuth callback pages carry ?code=… in their address. GA4 sends the full
+# page address to Google, so analytics there would ship one-time auth codes to
+# a third party. They stay analytics-free (2026-12-23, security review).
+CALLBACK_PAGES = {"spotify/callback/index.html", "whoop/callback/index.html"}
+
+
 class TestGA4:
-    """Google Analytics 4 must be present on all pages."""
+    """Google Analytics 4 must be present on every page except the OAuth callbacks."""
+
+    def test_no_analytics_on_oauth_callbacks(self):
+        for f in sorted(CALLBACK_PAGES):
+            _, body = fetch(f)
+            assert "googletagmanager" not in body and "gtag(" not in body, f
+            csp = parse_page(body).metas.get("content-security-policy", "")
+            assert "google" not in csp, f"{f}: CSP still allows Google hosts"
 
     def test_ga4_snippet_on_all_pages(self):
         failures = []
-        for f in HTML_FILES:
+        for f in [f for f in HTML_FILES if f not in CALLBACK_PAGES]:
             _, body = fetch(f)
-            if "G-B3HW5VBDB3" not in body:
+            if "G-JJPG1YTMWD" not in body:
                 failures.append(f)
         assert not failures, f"Missing GA4 snippet:\n" + "\n".join(failures)
 
     def test_csp_allows_google(self):
         failures = []
-        for f in HTML_FILES:
+        for f in [f for f in HTML_FILES if f not in CALLBACK_PAGES]:
             _, body = fetch(f)
             p = parse_page(body)
             csp = p.metas.get("content-security-policy", "")
@@ -470,7 +483,7 @@ class TestPrivacyPolicy:
     def test_mentions_ga4(self):
         _, body = fetch("privacy/index.html")
         assert "Google Analytics 4" in body, "Privacy policy does not mention GA4"
-        assert "G-B3HW5VBDB3" in body, "Privacy policy does not mention measurement ID"
+        assert "G-JJPG1YTMWD" in body, "Privacy policy does not mention measurement ID"
 
     def test_discloses_google_limited_use(self):
         """The "jameschang.co" Google OAuth app (Gmail access for the owner's
