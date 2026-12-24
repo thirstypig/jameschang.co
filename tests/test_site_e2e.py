@@ -403,7 +403,7 @@ class TestGA4:
         failures = []
         for f in HTML_FILES:
             _, body = fetch(f)
-            if "G-B3HW5VBDB3" not in body:
+            if "G-JJPG1YTMWD" not in body:
                 failures.append(f)
         assert not failures, f"Missing GA4 snippet:\n" + "\n".join(failures)
 
@@ -470,7 +470,7 @@ class TestPrivacyPolicy:
     def test_mentions_ga4(self):
         _, body = fetch("privacy/index.html")
         assert "Google Analytics 4" in body, "Privacy policy does not mention GA4"
-        assert "G-B3HW5VBDB3" in body, "Privacy policy does not mention measurement ID"
+        assert "G-JJPG1YTMWD" in body, "Privacy policy does not mention measurement ID"
 
     def test_discloses_google_limited_use(self):
         """The "jameschang.co" Google OAuth app (Gmail access for the owner's

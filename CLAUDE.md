@@ -302,7 +302,7 @@ For screenshotting with a forced theme, temporarily write `index.html` with `<ht
 
 ## Analytics
 
-**Google Analytics 4** is installed on all pages (measurement ID `G-B3HW5VBDB3`, added 2026-04-20). CSP headers include `googletagmanager.com` (script-src + **img-src**, the latter added 2026-04-28 after browser-testing surfaced silently-blocked GA4 measurement pixels), `google-analytics.com` (img-src), and `*.google-analytics.com *.analytics.google.com` (connect-src). The GA4 snippet is placed before `</head>` in every HTML file including callback pages.
+**Google Analytics 4** is installed on all pages (measurement ID `G-JJPG1YTMWD` since 2026-12-23, when James moved the site to a new property with Google signals on; the old property `G-B3HW5VBDB3`, live 2026-04-20 to 2026-12-23, keeps the earlier history). CSP headers include `googletagmanager.com` (script-src + **img-src**, the latter added 2026-04-28 after browser-testing surfaced silently-blocked GA4 measurement pixels), `google-analytics.com` (img-src), and `*.google-analytics.com *.analytics.google.com` (connect-src). The GA4 snippet is placed before `</head>` in every HTML file including callback pages.
 
 ## WCAG contrast compliance
 
