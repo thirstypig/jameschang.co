@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T01:09:06.975311+00:00",
+ "generated": "2026-12-25T04:09:12.251385+00:00",
  "window_days": 28,
- "total_hours": 103.0,
- "session_hours": 172.2,
+ "total_hours": 102.8,
+ "session_hours": 171.9,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 12% of your time vs 60% target",
-   "detail": "last 28 days · 103.0h total",
-   "magnitude": 48.255136709270346,
+   "detail": "last 28 days · 102.8h total",
+   "magnitude": 48.22847413653316,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 103.0h total",
-   "magnitude": 27.062233727012888,
+   "detail": "last 28 days · 102.8h total",
+   "magnitude": 27.055564564077617,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 19% of your time vs 5% target",
-   "detail": "last 28 days · 103.0h total",
-   "magnitude": 14.285444642183037,
+   "detail": "last 28 days · 102.8h total",
+   "magnitude": 14.329225447273124,
    "actions": [
     "change_target",
     "accept"
@@ -257,13 +257,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 11.7
+   "actual": 11.8
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 8.0
+   "actual": 7.8
   },
   {
    "slug": "bahtzang-trader",
@@ -335,7 +335,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 57.5
+   "actual": 57.6
   }
  ],
  "projects": [
@@ -344,7 +344,7 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 11.7,
+   "actual_share": 11.8,
    "hours": 12.1,
    "spend": 1366.96,
    "fixed_monthly": 0,
@@ -459,8 +459,8 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 8.0,
-   "hours": 8.3,
+   "actual_share": 7.8,
+   "hours": 8.0,
    "spend": 318.12,
    "fixed_monthly": 0,
    "last_activity": "2026-12-24T09:06:06-08:00",
@@ -723,7 +723,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-24T14:09:03-08:00",
+   "last_activity": "2026-12-24T17:09:08-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
