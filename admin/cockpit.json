@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:09:28.122571+00:00",
+ "generated": "2026-12-25T16:09:33.238541+00:00",
  "window_days": 28,
  "total_hours": 101.0,
  "session_hours": 168.4,
@@ -723,7 +723,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-25T02:09:24-08:00",
+   "last_activity": "2026-12-25T05:09:29-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
