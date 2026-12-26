@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T18:57:00.939049+00:00",
+ "generated": "2026-12-26T22:17:06.106458+00:00",
  "window_days": 28,
  "total_hours": 100.7,
- "session_hours": 170.6,
+ "session_hours": 170.7,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -85,7 +85,7 @@
    "target": "aleph",
    "title": "Aleph: 6% of your time vs 60% target",
    "detail": "last 28 days · 100.7h total",
-   "magnitude": 53.621136865342166,
+   "magnitude": 53.62535848224134,
    "actions": [
     "change_target",
     "accept"
@@ -100,7 +100,7 @@
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
    "detail": "last 28 days · 100.7h total",
-   "magnitude": 27.324779249448124,
+   "magnitude": 27.326549746304877,
    "actions": [
     "change_target",
     "accept"
@@ -115,7 +115,7 @@
    "target": "family-sites",
    "title": "Family sites: 22% of your time vs 5% target",
    "detail": "last 28 days · 100.7h total",
-   "magnitude": 16.91059602649007,
+   "magnitude": 16.896095301125087,
    "actions": [
     "change_target",
     "accept"
@@ -263,7 +263,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 8.3
+   "actual": 8.4
   },
   {
    "slug": "bahtzang-trader",
@@ -459,11 +459,11 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 8.3,
+   "actual_share": 8.4,
    "hours": 8.4,
    "spend": 96.67,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-26T18:57:00+00:00",
+   "last_activity": "2026-12-26T19:01:00+00:00",
    "review_by": "2026-11-28",
    "cadence_days": 14,
    "next_decision": "",
@@ -723,7 +723,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-26T07:36:22-08:00",
+   "last_activity": "2026-12-26T10:57:02-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1061,10 +1061,10 @@
  },
  "health": {
   "files": 63,
-  "lines": 212232,
+  "lines": 212237,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 5,
+  "changed_files": 4,
   "warning": null
  }
 }
