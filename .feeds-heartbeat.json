@@ -1,12 +1,12 @@
 {
   "fbst": {
-    "last_success_utc": "2026-12-26T00:33:55.313313+00:00"
+    "last_success_utc": "2026-12-26T06:24:03.287017+00:00"
   },
   "gcal": {
     "last_success_utc": "2026-12-26T04:16:35.218238+00:00"
   },
   "mlb": {
-    "last_success_utc": "2026-12-26T00:33:54.840924+00:00"
+    "last_success_utc": "2026-12-26T06:24:02.841376+00:00"
   },
   "plex": {
     "last_error": "fetch failed \u2014 preserving last known content",
