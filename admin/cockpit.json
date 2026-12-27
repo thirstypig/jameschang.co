@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T08:43:11.356922+00:00",
+ "generated": "2026-12-27T15:09:13.228461+00:00",
  "window_days": 28,
- "total_hours": 101.5,
- "session_hours": 171.8,
+ "total_hours": 101.7,
+ "session_hours": 171.9,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 6% of your time vs 60% target",
-   "detail": "last 28 days · 101.5h total",
-   "magnitude": 53.67662344767219,
+   "detail": "last 28 days · 101.7h total",
+   "magnitude": 53.68284418210636,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 101.5h total",
-   "magnitude": 27.34804967448985,
+   "detail": "last 28 days · 101.7h total",
+   "magnitude": 27.35065857790895,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 22% of your time vs 5% target",
-   "detail": "last 28 days · 101.5h total",
-   "magnitude": 16.720006564910555,
+   "detail": "last 28 days · 101.7h total",
+   "magnitude": 16.698639121167407,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "C",
    "target": "nodding",
    "title": "Unregistered work: nodding",
-   "detail": "16.1h · 2 sessions",
-   "magnitude": 16.1,
+   "detail": "16.2h · 2 sessions",
+   "magnitude": 16.2,
    "actions": [
     "promote",
     "dismiss",
@@ -323,7 +323,7 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 2.7
+   "actual": 2.6
   },
   {
    "slug": "family-sites",
@@ -723,7 +723,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-26T17:46:39-08:00",
+   "last_activity": "2026-12-27T00:43:12-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -870,7 +870,7 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 2.7,
+   "actual_share": 2.6,
    "hours": 2.7,
    "spend": 106.41,
    "fixed_monthly": 0,
@@ -1045,7 +1045,7 @@
   },
   {
    "path": "nodding",
-   "hours": 16.1,
+   "hours": 16.2,
    "sessions": 2
   },
   {
@@ -1061,7 +1061,7 @@
  },
  "health": {
   "files": 63,
-  "lines": 194611,
+  "lines": 194668,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 3,
