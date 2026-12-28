@@ -1,69 +1,9 @@
 {
- "generated": "2026-12-28T13:50:03.303843+00:00",
+ "generated": "2026-12-28T17:51:22.762609+00:00",
  "window_days": 28,
- "total_hours": 102.2,
- "session_hours": 170.7,
+ "total_hours": 101.8,
+ "session_hours": 169.6,
  "decisions": [
-  {
-   "id": "B2:fantastic-leagues",
-   "kind": "B",
-   "reason": "B2",
-   "target": "fantastic-leagues",
-   "title": "The Fantastic Leagues: parked review is due",
-   "detail": "",
-   "magnitude": 30,
-   "actions": [
-    "keep",
-    "park",
-    "kill"
-   ],
-   "severity": "medium"
-  },
-  {
-   "id": "B2:judge-tool",
-   "kind": "B",
-   "reason": "B2",
-   "target": "judge-tool",
-   "title": "The Judge Tool: parked review is due",
-   "detail": "",
-   "magnitude": 30,
-   "actions": [
-    "keep",
-    "park",
-    "kill"
-   ],
-   "severity": "medium"
-  },
-  {
-   "id": "B2:tastemakers",
-   "kind": "B",
-   "reason": "B2",
-   "target": "tastemakers",
-   "title": "Tastemakers: parked review is due",
-   "detail": "",
-   "magnitude": 30,
-   "actions": [
-    "keep",
-    "park",
-    "kill"
-   ],
-   "severity": "medium"
-  },
-  {
-   "id": "B2:thirsty-pig",
-   "kind": "B",
-   "reason": "B2",
-   "target": "thirsty-pig",
-   "title": "The Thirsty Pig: parked review is due",
-   "detail": "",
-   "magnitude": 30,
-   "actions": [
-    "keep",
-    "park",
-    "kill"
-   ],
-   "severity": "medium"
-  },
   {
    "id": "G:family-sites",
    "kind": "G",
@@ -84,8 +24,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 6% of your time vs 60% target",
-   "detail": "last 28 days · 102.2h total",
-   "magnitude": 53.717865101364204,
+   "detail": "last 28 days · 101.8h total",
+   "magnitude": 53.84056784056784,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +39,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 102.2h total",
-   "magnitude": 27.365345942714278,
+   "detail": "last 28 days · 101.8h total",
+   "magnitude": 27.353262353262352,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +54,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 20% of your time vs 5% target",
-   "detail": "last 28 days · 102.2h total",
-   "magnitude": 15.344583944779608,
+   "detail": "last 28 days · 101.8h total",
+   "magnitude": 15.233142233142235,
    "actions": [
     "change_target",
     "accept"
@@ -145,8 +85,8 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "12.5h · 5 sessions",
-   "magnitude": 12.5,
+   "detail": "12.4h · 5 sessions",
+   "magnitude": 12.4,
    "actions": [
     "promote",
     "dismiss",
@@ -257,13 +197,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 6.3
+   "actual": 6.2
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 8.2
+   "actual": 8.3
   },
   {
    "slug": "bahtzang-trader",
@@ -329,13 +269,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 20.3
+   "actual": 20.2
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 62.0
+   "actual": 62.1
   }
  ],
  "projects": [
@@ -344,8 +284,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 6.3,
-   "hours": 6.4,
+   "actual_share": 6.2,
+   "hours": 6.3,
    "spend": 794.51,
    "fixed_monthly": 0,
    "last_activity": "2026-12-17T16:51:00+00:00",
@@ -457,14 +397,14 @@
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
-   "status": "parked",
+   "status": "active",
    "target_share": 0,
-   "actual_share": 8.2,
+   "actual_share": 8.3,
    "hours": 8.4,
    "spend": 228.22,
    "fixed_monthly": 0,
    "last_activity": "2026-12-27T01:18:00+00:00",
-   "review_by": "2026-11-28",
+   "review_by": "2027-01-27",
    "cadence_days": 14,
    "next_decision": "",
    "stop_criteria": "",
@@ -481,10 +421,8 @@
     "creep_pct": null,
     "goals": []
    },
-   "rag": "amber",
-   "rag_reasons": [
-    "review due 2026-11-28"
-   ],
+   "rag": "green",
+   "rag_reasons": [],
    "prev": {
     "creep_pct": null,
     "on_goal_pct": null,
@@ -531,14 +469,14 @@
   {
    "slug": "judge-tool",
    "name": "The Judge Tool",
-   "status": "parked",
+   "status": "active",
    "target_share": 0,
    "actual_share": 0.0,
    "hours": 0.0,
    "spend": 0.0,
    "fixed_monthly": 0,
    "last_activity": "2026-12-23T11:54:40-08:00",
-   "review_by": "2026-11-28",
+   "review_by": "2027-01-27",
    "cadence_days": 14,
    "next_decision": "",
    "stop_criteria": "",
@@ -555,9 +493,9 @@
     "creep_pct": null,
     "goals": []
    },
-   "rag": "amber",
+   "rag": "red",
    "rag_reasons": [
-    "review due 2026-11-28"
+    "blocked"
    ],
    "prev": {
     "creep_pct": null,
@@ -605,14 +543,14 @@
   {
    "slug": "tastemakers",
    "name": "Tastemakers",
-   "status": "parked",
+   "status": "active",
    "target_share": 0,
    "actual_share": 0.2,
    "hours": 0.2,
    "spend": 8.67,
    "fixed_monthly": 0,
    "last_activity": "2026-12-11T16:45:00+00:00",
-   "review_by": "2026-11-28",
+   "review_by": "2027-01-27",
    "cadence_days": 14,
    "next_decision": "",
    "stop_criteria": "",
@@ -629,10 +567,8 @@
     "creep_pct": null,
     "goals": []
    },
-   "rag": "amber",
-   "rag_reasons": [
-    "review due 2026-11-28"
-   ],
+   "rag": "green",
+   "rag_reasons": [],
    "prev": {
     "creep_pct": null,
     "on_goal_pct": null,
@@ -643,14 +579,14 @@
   {
    "slug": "thirsty-pig",
    "name": "The Thirsty Pig",
-   "status": "parked",
+   "status": "active",
    "target_share": 0,
    "actual_share": 0.0,
    "hours": 0.0,
    "spend": 0.0,
    "fixed_monthly": 0,
    "last_activity": "2026-11-11T15:14:50-08:00",
-   "review_by": "2026-11-28",
+   "review_by": "2027-01-27",
    "cadence_days": 14,
    "next_decision": "",
    "stop_criteria": "",
@@ -667,10 +603,8 @@
     "creep_pct": null,
     "goals": []
    },
-   "rag": "amber",
-   "rag_reasons": [
-    "review due 2026-11-28"
-   ],
+   "rag": "green",
+   "rag_reasons": [],
    "prev": {
     "creep_pct": null,
     "on_goal_pct": null,
@@ -723,7 +657,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-28T01:27:37-08:00",
+   "last_activity": "2026-12-28T05:50:04-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -954,8 +888,8 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 20.3,
-   "hours": 20.8,
+   "actual_share": 20.2,
+   "hours": 20.6,
    "spend": 340.54,
    "fixed_monthly": 0,
    "last_activity": "2026-12-26T07:12:00+00:00",
@@ -1015,7 +949,7 @@
  "candidates": [
   {
    "path": "1234-orthok",
-   "hours": 12.5,
+   "hours": 12.4,
    "sessions": 5
   },
   {
