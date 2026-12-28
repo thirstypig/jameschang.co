@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T02:32:00.307231+00:00",
+ "generated": "2026-12-28T05:32:04.815239+00:00",
  "window_days": 28,
- "total_hours": 102.8,
- "session_hours": 173.2,
+ "total_hours": 104.1,
+ "session_hours": 174.5,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 6% of your time vs 60% target",
-   "detail": "last 28 days · 102.8h total",
-   "magnitude": 53.75553754727174,
+   "detail": "last 28 days · 104.1h total",
+   "magnitude": 53.830531091539896,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 102.8h total",
-   "magnitude": 27.38114532685035,
+   "detail": "last 28 days · 104.1h total",
+   "magnitude": 27.412596744061915,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 21% of your time vs 5% target",
-   "detail": "last 28 days · 102.8h total",
-   "magnitude": 16.448946515397086,
+   "detail": "last 28 days · 104.1h total",
+   "magnitude": 16.191353082465973,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "C",
    "target": "nodding",
    "title": "Unregistered work: nodding",
-   "detail": "17.4h · 3 sessions",
-   "magnitude": 17.4,
+   "detail": "18.7h · 3 sessions",
+   "magnitude": 18.7,
    "actions": [
     "promote",
     "dismiss",
@@ -263,7 +263,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 8.2
+   "actual": 8.1
   },
   {
    "slug": "bahtzang-trader",
@@ -329,13 +329,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 21.4
+   "actual": 21.2
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 61.0
+   "actual": 61.4
   }
  ],
  "projects": [
@@ -459,7 +459,7 @@
    "name": "The Fantastic Leagues",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 8.2,
+   "actual_share": 8.1,
    "hours": 8.4,
    "spend": 228.22,
    "fixed_monthly": 0,
@@ -723,7 +723,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-27T14:52:27-08:00",
+   "last_activity": "2026-12-27T18:32:01-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -954,7 +954,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 21.4,
+   "actual_share": 21.2,
    "hours": 22.1,
    "spend": 340.54,
    "fixed_monthly": 0,
@@ -1045,7 +1045,7 @@
   },
   {
    "path": "nodding",
-   "hours": 17.4,
+   "hours": 18.7,
    "sessions": 3
   },
   {
@@ -1060,8 +1060,8 @@
   "fixed_total": 0
  },
  "health": {
-  "files": 64,
-  "lines": 196640,
+  "files": 61,
+  "lines": 179508,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 4,
