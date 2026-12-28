@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T05:32:04.815239+00:00",
+ "generated": "2026-12-28T09:27:36.586986+00:00",
  "window_days": 28,
- "total_hours": 104.1,
- "session_hours": 174.5,
+ "total_hours": 104.2,
+ "session_hours": 174.7,
  "decisions": [
   {
    "id": "B2:fantastic-leagues",
@@ -11,7 +11,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: parked review is due",
    "detail": "",
-   "magnitude": 29,
+   "magnitude": 30,
    "actions": [
     "keep",
     "park",
@@ -26,7 +26,7 @@
    "target": "judge-tool",
    "title": "The Judge Tool: parked review is due",
    "detail": "",
-   "magnitude": 29,
+   "magnitude": 30,
    "actions": [
     "keep",
     "park",
@@ -41,7 +41,7 @@
    "target": "tastemakers",
    "title": "Tastemakers: parked review is due",
    "detail": "",
-   "magnitude": 29,
+   "magnitude": 30,
    "actions": [
     "keep",
     "park",
@@ -56,7 +56,7 @@
    "target": "thirsty-pig",
    "title": "The Thirsty Pig: parked review is due",
    "detail": "",
-   "magnitude": 29,
+   "magnitude": 30,
    "actions": [
     "keep",
     "park",
@@ -84,8 +84,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 6% of your time vs 60% target",
-   "detail": "last 28 days · 104.1h total",
-   "magnitude": 53.830531091539896,
+   "detail": "last 28 days · 104.2h total",
+   "magnitude": 53.839409444622106,
    "actions": [
     "change_target",
     "accept"
@@ -99,8 +99,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 104.1h total",
-   "magnitude": 27.412596744061915,
+   "detail": "last 28 days · 104.2h total",
+   "magnitude": 27.416320221724764,
    "actions": [
     "change_target",
     "accept"
@@ -114,8 +114,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 21% of your time vs 5% target",
-   "detail": "last 28 days · 104.1h total",
-   "magnitude": 16.191353082465973,
+   "detail": "last 28 days · 104.2h total",
+   "magnitude": 16.16085705148705,
    "actions": [
     "change_target",
     "accept"
@@ -129,8 +129,8 @@
    "reason": "C",
    "target": "nodding",
    "title": "Unregistered work: nodding",
-   "detail": "18.7h · 3 sessions",
-   "magnitude": 18.7,
+   "detail": "18.8h · 3 sessions",
+   "magnitude": 18.8,
    "actions": [
     "promote",
     "dismiss",
@@ -335,7 +335,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 61.4
+   "actual": 61.5
   }
  ],
  "projects": [
@@ -723,7 +723,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-27T18:32:01-08:00",
+   "last_activity": "2026-12-27T21:32:05-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -1045,7 +1045,7 @@
   },
   {
    "path": "nodding",
-   "hours": 18.7,
+   "hours": 18.8,
    "sessions": 3
   },
   {
@@ -1061,7 +1061,7 @@
  },
  "health": {
   "files": 61,
-  "lines": 179508,
+  "lines": 179734,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 4,
