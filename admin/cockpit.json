@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-29T06:05:20.540566+00:00",
+ "generated": "2026-12-29T09:05:25.280890+00:00",
  "window_days": 28,
- "total_hours": 96.0,
- "session_hours": 155.3,
+ "total_hours": 95.5,
+ "session_hours": 154.3,
  "decisions": [
   {
    "id": "G:family-sites",
@@ -24,8 +24,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 5% of your time vs 60% target",
-   "detail": "last 28 days · 96.0h total",
-   "magnitude": 54.53509228721865,
+   "detail": "last 28 days · 95.5h total",
+   "magnitude": 54.502648274256444,
    "actions": [
     "change_target",
     "accept"
@@ -39,8 +39,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 96.0h total",
-   "magnitude": 27.19522073714054,
+   "detail": "last 28 days · 95.5h total",
+   "magnitude": 27.17856934986322,
    "actions": [
     "change_target",
     "accept"
@@ -54,8 +54,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 17% of your time vs 5% target",
-   "detail": "last 28 days · 96.0h total",
-   "magnitude": 12.490308395533184,
+   "detail": "last 28 days · 95.5h total",
+   "magnitude": 12.445724928700308,
    "actions": [
     "change_target",
     "accept"
@@ -101,8 +101,8 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "10.4h · 5 sessions",
-   "magnitude": 10.4,
+   "detail": "10.3h · 5 sessions",
+   "magnitude": 10.3,
    "actions": [
     "promote",
     "dismiss",
@@ -181,8 +181,8 @@
    "reason": "C",
    "target": "karmart.pasadenaworks.com",
    "title": "Unregistered work: karmart.pasadenaworks.com",
-   "detail": "0.8h · 1 sessions",
-   "magnitude": 0.8,
+   "detail": "0.4h · 1 sessions",
+   "magnitude": 0.4,
    "actions": [
     "promote",
     "dismiss",
@@ -269,13 +269,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 17.5
+   "actual": 17.4
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 64.9
+   "actual": 64.8
   }
  ],
  "projects": [
@@ -657,7 +657,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-28T19:05:16-08:00",
+   "last_activity": "2026-12-28T22:05:21-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -888,8 +888,8 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 17.5,
-   "hours": 16.8,
+   "actual_share": 17.4,
+   "hours": 16.7,
    "spend": 305.01,
    "fixed_monthly": 0,
    "last_activity": "2026-12-26T07:12:00+00:00",
@@ -936,7 +936,7 @@
    "rag": "red",
    "rag_reasons": [
     "creep 100% ≥ 70%",
-    "time 18% vs 5% target"
+    "time 17% vs 5% target"
    ],
    "prev": {
     "creep_pct": 100.0,
@@ -949,7 +949,7 @@
  "candidates": [
   {
    "path": "1234-orthok",
-   "hours": 10.4,
+   "hours": 10.3,
    "sessions": 5
   },
   {
@@ -969,7 +969,7 @@
   },
   {
    "path": "karmart.pasadenaworks.com",
-   "hours": 0.8,
+   "hours": 0.4,
    "sessions": 1
   },
   {
