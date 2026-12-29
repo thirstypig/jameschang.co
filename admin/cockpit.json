@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-29T03:05:15.874488+00:00",
+ "generated": "2026-12-29T06:05:20.540566+00:00",
  "window_days": 28,
- "total_hours": 97.6,
- "session_hours": 158.8,
+ "total_hours": 96.0,
+ "session_hours": 155.3,
  "decisions": [
   {
    "id": "G:family-sites",
@@ -23,9 +23,9 @@
    "kind": "A",
    "reason": "A",
    "target": "aleph",
-   "title": "Aleph: 6% of your time vs 60% target",
-   "detail": "last 28 days · 97.6h total",
-   "magnitude": 54.26283145555935,
+   "title": "Aleph: 5% of your time vs 60% target",
+   "detail": "last 28 days · 96.0h total",
+   "magnitude": 54.53509228721865,
    "actions": [
     "change_target",
     "accept"
@@ -39,8 +39,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 97.6h total",
-   "magnitude": 27.24166382155457,
+   "detail": "last 28 days · 96.0h total",
+   "magnitude": 27.19522073714054,
    "actions": [
     "change_target",
     "accept"
@@ -53,9 +53,9 @@
    "kind": "A",
    "reason": "A",
    "target": "family-sites",
-   "title": "Family sites: 18% of your time vs 5% target",
-   "detail": "last 28 days · 97.6h total",
-   "magnitude": 13.143848867645385,
+   "title": "Family sites: 17% of your time vs 5% target",
+   "detail": "last 28 days · 96.0h total",
+   "magnitude": 12.490308395533184,
    "actions": [
     "change_target",
     "accept"
@@ -80,22 +80,6 @@
    "severity": "medium"
   },
   {
-   "id": "C:1234-orthok",
-   "kind": "C",
-   "reason": "C",
-   "target": "1234-orthok",
-   "title": "Unregistered work: 1234-orthok",
-   "detail": "10.6h · 5 sessions",
-   "magnitude": 10.6,
-   "actions": [
-    "promote",
-    "dismiss",
-    "snooze"
-   ],
-   "suggested_slug": "1234-orthok",
-   "severity": "medium"
-  },
-  {
    "id": "C:theresewhite.com",
    "kind": "C",
    "reason": "C",
@@ -109,6 +93,22 @@
     "snooze"
    ],
    "suggested_slug": "theresewhite-com",
+   "severity": "medium"
+  },
+  {
+   "id": "C:1234-orthok",
+   "kind": "C",
+   "reason": "C",
+   "target": "1234-orthok",
+   "title": "Unregistered work: 1234-orthok",
+   "detail": "10.4h · 5 sessions",
+   "magnitude": 10.4,
+   "actions": [
+    "promote",
+    "dismiss",
+    "snooze"
+   ],
+   "suggested_slug": "1234-orthok",
    "severity": "medium"
   },
   {
@@ -181,8 +181,8 @@
    "reason": "C",
    "target": "karmart.pasadenaworks.com",
    "title": "Unregistered work: karmart.pasadenaworks.com",
-   "detail": "0.9h · 1 sessions",
-   "magnitude": 0.9,
+   "detail": "0.8h · 1 sessions",
+   "magnitude": 0.8,
    "actions": [
     "promote",
     "dismiss",
@@ -197,13 +197,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 5.7
+   "actual": 5.5
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 8.6
+   "actual": 8.8
   },
   {
    "slug": "bahtzang-trader",
@@ -269,13 +269,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 18.1
+   "actual": 17.5
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 64.2
+   "actual": 64.9
   }
  ],
  "projects": [
@@ -284,8 +284,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 5.7,
-   "hours": 5.6,
+   "actual_share": 5.5,
+   "hours": 5.2,
    "spend": 138.32,
    "fixed_monthly": 0,
    "last_activity": "2026-12-17T16:51:00+00:00",
@@ -399,7 +399,7 @@
    "name": "The Fantastic Leagues",
    "status": "active",
    "target_share": 0,
-   "actual_share": 8.6,
+   "actual_share": 8.8,
    "hours": 8.4,
    "spend": 228.22,
    "fixed_monthly": 0,
@@ -657,7 +657,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-28T16:05:12-08:00",
+   "last_activity": "2026-12-28T19:05:16-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -888,8 +888,8 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 18.1,
-   "hours": 17.7,
+   "actual_share": 17.5,
+   "hours": 16.8,
    "spend": 305.01,
    "fixed_monthly": 0,
    "last_activity": "2026-12-26T07:12:00+00:00",
@@ -949,7 +949,7 @@
  "candidates": [
   {
    "path": "1234-orthok",
-   "hours": 10.6,
+   "hours": 10.4,
    "sessions": 5
   },
   {
@@ -969,7 +969,7 @@
   },
   {
    "path": "karmart.pasadenaworks.com",
-   "hours": 0.9,
+   "hours": 0.8,
    "sessions": 1
   },
   {
