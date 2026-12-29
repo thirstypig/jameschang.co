@@ -1,31 +1,17 @@
 {
- "generated": "2026-12-29T18:05:39.485454+00:00",
+ "generated": "2026-12-29T21:05:44.270784+00:00",
  "window_days": 28,
- "total_hours": 95.3,
- "session_hours": 153.9,
+ "total_hours": 92.3,
+ "session_hours": 146.1,
  "decisions": [
-  {
-   "id": "G:family-sites",
-   "kind": "G",
-   "reason": "G",
-   "target": "family-sites",
-   "title": "Family sites: 100% of new-scope asks serve no goal",
-   "detail": "7 of 7 asks for new capability in 28 days matched none of: Keep the five family sites current — content and photo updates only",
-   "magnitude": 100.0,
-   "actions": [
-    "set_goal",
-    "accept"
-   ],
-   "severity": "high"
-  },
   {
    "id": "A:aleph",
    "kind": "A",
    "reason": "A",
    "target": "aleph",
-   "title": "Aleph: 6% of your time vs 60% target",
-   "detail": "last 28 days · 95.3h total",
-   "magnitude": 54.49495832604768,
+   "title": "Aleph: 5% of your time vs 60% target",
+   "detail": "last 28 days · 92.3h total",
+   "magnitude": 55.209950069181254,
    "actions": [
     "change_target",
     "accept"
@@ -39,8 +25,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 95.3h total",
-   "magnitude": 27.174622603019177,
+   "detail": "last 28 days · 92.3h total",
+   "magnitude": 27.08385971244661,
    "actions": [
     "change_target",
     "accept"
@@ -53,9 +39,9 @@
    "kind": "A",
    "reason": "A",
    "target": "family-sites",
-   "title": "Family sites: 17% of your time vs 5% target",
-   "detail": "last 28 days · 95.3h total",
-   "magnitude": 12.41184356239436,
+   "title": "Family sites: 18% of your time vs 5% target",
+   "detail": "last 28 days · 92.3h total",
+   "magnitude": 12.596703362810562,
    "actions": [
     "change_target",
     "accept"
@@ -85,8 +71,8 @@
    "reason": "C",
    "target": "theresewhite.com",
    "title": "Unregistered work: theresewhite.com",
-   "detail": "10.5h · 11 sessions",
-   "magnitude": 10.5,
+   "detail": "10.2h · 11 sessions",
+   "magnitude": 10.2,
    "actions": [
     "promote",
     "dismiss",
@@ -101,8 +87,8 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "10.3h · 5 sessions",
-   "magnitude": 10.3,
+   "detail": "9.1h · 5 sessions",
+   "magnitude": 9.1,
    "actions": [
     "promote",
     "dismiss",
@@ -174,22 +160,6 @@
    ],
    "suggested_slug": "bbq-judge",
    "severity": "medium"
-  },
-  {
-   "id": "C:karmart.pasadenaworks.com",
-   "kind": "C",
-   "reason": "C",
-   "target": "karmart.pasadenaworks.com",
-   "title": "Unregistered work: karmart.pasadenaworks.com",
-   "detail": "0.4h · 1 sessions",
-   "magnitude": 0.4,
-   "actions": [
-    "promote",
-    "dismiss",
-    "snooze"
-   ],
-   "suggested_slug": "karmart-pasadenaworks-com",
-   "severity": "medium"
   }
  ],
  "allocation": [
@@ -197,13 +167,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 5.5
+   "actual": 4.8
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 8.8
+   "actual": 9.1
   },
   {
    "slug": "bahtzang-trader",
@@ -227,7 +197,7 @@
    "slug": "tastemakers",
    "name": "Tastemakers",
    "target": 0,
-   "actual": 0.2
+   "actual": 0.3
   },
   {
    "slug": "thirsty-pig",
@@ -263,19 +233,19 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 2.8
+   "actual": 2.9
   },
   {
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 17.4
+   "actual": 17.6
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 64.8
+   "actual": 65.0
   }
  ],
  "projects": [
@@ -284,8 +254,8 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 5.5,
-   "hours": 5.2,
+   "actual_share": 4.8,
+   "hours": 4.4,
    "spend": 138.32,
    "fixed_monthly": 0,
    "last_activity": "2026-12-17T16:51:00+00:00",
@@ -385,7 +355,7 @@
    },
    "rag": "amber",
    "rag_reasons": [
-    "time 6% vs 60% target"
+    "time 5% vs 60% target"
    ],
    "prev": {
     "creep_pct": 66.7,
@@ -399,7 +369,7 @@
    "name": "The Fantastic Leagues",
    "status": "active",
    "target_share": 0,
-   "actual_share": 8.8,
+   "actual_share": 9.1,
    "hours": 8.4,
    "spend": 228.22,
    "fixed_monthly": 0,
@@ -545,7 +515,7 @@
    "name": "Tastemakers",
    "status": "active",
    "target_share": 0,
-   "actual_share": 0.2,
+   "actual_share": 0.3,
    "hours": 0.2,
    "spend": 8.67,
    "fixed_monthly": 0,
@@ -657,7 +627,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-29T07:05:35-08:00",
+   "last_activity": "2026-12-29T10:05:40-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -804,7 +774,7 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 2.8,
+   "actual_share": 2.9,
    "hours": 2.7,
    "spend": 106.41,
    "fixed_monthly": 0,
@@ -888,9 +858,9 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 17.4,
-   "hours": 16.6,
-   "spend": 305.01,
+   "actual_share": 17.6,
+   "hours": 16.3,
+   "spend": 191.04,
    "fixed_monthly": 0,
    "last_activity": "2026-12-26T07:12:00+00:00",
    "review_by": null,
@@ -917,14 +887,14 @@
     }
    ],
    "alignment": {
-    "total": 50,
+    "total": 39,
     "on_goal": 2,
-    "off_goal": 48,
-    "on_goal_pct": 4.0,
-    "on_goal_major_pct": 4.0,
+    "off_goal": 37,
+    "on_goal_pct": 5.1,
+    "on_goal_major_pct": 5.1,
     "on_goal_minor_pct": 0.0,
-    "new_scope": 7,
-    "creep": 7,
+    "new_scope": 4,
+    "creep": 4,
     "creep_pct": 100.0,
     "goals": [
      {
@@ -933,10 +903,9 @@
      }
     ]
    },
-   "rag": "red",
+   "rag": "amber",
    "rag_reasons": [
-    "creep 100% ≥ 70%",
-    "time 17% vs 5% target"
+    "time 18% vs 5% target"
    ],
    "prev": {
     "creep_pct": 100.0,
@@ -949,7 +918,7 @@
  "candidates": [
   {
    "path": "1234-orthok",
-   "hours": 10.3,
+   "hours": 9.1,
    "sessions": 5
   },
   {
@@ -968,11 +937,6 @@
    "sessions": 4
   },
   {
-   "path": "karmart.pasadenaworks.com",
-   "hours": 0.4,
-   "sessions": 1
-  },
-  {
    "path": "kcbs-marketing",
    "hours": 7.4,
    "sessions": 3
@@ -984,13 +948,13 @@
   },
   {
    "path": "theresewhite.com",
-   "hours": 10.5,
+   "hours": 10.2,
    "sessions": 11
   }
  ],
  "ideas": [],
  "money": {
-  "claude_total": 1945.05,
+  "claude_total": 1816.39,
   "fixed_total": 0
  },
  "health": {
