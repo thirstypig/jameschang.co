@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-29T15:05:34.595441+00:00",
+ "generated": "2026-12-29T18:05:39.485454+00:00",
  "window_days": 28,
- "total_hours": 95.5,
- "session_hours": 154.3,
+ "total_hours": 95.3,
+ "session_hours": 153.9,
  "decisions": [
   {
    "id": "G:family-sites",
@@ -23,9 +23,9 @@
    "kind": "A",
    "reason": "A",
    "target": "aleph",
-   "title": "Aleph: 5% of your time vs 60% target",
-   "detail": "last 28 days · 95.5h total",
-   "magnitude": 54.502648274256444,
+   "title": "Aleph: 6% of your time vs 60% target",
+   "detail": "last 28 days · 95.3h total",
+   "magnitude": 54.49495832604768,
    "actions": [
     "change_target",
     "accept"
@@ -39,8 +39,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 95.5h total",
-   "magnitude": 27.17856934986322,
+   "detail": "last 28 days · 95.3h total",
+   "magnitude": 27.174622603019177,
    "actions": [
     "change_target",
     "accept"
@@ -54,8 +54,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 17% of your time vs 5% target",
-   "detail": "last 28 days · 95.5h total",
-   "magnitude": 12.445724928700308,
+   "detail": "last 28 days · 95.3h total",
+   "magnitude": 12.41184356239436,
    "actions": [
     "change_target",
     "accept"
@@ -657,7 +657,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-29T04:05:31-08:00",
+   "last_activity": "2026-12-29T07:05:35-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -889,7 +889,7 @@
    "status": "active",
    "target_share": 5,
    "actual_share": 17.4,
-   "hours": 16.7,
+   "hours": 16.6,
    "spend": 305.01,
    "fixed_monthly": 0,
    "last_activity": "2026-12-26T07:12:00+00:00",
