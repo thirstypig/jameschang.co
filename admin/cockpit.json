@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30T09:06:03.520971+00:00",
+ "generated": "2026-12-30T12:32:05.678903+00:00",
  "window_days": 28,
- "total_hours": 87.0,
- "session_hours": 138.3,
+ "total_hours": 86.0,
+ "session_hours": 136.6,
  "decisions": [
   {
    "id": "A:aleph",
@@ -10,8 +10,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 4% of your time vs 60% target",
-   "detail": "last 28 days · 87.0h total",
-   "magnitude": 55.90993233754628,
+   "detail": "last 28 days · 86.0h total",
+   "magnitude": 55.86239183778897,
    "actions": [
     "change_target",
     "accept"
@@ -25,8 +25,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 87.0h total",
-   "magnitude": 26.905719392314566,
+   "detail": "last 28 days · 86.0h total",
+   "magnitude": 26.869753325584398,
    "actions": [
     "change_target",
     "accept"
@@ -40,8 +40,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 19% of your time vs 5% target",
-   "detail": "last 28 days · 87.0h total",
-   "magnitude": 13.671645601940508,
+   "detail": "last 28 days · 86.0h total",
+   "magnitude": 13.888673640707733,
    "actions": [
     "change_target",
     "accept"
@@ -66,22 +66,6 @@
    "severity": "medium"
   },
   {
-   "id": "C:1234-orthok",
-   "kind": "C",
-   "reason": "C",
-   "target": "1234-orthok",
-   "title": "Unregistered work: 1234-orthok",
-   "detail": "7.9h · 5 sessions",
-   "magnitude": 7.9,
-   "actions": [
-    "promote",
-    "dismiss",
-    "snooze"
-   ],
-   "suggested_slug": "1234-orthok",
-   "severity": "medium"
-  },
-  {
    "id": "C:kcbs-marketing",
    "kind": "C",
    "reason": "C",
@@ -98,19 +82,19 @@
    "severity": "medium"
   },
   {
-   "id": "C:theresewhite.com",
+   "id": "C:1234-orthok",
    "kind": "C",
    "reason": "C",
-   "target": "theresewhite.com",
-   "title": "Unregistered work: theresewhite.com",
-   "detail": "7.0h · 11 sessions",
-   "magnitude": 7.0,
+   "target": "1234-orthok",
+   "title": "Unregistered work: 1234-orthok",
+   "detail": "7.3h · 5 sessions",
+   "magnitude": 7.3,
    "actions": [
     "promote",
     "dismiss",
     "snooze"
    ],
-   "suggested_slug": "theresewhite-com",
+   "suggested_slug": "1234-orthok",
    "severity": "medium"
   },
   {
@@ -127,6 +111,22 @@
     "snooze"
    ],
    "suggested_slug": "jchealth",
+   "severity": "medium"
+  },
+  {
+   "id": "C:theresewhite.com",
+   "kind": "C",
+   "reason": "C",
+   "target": "theresewhite.com",
+   "title": "Unregistered work: theresewhite.com",
+   "detail": "6.6h · 11 sessions",
+   "magnitude": 6.6,
+   "actions": [
+    "promote",
+    "dismiss",
+    "snooze"
+   ],
+   "suggested_slug": "theresewhite-com",
    "severity": "medium"
   },
   {
@@ -173,7 +173,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 9.7
+   "actual": 9.8
   },
   {
    "slug": "bahtzang-trader",
@@ -239,13 +239,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 18.7
+   "actual": 18.9
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 63.8
+   "actual": 63.4
   }
  ],
  "projects": [
@@ -369,7 +369,7 @@
    "name": "The Fantastic Leagues",
    "status": "active",
    "target_share": 0,
-   "actual_share": 9.7,
+   "actual_share": 9.8,
    "hours": 8.4,
    "spend": 228.22,
    "fixed_monthly": 0,
@@ -627,7 +627,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-29T22:05:59-08:00",
+   "last_activity": "2026-12-30T01:06:04-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -858,7 +858,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 18.7,
+   "actual_share": 18.9,
    "hours": 16.3,
    "spend": 191.04,
    "fixed_monthly": 0,
@@ -918,7 +918,7 @@
  "candidates": [
   {
    "path": "1234-orthok",
-   "hours": 7.9,
+   "hours": 7.3,
    "sessions": 5
   },
   {
@@ -948,7 +948,7 @@
   },
   {
    "path": "theresewhite.com",
-   "hours": 7.0,
+   "hours": 6.6,
    "sessions": 11
   }
  ],
