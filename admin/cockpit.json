@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30T00:05:48.778792+00:00",
+ "generated": "2026-12-30T03:05:53.771629+00:00",
  "window_days": 28,
- "total_hours": 90.4,
- "session_hours": 143.3,
+ "total_hours": 89.6,
+ "session_hours": 142.2,
  "decisions": [
   {
    "id": "A:aleph",
@@ -10,8 +10,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 4% of your time vs 60% target",
-   "detail": "last 28 days · 90.4h total",
-   "magnitude": 56.06080167219968,
+   "detail": "last 28 days · 89.6h total",
+   "magnitude": 56.026356589147284,
    "actions": [
     "change_target",
     "accept"
@@ -25,8 +25,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 90.4h total",
-   "magnitude": 27.019857371203738,
+   "detail": "last 28 days · 89.6h total",
+   "magnitude": 26.993798449612402,
    "actions": [
     "change_target",
     "accept"
@@ -40,8 +40,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 18% of your time vs 5% target",
-   "detail": "last 28 days · 90.4h total",
-   "magnitude": 12.98290913562031,
+   "detail": "last 28 days · 89.6h total",
+   "magnitude": 13.14015503875969,
    "actions": [
     "change_target",
     "accept"
@@ -71,8 +71,8 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "9.1h · 5 sessions",
-   "magnitude": 9.1,
+   "detail": "9.0h · 5 sessions",
+   "magnitude": 9.0,
    "actions": [
     "promote",
     "dismiss",
@@ -87,8 +87,8 @@
    "reason": "C",
    "target": "theresewhite.com",
    "title": "Unregistered work: theresewhite.com",
-   "detail": "9.1h · 11 sessions",
-   "magnitude": 9.1,
+   "detail": "8.5h · 11 sessions",
+   "magnitude": 8.5,
    "actions": [
     "promote",
     "dismiss",
@@ -167,13 +167,13 @@
    "slug": "aleph",
    "name": "Aleph",
    "target": 60,
-   "actual": 3.9
+   "actual": 4.0
   },
   {
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 9.3
+   "actual": 9.4
   },
   {
    "slug": "bahtzang-trader",
@@ -239,13 +239,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 18.0
+   "actual": 18.1
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 65.2
+   "actual": 64.9
   }
  ],
  "projects": [
@@ -254,7 +254,7 @@
    "name": "Aleph",
    "status": "active",
    "target_share": 60,
-   "actual_share": 3.9,
+   "actual_share": 4.0,
    "hours": 3.6,
    "spend": 138.32,
    "fixed_monthly": 0,
@@ -369,7 +369,7 @@
    "name": "The Fantastic Leagues",
    "status": "active",
    "target_share": 0,
-   "actual_share": 9.3,
+   "actual_share": 9.4,
    "hours": 8.4,
    "spend": 228.22,
    "fixed_monthly": 0,
@@ -627,7 +627,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-29T13:05:45-08:00",
+   "last_activity": "2026-12-29T16:05:50-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -858,7 +858,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 18.0,
+   "actual_share": 18.1,
    "hours": 16.3,
    "spend": 191.04,
    "fixed_monthly": 0,
@@ -918,7 +918,7 @@
  "candidates": [
   {
    "path": "1234-orthok",
-   "hours": 9.1,
+   "hours": 9.0,
    "sessions": 5
   },
   {
@@ -948,7 +948,7 @@
   },
   {
    "path": "theresewhite.com",
-   "hours": 9.1,
+   "hours": 8.5,
    "sessions": 11
   }
  ],
