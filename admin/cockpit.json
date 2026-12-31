@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T01:41:33.556160+00:00",
+ "generated": "2026-12-31T04:41:38.336562+00:00",
  "window_days": 28,
- "total_hours": 80.5,
- "session_hours": 127.2,
+ "total_hours": 80.0,
+ "session_hours": 126.6,
  "decisions": [
   {
    "id": "A:aleph",
@@ -10,8 +10,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 4% of your time vs 60% target",
-   "detail": "last 28 days · 80.5h total",
-   "magnitude": 56.171497584541065,
+   "detail": "last 28 days · 80.0h total",
+   "magnitude": 56.178023199277625,
    "actions": [
     "change_target",
     "accept"
@@ -24,9 +24,9 @@
    "kind": "A",
    "reason": "A",
    "target": "pasadenaworks",
-   "title": "Pasadena Works: 3% of your time vs 30% target",
-   "detail": "last 28 days · 80.5h total",
-   "magnitude": 27.217046238785368,
+   "title": "Pasadena Works: 2% of your time vs 30% target",
+   "detail": "last 28 days · 80.0h total",
+   "magnitude": 27.594985066333265,
    "actions": [
     "change_target",
     "accept"
@@ -40,8 +40,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 20% of your time vs 5% target",
-   "detail": "last 28 days · 80.5h total",
-   "magnitude": 15.187025534851621,
+   "detail": "last 28 days · 80.0h total",
+   "magnitude": 15.317427241786483,
    "actions": [
     "change_target",
     "accept"
@@ -54,9 +54,9 @@
    "kind": "A",
    "reason": "A",
    "target": "fantastic-leagues",
-   "title": "The Fantastic Leagues: 10% of your time vs 0% target",
-   "detail": "last 28 days · 80.5h total",
-   "magnitude": 10.46894409937888,
+   "title": "The Fantastic Leagues: 11% of your time vs 0% target",
+   "detail": "last 28 days · 80.0h total",
+   "magnitude": 10.536570118774744,
    "actions": [
     "change_target",
     "accept"
@@ -134,8 +134,8 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "5.0h · 5 sessions",
-   "magnitude": 5.0,
+   "detail": "4.9h · 5 sessions",
+   "magnitude": 4.9,
    "actions": [
     "promote",
     "dismiss",
@@ -248,19 +248,19 @@
    "slug": "pasadenaworks",
    "name": "Pasadena Works",
    "target": 30,
-   "actual": 2.8
+   "actual": 2.4
   },
   {
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 20.2
+   "actual": 20.3
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 62.1
+   "actual": 62.2
   }
  ],
  "projects": [
@@ -644,7 +644,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-30T14:41:29-08:00",
+   "last_activity": "2026-12-30T17:41:34-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -791,8 +791,8 @@
    "name": "Pasadena Works",
    "status": "active",
    "target_share": 30,
-   "actual_share": 2.8,
-   "hours": 2.2,
+   "actual_share": 2.4,
+   "hours": 1.9,
    "spend": 106.41,
    "fixed_monthly": 0,
    "last_activity": "2026-12-20T08:46:00+00:00",
@@ -861,7 +861,7 @@
    },
    "rag": "amber",
    "rag_reasons": [
-    "time 3% vs 30% target"
+    "time 2% vs 30% target"
    ],
    "prev": {
     "creep_pct": 50.0,
@@ -875,7 +875,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 20.2,
+   "actual_share": 20.3,
    "hours": 16.3,
    "spend": 191.04,
    "fixed_monthly": 0,
@@ -935,7 +935,7 @@
  "candidates": [
   {
    "path": "1234-orthok",
-   "hours": 5.0,
+   "hours": 4.9,
    "sessions": 5
   },
   {
