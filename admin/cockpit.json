@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T07:42:20.815004+00:00",
+ "generated": "2027-01-01T10:42:25.465569+00:00",
  "window_days": 28,
- "total_hours": 77.1,
- "session_hours": 122.1,
+ "total_hours": 76.8,
+ "session_hours": 121.7,
  "decisions": [
   {
    "id": "A:aleph",
@@ -10,8 +10,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 2% of your time vs 60% target",
-   "detail": "last 28 days · 77.1h total",
-   "magnitude": 57.72072072072072,
+   "detail": "last 28 days · 76.8h total",
+   "magnitude": 57.711815353447655,
    "actions": [
     "change_target",
     "accept"
@@ -25,8 +25,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 2% of your time vs 30% target",
-   "detail": "last 28 days · 77.1h total",
-   "magnitude": 27.645045045045045,
+   "detail": "last 28 days · 76.8h total",
+   "magnitude": 27.63584400549888,
    "actions": [
     "change_target",
     "accept"
@@ -40,8 +40,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 21% of your time vs 5% target",
-   "detail": "last 28 days · 77.1h total",
-   "magnitude": 15.995315315315317,
+   "detail": "last 28 days · 76.8h total",
+   "magnitude": 15.740901526662327,
    "actions": [
     "change_target",
     "accept"
@@ -55,8 +55,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 11% of your time vs 0% target",
-   "detail": "last 28 days · 77.1h total",
-   "magnitude": 10.932972972972973,
+   "detail": "last 28 days · 76.8h total",
+   "magnitude": 10.975689168656393,
    "actions": [
     "change_target",
     "accept"
@@ -150,7 +150,7 @@
    "reason": "C",
    "target": "1234-orthok",
    "title": "Unregistered work: 1234-orthok",
-   "detail": "3.2h · 4 sessions",
+   "detail": "3.2h · 3 sessions",
    "magnitude": 3.2,
    "actions": [
     "promote",
@@ -188,7 +188,7 @@
    "slug": "fantastic-leagues",
    "name": "The Fantastic Leagues",
    "target": 0,
-   "actual": 10.9
+   "actual": 11.0
   },
   {
    "slug": "bahtzang-trader",
@@ -224,7 +224,7 @@
    "slug": "ktv-singer",
    "name": "KTV Singer",
    "target": 0,
-   "actual": 0.1
+   "actual": 0.2
   },
   {
    "slug": "jameschang-co",
@@ -254,13 +254,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 21.0
+   "actual": 20.7
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 62.7
+   "actual": 62.9
   }
  ],
  "projects": [
@@ -384,7 +384,7 @@
    "name": "The Fantastic Leagues",
    "status": "active",
    "target_share": 0,
-   "actual_share": 10.9,
+   "actual_share": 11.0,
    "hours": 8.4,
    "spend": 228.22,
    "fixed_monthly": 0,
@@ -604,7 +604,7 @@
    "name": "KTV Singer",
    "status": "parked",
    "target_share": 0,
-   "actual_share": 0.1,
+   "actual_share": 0.2,
    "hours": 0.1,
    "spend": 5.35,
    "fixed_monthly": 0,
@@ -644,7 +644,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-31T20:42:17-08:00",
+   "last_activity": "2026-12-31T23:42:22-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -875,8 +875,8 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 21.0,
-   "hours": 16.2,
+   "actual_share": 20.7,
+   "hours": 15.9,
    "spend": 191.04,
    "fixed_monthly": 0,
    "last_activity": "2026-12-26T07:12:00+00:00",
@@ -936,7 +936,7 @@
   {
    "path": "1234-orthok",
    "hours": 3.2,
-   "sessions": 4
+   "sessions": 3
   },
   {
    "path": "DKM",
@@ -971,15 +971,15 @@
  ],
  "ideas": [],
  "money": {
-  "claude_total": 1312.05,
+  "claude_total": 1367.34,
   "fixed_total": 0
  },
  "health": {
   "files": 58,
-  "lines": 173446,
+  "lines": 173450,
   "bad_lines": 0,
   "bad_files": 0,
-  "changed_files": 4,
+  "changed_files": 1,
   "warning": null
  }
 }
