@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T13:42:29.845026+00:00",
+ "generated": "2027-01-01T16:42:34.128483+00:00",
  "window_days": 28,
- "total_hours": 76.8,
- "session_hours": 121.7,
+ "total_hours": 76.6,
+ "session_hours": 121.6,
  "decisions": [
   {
    "id": "A:aleph",
@@ -10,8 +10,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 2% of your time vs 60% target",
-   "detail": "last 28 days · 76.8h total",
-   "magnitude": 57.711815353447655,
+   "detail": "last 28 days · 76.6h total",
+   "magnitude": 57.707336523125996,
    "actions": [
     "change_target",
     "accept"
@@ -25,8 +25,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 2% of your time vs 30% target",
-   "detail": "last 28 days · 76.8h total",
-   "magnitude": 27.63584400549888,
+   "detail": "last 28 days · 76.6h total",
+   "magnitude": 27.631216470929388,
    "actions": [
     "change_target",
     "accept"
@@ -40,8 +40,8 @@
    "reason": "A",
    "target": "family-sites",
    "title": "Family sites: 21% of your time vs 5% target",
-   "detail": "last 28 days · 76.8h total",
-   "magnitude": 15.740901526662327,
+   "detail": "last 28 days · 76.6h total",
+   "magnitude": 15.585761925474845,
    "actions": [
     "change_target",
     "accept"
@@ -55,8 +55,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 11% of your time vs 0% target",
-   "detail": "last 28 days · 76.8h total",
-   "magnitude": 10.975689168656393,
+   "detail": "last 28 days · 76.6h total",
+   "magnitude": 10.997172683775554,
    "actions": [
     "change_target",
     "accept"
@@ -254,13 +254,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 20.7
+   "actual": 20.6
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 62.9
+   "actual": 63.0
   }
  ],
  "projects": [
@@ -644,7 +644,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2027-01-01T02:42:26-08:00",
+   "last_activity": "2027-01-01T16:03:52+00:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -875,8 +875,8 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 20.7,
-   "hours": 15.9,
+   "actual_share": 20.6,
+   "hours": 15.8,
    "spend": 191.04,
    "fixed_monthly": 0,
    "last_activity": "2026-12-26T07:12:00+00:00",
