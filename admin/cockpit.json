@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T01:42:11.380921+00:00",
+ "generated": "2027-01-01T04:42:16.005025+00:00",
  "window_days": 28,
  "total_hours": 77.2,
- "session_hours": 122.4,
+ "session_hours": 122.5,
  "decisions": [
   {
    "id": "A:aleph",
@@ -11,7 +11,7 @@
    "target": "aleph",
    "title": "Aleph: 3% of your time vs 60% target",
    "detail": "last 28 days · 77.2h total",
-   "magnitude": 57.388408927285816,
+   "magnitude": 57.39010000719476,
    "actions": [
     "change_target",
     "accept"
@@ -26,7 +26,7 @@
    "target": "pasadenaworks",
    "title": "Pasadena Works: 2% of your time vs 30% target",
    "detail": "last 28 days · 77.2h total",
-   "magnitude": 27.647588192944564,
+   "magnitude": 27.64911144686668,
    "actions": [
     "change_target",
     "accept"
@@ -41,7 +41,7 @@
    "target": "family-sites",
    "title": "Family sites: 21% of your time vs 5% target",
    "detail": "last 28 days · 77.2h total",
-   "magnitude": 16.059035277177827,
+   "magnitude": 16.045398949564717,
    "actions": [
     "change_target",
     "accept"
@@ -56,7 +56,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 11% of your time vs 0% target",
    "detail": "last 28 days · 77.2h total",
-   "magnitude": 10.921166306695463,
+   "magnitude": 10.91409453917548,
    "actions": [
     "change_target",
     "accept"
@@ -102,8 +102,8 @@
    "reason": "C",
    "target": "jchealth",
    "title": "Unregistered work: jchealth",
-   "detail": "6.6h · 4 sessions",
-   "magnitude": 6.6,
+   "detail": "6.7h · 4 sessions",
+   "magnitude": 6.7,
    "actions": [
     "promote",
     "dismiss",
@@ -254,7 +254,7 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 21.1
+   "actual": 21.0
   },
   {
    "slug": "_other",
@@ -644,7 +644,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2026-12-31T14:42:07-08:00",
+   "last_activity": "2026-12-31T17:42:12-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -875,7 +875,7 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 21.1,
+   "actual_share": 21.0,
    "hours": 16.3,
    "spend": 191.04,
    "fixed_monthly": 0,
@@ -950,7 +950,7 @@
   },
   {
    "path": "jchealth",
-   "hours": 6.6,
+   "hours": 6.7,
    "sessions": 4
   },
   {
@@ -976,7 +976,7 @@
  },
  "health": {
   "files": 58,
-  "lines": 172757,
+  "lines": 172821,
   "bad_lines": 0,
   "bad_files": 0,
   "changed_files": 4,
