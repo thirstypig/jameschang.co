@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T19:42:38.615189+00:00",
+ "generated": "2027-01-01T22:42:43.171641+00:00",
  "window_days": 28,
- "total_hours": 76.6,
- "session_hours": 121.5,
+ "total_hours": 76.5,
+ "session_hours": 121.4,
  "decisions": [
   {
    "id": "B1:aleph",
@@ -25,8 +25,8 @@
    "reason": "A",
    "target": "aleph",
    "title": "Aleph: 2% of your time vs 60% target",
-   "detail": "last 28 days · 76.6h total",
-   "magnitude": 57.706837792763395,
+   "detail": "last 28 days · 76.5h total",
+   "magnitude": 57.70334059549746,
    "actions": [
     "change_target",
     "accept"
@@ -40,8 +40,8 @@
    "reason": "A",
    "target": "pasadenaworks",
    "title": "Pasadena Works: 2% of your time vs 30% target",
-   "detail": "last 28 days · 76.6h total",
-   "magnitude": 27.630701181930245,
+   "detail": "last 28 days · 76.5h total",
+   "magnitude": 27.62708787218591,
    "actions": [
     "change_target",
     "accept"
@@ -54,9 +54,9 @@
    "kind": "A",
    "reason": "A",
    "target": "family-sites",
-   "title": "Family sites: 21% of your time vs 5% target",
-   "detail": "last 28 days · 76.6h total",
-   "magnitude": 15.56848669422087,
+   "title": "Family sites: 20% of your time vs 5% target",
+   "detail": "last 28 days · 76.5h total",
+   "magnitude": 15.447349310094406,
    "actions": [
     "change_target",
     "accept"
@@ -70,8 +70,8 @@
    "reason": "A",
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 11% of your time vs 0% target",
-   "detail": "last 28 days · 76.6h total",
-   "magnitude": 10.999564933652382,
+   "detail": "last 28 days · 76.5h total",
+   "magnitude": 11.016339869281046,
    "actions": [
     "change_target",
     "accept"
@@ -269,13 +269,13 @@
    "slug": "family-sites",
    "name": "Family sites",
    "target": 5,
-   "actual": 20.6
+   "actual": 20.4
   },
   {
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 63.1
+   "actual": 63.2
   }
  ],
  "projects": [
@@ -659,7 +659,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2027-01-01T08:42:35-08:00",
+   "last_activity": "2027-01-01T11:42:39-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
@@ -890,8 +890,8 @@
    "name": "Family sites",
    "status": "active",
    "target_share": 5,
-   "actual_share": 20.6,
-   "hours": 15.8,
+   "actual_share": 20.4,
+   "hours": 15.6,
    "spend": 191.04,
    "fixed_monthly": 0,
    "last_activity": "2026-12-26T07:12:00+00:00",
@@ -937,7 +937,7 @@
    },
    "rag": "amber",
    "rag_reasons": [
-    "time 21% vs 5% target"
+    "time 20% vs 5% target"
    ],
    "prev": {
     "creep_pct": 100.0,
