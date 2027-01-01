@@ -1,9 +1,24 @@
 {
- "generated": "2027-01-01T16:42:34.128483+00:00",
+ "generated": "2027-01-01T19:42:38.615189+00:00",
  "window_days": 28,
  "total_hours": 76.6,
- "session_hours": 121.6,
+ "session_hours": 121.5,
  "decisions": [
+  {
+   "id": "B1:aleph",
+   "kind": "B",
+   "reason": "B1",
+   "target": "aleph",
+   "title": "Aleph: untouched 15 days (cadence 14)",
+   "detail": "",
+   "magnitude": 1,
+   "actions": [
+    "keep",
+    "park",
+    "kill"
+   ],
+   "severity": "medium"
+  },
   {
    "id": "A:aleph",
    "kind": "A",
@@ -11,7 +26,7 @@
    "target": "aleph",
    "title": "Aleph: 2% of your time vs 60% target",
    "detail": "last 28 days · 76.6h total",
-   "magnitude": 57.707336523125996,
+   "magnitude": 57.706837792763395,
    "actions": [
     "change_target",
     "accept"
@@ -26,7 +41,7 @@
    "target": "pasadenaworks",
    "title": "Pasadena Works: 2% of your time vs 30% target",
    "detail": "last 28 days · 76.6h total",
-   "magnitude": 27.631216470929388,
+   "magnitude": 27.630701181930245,
    "actions": [
     "change_target",
     "accept"
@@ -41,7 +56,7 @@
    "target": "family-sites",
    "title": "Family sites: 21% of your time vs 5% target",
    "detail": "last 28 days · 76.6h total",
-   "magnitude": 15.585761925474845,
+   "magnitude": 15.56848669422087,
    "actions": [
     "change_target",
     "accept"
@@ -56,7 +71,7 @@
    "target": "fantastic-leagues",
    "title": "The Fantastic Leagues: 11% of your time vs 0% target",
    "detail": "last 28 days · 76.6h total",
-   "magnitude": 10.997172683775554,
+   "magnitude": 10.999564933652382,
    "actions": [
     "change_target",
     "accept"
@@ -260,7 +275,7 @@
    "slug": "_other",
    "name": "other (unplanned / unregistered)",
    "target": 0,
-   "actual": 63.0
+   "actual": 63.1
   }
  ],
  "projects": [
@@ -644,7 +659,7 @@
    "hours": 0.0,
    "spend": 1.01,
    "fixed_monthly": 0,
-   "last_activity": "2027-01-01T16:03:52+00:00",
+   "last_activity": "2027-01-01T08:42:35-08:00",
    "review_by": null,
    "cadence_days": 14,
    "next_decision": "",
